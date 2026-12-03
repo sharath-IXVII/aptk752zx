@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "topic": "logic gates",
-    "title": "How Logic Gates Work: The Building Blocks of Your Phone",
-    "youtube_id": "y9TStmbQ4bc"
-  },
-  {
-    "date": "2026-11-02",
-    "topic": "oscilloscope",
-    "title": "How an Oscilloscope Works: The Ultimate Guide for Students",
-    "youtube_id": "xF5kmJeyRZY"
-  },
-  {
-    "date": "2026-11-02",
-    "topic": "refrigerator",
-    "title": "How a Refrigerator Works: The Heat Pump Physics",
-    "youtube_id": "7m1HbuujhmI"
-  },
-  {
-    "date": "2026-11-02",
-    "topic": "LED TV",
-    "title": "How LED TV Works: Inside the Screen for Students",
-    "youtube_id": "P_M0D3-9LLw"
-  },
-  {
     "date": "2026-11-03",
     "topic": "phone camera",
     "title": "How a Phone Camera Works - The Physics Inside",
@@ -424,5 +400,11 @@
     "topic": "Transistor Game Strategies And How Transistors Actually Work",
     "title": "Transistor Game: How NPN & PNP Actually Work (The Invisible Gatekeeper)",
     "youtube_id": "xUA9S2nCxsQ"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "ece projects",
+    "title": "60% of Projects Fail: The One Wiring Mistake Beginners Make",
+    "youtube_id": "2_W_CKueP2E"
   }
 ]
