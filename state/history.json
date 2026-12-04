@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "topic": "phone camera",
-    "title": "How a Phone Camera Works - The Physics Inside",
-    "youtube_id": "Sl7OUyk5faU"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "electric scooter",
-    "title": "How an Electric Scooter Works - The Electronics Inside",
-    "youtube_id": "JSdfj4qb6ag"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "phone charger (SMPS)",
-    "title": "How a Phone Charger (SMPS) Works: The Tiny Giant Inside",
-    "youtube_id": "2MBpkcEeJMk"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "lead-acid car battery",
-    "title": "How a Lead-Acid Car Battery Works (Explained Simply)",
-    "youtube_id": "ZIqmrNHsXuk"
-  },
-  {
     "date": "2026-11-04",
     "topic": "hydroelectric power",
     "title": "How Hydroelectric Power Works: From River to Light Bulb",
@@ -406,5 +382,11 @@
     "topic": "ece projects",
     "title": "60% of Projects Fail: The One Wiring Mistake Beginners Make",
     "youtube_id": "2_W_CKueP2E"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Inverter Air Conditioner Working Principle",
+    "title": "Inverter AC vs Normal AC: The 50% Energy Savings Secret",
+    "youtube_id": "vFrO0Wc2BKw"
   }
 ]
