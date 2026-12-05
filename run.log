@@ -1,0 +1,178 @@
+2026-12-05 12:04:02,659 INFO Already scheduled: ['2026-11-09T12:00:00+05:30', '2026-11-09T15:00:00+05:30', '2026-11-09T18:00:00+05:30', '2026-11-10T12:00:00+05:30', '2026-11-10T15:00:00+05:30', '2026-11-10T18:00:00+05:30', '2026-11-11T12:00:00+05:30', '2026-11-11T18:00:00+05:30', '2026-11-12T12:00:00+05:30', '2026-11-12T18:00:00+05:30', '2026-11-13T12:00:00+05:30', '2026-11-13T18:00:00+05:30', '2026-11-14T12:00:00+05:30', '2026-11-14T18:00:00+05:30', '2026-11-15T12:00:00+05:30', '2026-11-15T18:00:00+05:30']
+2026-12-05 12:04:07,696 INFO Channel winners: The Working of Filters | From Pulsating DC to Smoo (45246); Types of Filters in Electronics | Low Pass, High P (3974); What Is a Clipper? | How Does a Clipper Actually W (3720); What are Voltage Regulators? 🔌 | Analog Electronic (2713); Biased Clamper Circuit | Positive & Negative Bias  (1130); What Is a Rectifier? | AC to DC Explained for Begi (1088)
+2026-12-05 12:04:11,739 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:11,745 INFO Search-led topic: how batteries work adam jacobson (targets 'how batteries work adam jacobson')
+2026-12-05 12:04:12,227 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:12,227 INFO Skipping 'how batteries work adam jacobson': the channel already has 'How Batteries Work: The Engineering Trade-Off That Kills Your Phone'
+2026-12-05 12:04:13,849 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:13,852 INFO Search-led topic: op amp problems (targets 'op amp problems')
+2026-12-05 12:04:14,354 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:14,354 INFO Skipping 'op amp problems': the channel already has 'How Op-Amps Work: The Differential Amplifier Explained Simply'
+2026-12-05 12:04:16,093 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:16,097 INFO Search-led topic: ece projects for 3rd year students (targets 'ece projects for 3rd year students')
+2026-12-05 12:04:19,150 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:19,659 INFO Search demand for 'ece projects for 3rd year students': median 115,426 views of the top 10 results (want 50,000-1,000,000)
+2026-12-05 12:04:31,582 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:04:31,582 WARNING Draft unusable (0 words, on topic: False) - writing it again
+2026-12-05 12:05:04,417 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:05:20,108 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: Step 3: Incorrectly stated electrolytic capacitor orientation (said longer leg/stripe is positive/anode connecting to higher voltage, which is correct, but the surrounding context needed stricter enforcement and explicit warning about reversal consequences as per safety review).
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: Step 3: Incorrectly stated diode arrow direction (said arrow points in direction of conventional current flow, which is correct, but failed to explicitly state the stripe indicates cathode/negative side in the context of rectifier diodes as a critical polarity check).
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: Script does not explicitly warn that reversing capacitor polarity can cause explosion or circuit damage (critical safety omission).
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: Script does not explicitly state that for rectifier diodes, the stripe indicates the cathode (negative side) and current flows anode to cathode.
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: The script mentions 'Define the Problem' but does not provide a concrete example of a bounded, measurable problem statement with specific hardware constraints (power, time), making it vague for students.
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: The script lacks a final safety check or explicit warning about the dangers of incorrect polarity connections before the viewer builds.
+2026-12-05 12:05:20,108 INFO Fact-check 1 fix: The script promises a 'formula' but the structure is loose and theoretical rather than a strict, step-by-step 'how-to' guide with explicit commands/checks as required by the channel's strict style guide.
+2026-12-05 12:05:35,222 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:05:35,223 INFO Fact-check 2 fix: Step 3: Missing explicit warning that reversing an electrolytic capacitor can cause it to explode or damage the entire circuit, which is critical given the viewer's earlier catch on this exact mistake.
+2026-12-05 12:05:35,223 INFO Fact-check 2 fix: Step 3: Diode polarity description needed to explicitly state the stripe indicates the cathode (negative side) and current flows from anode to cathode, reinforcing the conventional current direction rule.
+2026-12-05 12:05:35,223 INFO Fact-check 2 fix: Step 4: The 'Simulate before you Build' section was missing a 'final check' verification step after simulation to compare node voltages against the block diagram.
+2026-12-05 12:05:35,223 INFO Fact-check 2 fix: Conclusion/Recap: The recap statement was slightly vague on the 'final check' aspect and did not explicitly tie the simulation step to a physical verification before building.
+2026-12-05 12:05:35,223 INFO Fact-check 2 fix: Safety: The original script had no electrical safety section. Added a dedicated safety warning at the end covering polarity reversal, voltage ratings, and basic workspace safety to comply with the requirement to include electrical safety where relevant.
+2026-12-05 12:05:45,375 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:05:45,460 INFO People search for: ece projects for 3rd year students; best mini projects for ece 3rd year students; ece final year projects
+2026-12-05 12:05:45,808 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-05 12:05:45,809 INFO Title polished: ECE Projects for 3rd Year Students | The System Design Formula Every Student Needs -> The System Design Formula Every ECE Student Needs
+2026-12-05 12:05:45,809 INFO YouTube title: The System Design Formula Every ECE Student Needs
+2026-12-05 12:05:46,857 INFO Created notebook e2c7c7ab-f884-421e-9a3c-9b3d03a35cac
+2026-12-05 12:05:49,373 INFO Script added as source
+2026-12-05 12:05:51,530 INFO Started cinematic video generation (task 016806a9-ed4f-43dd-89ad-86915f0850ed)
+2026-12-05 12:05:51,532 INFO Waiting for cinematic video (can take 30+ minutes)
+2026-12-05 12:35:46,686 INFO Downloaded cinematic video to output/video_raw.mp4
+2026-12-05 12:35:48,851 INFO Started NotebookLM Short (task 44646bc8-f0a1-407f-b8a8-d50eb1995601)
+2026-12-05 12:48:12,798 INFO Downloaded NotebookLM Short to output/short_raw.mp4
+2026-12-05 12:48:17,117 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-05 12:48:18,807 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-05 12:48:19,812 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-05 12:48:53,214 INFO Watermark removal: 0%
+2026-12-05 12:48:58,220 INFO Watermark removal: 1%
+2026-12-05 12:49:03,227 INFO Watermark removal: 2%
+2026-12-05 12:49:13,241 INFO Watermark removal: 3%
+2026-12-05 12:49:18,247 INFO Watermark removal: 4%
+2026-12-05 12:49:23,255 INFO Watermark removal: 5%
+2026-12-05 12:49:28,582 INFO Watermark removal: 7%
+2026-12-05 12:49:33,588 INFO Watermark removal: 8%
+2026-12-05 12:49:38,595 INFO Watermark removal: 9%
+2026-12-05 12:49:43,601 INFO Watermark removal: 10%
+2026-12-05 12:49:48,609 INFO Watermark removal: 11%
+2026-12-05 12:49:58,622 INFO Watermark removal: 12%
+2026-12-05 12:50:03,628 INFO Watermark removal: 13%
+2026-12-05 12:50:08,634 INFO Watermark removal: 14%
+2026-12-05 12:50:13,640 INFO Watermark removal: 16%
+2026-12-05 12:50:18,646 INFO Watermark removal: 17%
+2026-12-05 12:50:23,654 INFO Watermark removal: 18%
+2026-12-05 12:50:28,926 INFO Watermark removal: 20%
+2026-12-05 12:50:33,933 INFO Watermark removal: 21%
+2026-12-05 12:50:38,939 INFO Watermark removal: 22%
+2026-12-05 12:50:43,945 INFO Watermark removal: 23%
+2026-12-05 12:50:48,951 INFO Watermark removal: 25%
+2026-12-05 12:50:53,959 INFO Watermark removal: 26%
+2026-12-05 12:50:58,964 INFO Watermark removal: 27%
+2026-12-05 12:51:03,972 INFO Watermark removal: 28%
+2026-12-05 12:51:08,979 INFO Watermark removal: 30%
+2026-12-05 12:51:13,986 INFO Watermark removal: 31%
+2026-12-05 12:51:18,993 INFO Watermark removal: 32%
+2026-12-05 12:51:23,999 INFO Watermark removal: 33%
+2026-12-05 12:51:29,320 INFO Watermark removal: 34%
+2026-12-05 12:51:34,326 INFO Watermark removal: 36%
+2026-12-05 12:51:39,333 INFO Watermark removal: 37%
+2026-12-05 12:51:44,340 INFO Watermark removal: 38%
+2026-12-05 12:51:49,346 INFO Watermark removal: 39%
+2026-12-05 12:51:54,353 INFO Watermark removal: 41%
+2026-12-05 12:51:59,359 INFO Watermark removal: 42%
+2026-12-05 12:52:04,365 INFO Watermark removal: 43%
+2026-12-05 12:52:09,372 INFO Watermark removal: 44%
+2026-12-05 12:52:14,379 INFO Watermark removal: 46%
+2026-12-05 12:52:19,385 INFO Watermark removal: 47%
+2026-12-05 12:52:24,391 INFO Watermark removal: 48%
+2026-12-05 12:52:29,676 INFO Watermark removal: 50%
+2026-12-05 12:52:34,683 INFO Watermark removal: 51%
+2026-12-05 12:52:39,690 INFO Watermark removal: 52%
+2026-12-05 12:52:44,697 INFO Watermark removal: 53%
+2026-12-05 12:52:49,704 INFO Watermark removal: 54%
+2026-12-05 12:52:54,710 INFO Watermark removal: 55%
+2026-12-05 12:52:59,716 INFO Watermark removal: 56%
+2026-12-05 12:53:04,723 INFO Watermark removal: 57%
+2026-12-05 12:53:09,729 INFO Watermark removal: 58%
+2026-12-05 12:53:14,735 INFO Watermark removal: 60%
+2026-12-05 12:53:19,742 INFO Watermark removal: 61%
+2026-12-05 12:53:24,748 INFO Watermark removal: 62%
+2026-12-05 12:53:30,063 INFO Watermark removal: 63%
+2026-12-05 12:53:35,069 INFO Watermark removal: 65%
+2026-12-05 12:53:40,077 INFO Watermark removal: 66%
+2026-12-05 12:53:45,082 INFO Watermark removal: 67%
+2026-12-05 12:53:50,089 INFO Watermark removal: 68%
+2026-12-05 12:53:55,095 INFO Watermark removal: 70%
+2026-12-05 12:54:00,100 INFO Watermark removal: 71%
+2026-12-05 12:54:05,107 INFO Watermark removal: 72%
+2026-12-05 12:54:10,114 INFO Watermark removal: 73%
+2026-12-05 12:54:20,126 INFO Watermark removal: 74%
+2026-12-05 12:54:25,437 INFO Watermark removal: 76%
+2026-12-05 12:54:30,443 INFO Watermark removal: 77%
+2026-12-05 12:54:40,458 INFO Watermark removal: 78%
+2026-12-05 12:54:45,465 INFO Watermark removal: 80%
+2026-12-05 12:54:50,472 INFO Watermark removal: 81%
+2026-12-05 12:54:55,479 INFO Watermark removal: 82%
+2026-12-05 12:55:00,485 INFO Watermark removal: 83%
+2026-12-05 12:55:05,491 INFO Watermark removal: 84%
+2026-12-05 12:55:10,498 INFO Watermark removal: 86%
+2026-12-05 12:55:15,505 INFO Watermark removal: 87%
+2026-12-05 12:55:20,510 INFO Watermark removal: 88%
+2026-12-05 12:55:25,819 INFO Watermark removal: 89%
+2026-12-05 12:55:30,826 INFO Watermark removal: 91%
+2026-12-05 12:55:35,832 INFO Watermark removal: 92%
+2026-12-05 12:55:40,838 INFO Watermark removal: 94%
+2026-12-05 12:55:45,845 INFO Watermark removal: 95%
+2026-12-05 12:55:55,856 INFO Watermark removal: 97%
+2026-12-05 12:56:00,872 INFO Watermark removal: 98%
+2026-12-05 12:56:05,879 INFO Watermark removal: 99%
+2026-12-05 12:56:10,884 INFO Clicking 'Download Clean Video'
+2026-12-05 12:56:19,570 INFO Downloaded clean video after 479s
+2026-12-05 12:56:19,780 INFO Website result: {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 489.105125, 'has_audio': True} (original {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 492.146939, 'has_audio': True})
+2026-12-05 12:56:19,832 INFO Adding channel name watermark: GetYr_ECE
+2026-12-05 13:00:22,620 INFO Added intro + video_final_main + outro
+2026-12-05 13:00:22,620 INFO Edited video saved to output/video_final.mp4
+2026-12-05 13:00:22,856 INFO Thumbnail candidate at 0.5s: detail 30.7
+2026-12-05 13:00:23,096 INFO Thumbnail candidate at 1.0s: detail 30.7
+2026-12-05 13:00:23,345 INFO Thumbnail candidate at 1.5s: detail 30.7
+2026-12-05 13:00:23,615 INFO Thumbnail candidate at 2.0s: detail 30.7
+2026-12-05 13:00:23,894 INFO Thumbnail candidate at 2.5s: detail 30.7
+2026-12-05 13:00:24,181 INFO Thumbnail candidate at 3.0s: detail 30.7
+2026-12-05 13:00:24,493 INFO Thumbnail candidate at 3.5s: detail 42.4
+2026-12-05 13:00:24,839 INFO Thumbnail candidate at 4.0s: detail 41.1
+2026-12-05 13:00:25,250 INFO Thumbnail candidate at 5.0s: detail 43.6
+2026-12-05 13:00:25,293 INFO Thumbnail taken from the video at 5.0s -> output/thumbnail.jpg
+2026-12-05 13:00:26,846 INFO Upload 11%
+2026-12-05 13:00:27,022 INFO Upload 23%
+2026-12-05 13:00:27,342 INFO Upload 35%
+2026-12-05 13:00:27,538 INFO Upload 47%
+2026-12-05 13:00:27,718 INFO Upload 59%
+2026-12-05 13:00:27,876 INFO Upload 71%
+2026-12-05 13:00:28,055 INFO Upload 83%
+2026-12-05 13:00:28,246 INFO Upload 95%
+2026-12-05 13:00:28,914 INFO Uploaded: https://youtu.be/MeW8GESl6bY (public)
+2026-12-05 13:00:34,025 INFO Thumbnail set
+2026-12-05 13:00:34,554 INFO Added to playlist: How Technology Works
+2026-12-05 13:00:37,554 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-05 13:00:39,291 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-05 13:00:40,297 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-05 13:00:48,749 INFO Watermark removal: 7%
+2026-12-05 13:00:53,755 INFO Watermark removal: 16%
+2026-12-05 13:00:58,761 INFO Watermark removal: 23%
+2026-12-05 13:01:03,768 INFO Watermark removal: 33%
+2026-12-05 13:01:08,774 INFO Watermark removal: 43%
+2026-12-05 13:01:13,782 INFO Watermark removal: 54%
+2026-12-05 13:01:18,790 INFO Watermark removal: 64%
+2026-12-05 13:01:23,797 INFO Watermark removal: 73%
+2026-12-05 13:01:28,803 INFO Watermark removal: 84%
+2026-12-05 13:01:33,811 INFO Watermark removal: 94%
+2026-12-05 13:01:38,816 INFO Clicking 'Download Clean Video'
+2026-12-05 13:01:47,259 INFO Downloaded clean video after 66s
+2026-12-05 13:01:47,450 INFO Website result: {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 66.873469, 'has_audio': True} (original {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 69.915283, 'has_audio': True})
+2026-12-05 13:02:01,199 INFO Using NotebookLM's Short (watermark removed)
+2026-12-05 13:02:03,096 INFO Uploaded: https://youtu.be/qnyGNS8aLBU (public)
+2026-12-05 13:02:03,097 INFO Short uploaded: https://youtu.be/qnyGNS8aLBU
+2026-12-05 13:03:06,984 WARNING Instagram direct upload failed: Instagram upload failed (400): {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} - trying the public-link method
+2026-12-05 13:04:12,433 INFO Instagram Reel posted via link (id 18126027499730942)
+2026-12-05 13:04:14,069 INFO Done: The System Design Formula Every ECE Student Needs
+2026-12-05 13:04:15,521 INFO Deleted old NotebookLM notebook e2c7c7ab-f884-421e-9a3c-9b3d03a35cac
