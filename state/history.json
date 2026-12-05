@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "topic": "hydroelectric power",
-    "title": "How Hydroelectric Power Works: From River to Light Bulb",
-    "youtube_id": "ojTZqUt6n7E"
-  },
-  {
-    "date": "2026-11-04",
-    "topic": "sensor",
-    "title": "How Sensors Work: From Light to Electricity (Explained Simply)",
-    "youtube_id": "tQeHSV5Nsd8"
-  },
-  {
-    "date": "2026-11-04",
-    "topic": "car keyless entry",
-    "title": "How Car Keyless Entry Works (Explained Simply)",
-    "youtube_id": "jjQdLWQrwQk"
-  },
-  {
-    "date": "2026-11-04",
-    "topic": "lift (elevator)",
-    "title": "How a Lift (Elevator) Works | Physics & Engineering Explained",
-    "youtube_id": "otO7UZvzdoE"
-  },
-  {
     "date": "2026-11-05",
     "topic": "soldering",
     "title": "How Soldering Works: The Science of Electronic Connections",
@@ -388,5 +364,11 @@
     "topic": "Inverter Air Conditioner Working Principle",
     "title": "Inverter AC vs Normal AC: The 50% Energy Savings Secret",
     "youtube_id": "vFrO0Wc2BKw"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "ece projects for 3rd year students",
+    "title": "The System Design Formula Every ECE Student Needs",
+    "youtube_id": "MeW8GESl6bY"
   }
 ]
