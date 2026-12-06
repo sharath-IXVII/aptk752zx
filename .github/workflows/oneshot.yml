@@ -5,6 +5,12 @@ name: Analog one-shot (render all chapters, join, upload)
 on:
   workflow_dispatch:
     inputs:
+      dir:
+        description: "Episode folder in gptk755blend/studio/explainer/episodes (oneshot, network, vlsi, ...)"
+        default: "oneshot"
+      title:
+        description: "YouTube title"
+        default: "Analog Electronics One Shot | Complete Course From Zero to Placement Level"
       upload:
         description: "Upload to YouTube as PRIVATE when done (make public after checking)"
         type: boolean
@@ -20,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {repository: sharath11yr/gptk755blend}
       - id: l
-        run: echo "c=$(cd studio/explainer/episodes/oneshot && ls c*.json | sed 's/.json$//' | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+        run: echo "c=$(cd studio/explainer/episodes/${{ inputs.dir }} && ls *.json | grep -v order | sed 's/.json$//' | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
 
   render:
     needs: list
@@ -40,7 +46,7 @@ jobs:
         with: {python-version: "3.11"}
       - name: Render chapter
         run: |
-          EP="episodes/oneshot/${{ matrix.ch }}.json"
+          EP="episodes/${{ inputs.dir }}/${{ matrix.ch }}.json"
           npm ci || npm install
           sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
           pip install -q edge-tts "kokoro>=0.9.4" soundfile
@@ -94,10 +100,10 @@ jobs:
           ONESHOT_DRY: ${{ inputs.upload && '0' || '1' }}
         run: |
           pip install -q python-dotenv google-api-python-client google-auth httpx
-          python -m pipeline.oneshot upload oneshot.mp4 durations.json blend/studio/explainer/episodes/oneshot
+          ONESHOT_TITLE="${{ inputs.title }}" python -m pipeline.oneshot upload oneshot.mp4 durations.json blend/studio/explainer/episodes/${{ inputs.dir }}
           if [ -f state/oneshot.json ]; then
             git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add state/oneshot.json && git commit -qm "One-shot uploaded [skip ci]" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q && break; sleep $((i*5)); done
+            mv state/oneshot.json "state/oneshot_${{ inputs.dir }}.json"; git add state/oneshot_*.json && git commit -qm "One-shot uploaded: ${{ inputs.dir }} [skip ci]" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q && break; sleep $((i*5)); done
           fi
       - name: Low-res preview for checking
         run: ffmpeg -y -loglevel error -i oneshot.mp4 -vf scale=640:-2 -c:v libx264 -crf 32 -preset veryfast -c:a aac -b:a 64k preview.mp4
