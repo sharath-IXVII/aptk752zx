@@ -1,0 +1,37 @@
+{
+  "title": "Build a $30 ESP32 Drone in 60 Minutes",
+  "cover_text": "ESP32 DRONE BUILD",
+  "short_hook": "Build a flying drone for $30 in 60 minutes.",
+  "description": "In this video, we build an ESP32 drone from scratch. We gather the parts including the ESP32 development board, four 920kV brushless motors, and four 10-inch propellers. We connect the ESCs to the motors and power distribution board, wire the MPU6050 flight controller, and connect the receiver. We power the system and test the motors, upload basic test code to the ESP32 Arduino IDE, and calibrate the ESCs. By the end, you will have assembled the hardware, flashed the firmware, and be ready for your first controlled flight.\n\nAbout GetYr_ECE: how everyday electronics really work - chargers, fans, phones, chips and networks, accurately and in depth. New videos every day.\nSubscribe and turn on notifications so you never miss a video.\n\n#ESP32 #DIYDrone #Electronics #Esp32Drone #Esp32DroneProject #Esp32DroneWithCamera #Esp32DroneDetector #Esp32DronebotWorkshop #Esp32DroneKit #Esp32DroneFlightController #Esp32DroneDetection #Esp32DroneController #Esp32DroneBuild #DroneBuild #Esp32Quadcopter",
+  "hashtags": [
+    "#ESP32",
+    "#DIYDrone",
+    "#Electronics"
+  ],
+  "tags": [
+    "esp32 drone",
+    "esp32 drone project",
+    "esp32 drone with camera",
+    "esp32 drone detector",
+    "esp32 dronebot workshop",
+    "esp32 drone kit",
+    "esp32 drone flight controller",
+    "esp32 drone detection",
+    "esp32 drone controller",
+    "esp32 drone build",
+    "drone build",
+    "esp32 quadcopter",
+    "how to make a drone",
+    "esp32 flight controller",
+    "brushless motor",
+    "MPU6050 drone",
+    "DIY electronics",
+    "electronics project",
+    "how technology works",
+    "RC drone",
+    "ubec",
+    "esc calibration",
+    "Arduino drone"
+  ],
+  "playlist": "How Technology Works"
+}

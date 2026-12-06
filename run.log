@@ -1,0 +1,151 @@
+2026-12-06 09:03:33,197 INFO Already scheduled: ['2026-11-09T12:00:00+05:30', '2026-11-09T15:00:00+05:30', '2026-11-09T18:00:00+05:30', '2026-11-10T12:00:00+05:30', '2026-11-10T15:00:00+05:30', '2026-11-10T18:00:00+05:30', '2026-11-11T12:00:00+05:30', '2026-11-11T18:00:00+05:30', '2026-11-12T12:00:00+05:30', '2026-11-12T18:00:00+05:30', '2026-11-13T12:00:00+05:30', '2026-11-13T18:00:00+05:30', '2026-11-14T12:00:00+05:30', '2026-11-14T18:00:00+05:30', '2026-11-15T12:00:00+05:30', '2026-11-15T18:00:00+05:30']
+2026-12-06 09:03:37,472 INFO Channel winners: Types of Filters in Electronics | Low Pass, High P (3978); Biased Clamper Circuit | Positive & Negative Bias  (1130); Linear Voltage Regulator | How It Works, 7805, LM3 (1063); 230V vs 400V vs 440V — What Do These Actually Mean (1030); Low Pass Filter & Numericals | RC Low Pass Filter  (1021); Types of Voltage Regulators Explained | Linear, Se (944)
+2026-12-06 09:03:41,465 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:41,482 INFO Search-led topic: How Electric Car Batteries Work: Chemistry, Charging & Longevity (targets 'electric car battery change in china')
+2026-12-06 09:03:41,836 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:41,837 INFO Skipping 'How Electric Car Batteries Work: Chemistry, Charging & Longevity': the channel already has 'Electric Car Battery Fire: Why They Burn for Hours'
+2026-12-06 09:03:43,527 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:43,545 INFO Search-led topic: Arduino Nano Pinout and Power Connections Explained (targets 'arduino coding')
+2026-12-06 09:03:43,849 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:44,479 INFO Search demand for 'arduino coding': median 1,743,686 views of the top 10 results (want 50,000-1,000,000)
+2026-12-06 09:03:46,173 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:46,190 INFO Search-led topic: How to build and program an ESP32 drone (targets 'esp32 drone')
+2026-12-06 09:03:46,453 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:03:47,001 INFO Search demand for 'esp32 drone': median 297,769 views of the top 10 results (want 50,000-1,000,000)
+2026-12-06 09:04:05,606 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:04:20,775 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 2: The script states 'The order does not matter for the physical connection' for motor-to-ESC wiring. This is misleading and dangerous. Swapping two wires changes motor rotation direction, but the physical order of U/V/W or M1/M2/M3 must match the ESC labeling to avoid short circuits or incorrect phasing. The script should instruct the user to match the physical wire order to the ESC labels or document the swapping procedure explicitly as a fix for direction, not as a default connection method.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 4: The script connects the MPU6050 VCC pin to the 5V output from the UBEC. The MPU6050 is a 3.3V sensor. Connecting 5V to VCC will permanently damage the sensor. The script must instruct connecting VCC to the 3.3V rail or using a logic level converter.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 4: The script states 'If your ESP32 board has a separate 3.3-volt pin, you can connect the VCC pin there'. This is vague. The script must explicitly state which pin is 3.3V and warn about overvoltage if 5V is accidentally applied.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 5: The script describes receiver pinout as 'first pin is power, middle pins are signals... last pin is ground'. This is vague and risks reverse polarity connection. The script must explicitly state which wire connects to which rail (e.g., 'red wire to 5V rail, black wire to ground rail') and explicitly label the signal pin connections to the ESP32 GPIOs.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 6: The script instructs selecting 'USBasp' as the Programmer. Most ESP32 boards use USB CDC or a built-in USB-JTAG controller. Selecting 'USBasp' without an external USBasp programmer will prevent uploading code. The script must specify the correct programmer selection for the specific board or instruct leaving it on default.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 6: The script instructs installing 'Adafruit SSD1306' if 'Wire.begin' is not found. This is incorrect troubleshooting. The Wire library is part of the ESP32 core. Installing an OLED library will not fix a missing Wire library. The script must instruct checking the ESP32 board manager installation or installing the correct I2C library for the architecture.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 7: The script references 'setSleepEnabled'. The MPU6050 library by jrowberg typically uses 'setSleepEnabled(true/false)', but the function name or usage might vary slightly depending on the specific library version, or the user might be looking at the wrong example. The script must provide the exact, correct function call or code snippet to wake the sensor.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 8: The ESC calibration procedure described ('move throttle to lowest, wait 2s, move to highest, wait 2s') is incomplete. Standard ESC calibration usually requires a specific sequence involving the transmitter throttle trim, a beep pattern confirmation, and often a full power cycle. The script's simplified version will likely fail or cause erratic behavior. The script must provide the correct, standard ESC calibration procedure.
+2026-12-06 09:04:20,775 INFO Fact-check 1 fix: Step 9: The script says 'Move the throttle stick to the lowest position and yaw the drone left or right to arm the motors.' Arming typically requires the throttle stick at minimum AND a specific yaw or pitch input, or a bind button press, depending on the firmware. The description is vague and potentially unsafe if the user tries to arm without proper conditions.
+2026-12-06 09:04:36,517 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 4: Incorrectly stated that the MPU6050 VCC should connect to the 3.3-volt output from the UBEC without explicitly warning that connecting 5 volts will permanently damage the sensor. The script later mentions the 5-volt rail for the receiver, creating a risk of user error.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 4: The script describes the MPU6050 module marking as a 'minus sign or a square pad' for ground, which is vague and potentially misleading. The orientation of electrolytic capacitors and specific pin markings on modules must be explicit.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 5: The script states 'Connect the power pin (usually red) to the 5-volt rail' for the receiver without explicitly confirming the UBEC output capability or warning about back-powering the flight controller if not isolated.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 6: The instruction 'Leave this on "USB CDC" or the default programmer' is vague. The Arduino IDE programmer setting must match the hardware; leaving it on default can cause upload failures for many users.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 6: The error troubleshooting for 'Wire.begin' not found incorrectly suggests checking the Board Manager as the primary fix. The Wire library is hardware-dependent on the ESP32; if it's not found, the board package installation or core selection is wrong, not just a manager update.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 7: The script instructs to change 'setSleepEnabled' to 'setSleepEnabled(false)' but does not provide the full context of where this line exists in the example code, risking users breaking the sketch syntax.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 8: The ESC calibration instructions state 'Move your throttle stick on your remote to the lowest position... Wait two seconds. Now, move the throttle stick to the highest position.' This sequence is often incorrect for modern BLHeli_S or similar firmwares which require a specific beep sequence or button press, not just moving sticks.
+2026-12-06 09:04:36,517 INFO Fact-check 2 fix: Step 9: The arming instruction 'Yaw the drone left or right, or press the bind/arm button on your transmitter, to arm the motors' is vague. Arming procedures vary significantly between flight controller firmware (Betaflight, ArduPilot) and transmitter brands.
+2026-12-06 09:04:38,894 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:04:38,947 INFO People search for: esp32 drone; esp32 drone project; esp32 drone with camera; esp32 drone detector; esp32 dronebot workshop; esp32 drone kit
+2026-12-06 09:04:39,268 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-06 09:04:39,268 INFO Title polished: ESP32 Drone Build | $30 DIY Quadcopter in Under 1 Hour -> Build a $30 ESP32 Drone in 60 Minutes
+2026-12-06 09:04:39,269 INFO YouTube title: Build a $30 ESP32 Drone in 60 Minutes
+2026-12-06 09:04:40,150 INFO Created notebook 6c7ea6fe-cbca-4bd9-b1c8-9ff596c4493e
+2026-12-06 09:04:41,856 INFO Script added as source
+2026-12-06 09:04:43,508 INFO Started cinematic video generation (task ede7529a-d31b-4f5c-895f-36eec7871ff8)
+2026-12-06 09:04:43,509 INFO Waiting for cinematic video (can take 30+ minutes)
+2026-12-06 09:31:28,466 INFO Downloaded cinematic video to output/video_raw.mp4
+2026-12-06 09:31:30,082 INFO Started NotebookLM Short (task 6c1cbdde-9cad-4737-a781-0b22c0e56d83)
+2026-12-06 09:46:52,515 INFO Downloaded NotebookLM Short to output/short_raw.mp4
+2026-12-06 09:46:55,600 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-06 09:46:57,249 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-06 09:46:58,255 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-06 09:47:16,648 INFO Watermark removal: 0%
+2026-12-06 09:47:21,656 INFO Watermark removal: 2%
+2026-12-06 09:47:26,663 INFO Watermark removal: 3%
+2026-12-06 09:47:31,670 INFO Watermark removal: 4%
+2026-12-06 09:47:36,676 INFO Watermark removal: 6%
+2026-12-06 09:47:41,682 INFO Watermark removal: 7%
+2026-12-06 09:47:46,688 INFO Watermark removal: 9%
+2026-12-06 09:47:51,694 INFO Watermark removal: 10%
+2026-12-06 09:47:56,701 INFO Watermark removal: 12%
+2026-12-06 09:48:01,706 INFO Watermark removal: 14%
+2026-12-06 09:48:07,043 INFO Watermark removal: 16%
+2026-12-06 09:48:12,049 INFO Watermark removal: 17%
+2026-12-06 09:48:17,054 INFO Watermark removal: 19%
+2026-12-06 09:48:22,061 INFO Watermark removal: 22%
+2026-12-06 09:48:27,067 INFO Watermark removal: 24%
+2026-12-06 09:48:32,072 INFO Watermark removal: 26%
+2026-12-06 09:48:37,078 INFO Watermark removal: 29%
+2026-12-06 09:48:42,083 INFO Watermark removal: 31%
+2026-12-06 09:48:47,089 INFO Watermark removal: 32%
+2026-12-06 09:48:52,094 INFO Watermark removal: 34%
+2026-12-06 09:48:57,100 INFO Watermark removal: 37%
+2026-12-06 09:49:02,105 INFO Watermark removal: 39%
+2026-12-06 09:49:07,473 INFO Watermark removal: 42%
+2026-12-06 09:49:12,478 INFO Watermark removal: 44%
+2026-12-06 09:49:17,484 INFO Watermark removal: 46%
+2026-12-06 09:49:22,490 INFO Watermark removal: 47%
+2026-12-06 09:49:27,495 INFO Watermark removal: 49%
+2026-12-06 09:49:32,501 INFO Watermark removal: 51%
+2026-12-06 09:49:37,507 INFO Watermark removal: 53%
+2026-12-06 09:49:42,513 INFO Watermark removal: 55%
+2026-12-06 09:49:47,520 INFO Watermark removal: 58%
+2026-12-06 09:49:52,525 INFO Watermark removal: 60%
+2026-12-06 09:49:57,529 INFO Watermark removal: 63%
+2026-12-06 09:50:02,535 INFO Watermark removal: 64%
+2026-12-06 09:50:07,879 INFO Watermark removal: 66%
+2026-12-06 09:50:12,885 INFO Watermark removal: 68%
+2026-12-06 09:50:17,890 INFO Watermark removal: 70%
+2026-12-06 09:50:22,896 INFO Watermark removal: 72%
+2026-12-06 09:50:27,901 INFO Watermark removal: 74%
+2026-12-06 09:50:32,908 INFO Watermark removal: 76%
+2026-12-06 09:50:37,914 INFO Watermark removal: 79%
+2026-12-06 09:50:42,920 INFO Watermark removal: 80%
+2026-12-06 09:50:47,925 INFO Watermark removal: 82%
+2026-12-06 09:50:52,931 INFO Watermark removal: 83%
+2026-12-06 09:50:57,937 INFO Watermark removal: 84%
+2026-12-06 09:51:02,944 INFO Watermark removal: 85%
+2026-12-06 09:51:08,320 INFO Watermark removal: 87%
+2026-12-06 09:51:13,327 INFO Watermark removal: 88%
+2026-12-06 09:51:18,332 INFO Watermark removal: 90%
+2026-12-06 09:51:23,339 INFO Watermark removal: 92%
+2026-12-06 09:51:28,344 INFO Watermark removal: 93%
+2026-12-06 09:51:33,349 INFO Watermark removal: 96%
+2026-12-06 09:51:38,356 INFO Watermark removal: 97%
+2026-12-06 09:51:43,361 INFO Watermark removal: 98%
+2026-12-06 09:51:48,364 INFO Clicking 'Download Clean Video'
+2026-12-06 09:51:56,455 INFO Downloaded clean video after 298s
+2026-12-06 09:51:56,663 INFO Website result: {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 329.816236, 'has_audio': True} (original {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 332.85805, 'has_audio': True})
+2026-12-06 09:51:56,727 INFO Adding channel name watermark: GetYr_ECE
+2026-12-06 09:54:16,102 INFO Added intro + video_final_main + outro
+2026-12-06 09:54:16,103 INFO Edited video saved to output/video_final.mp4
+2026-12-06 09:54:16,406 INFO Thumbnail candidate at 0.5s: detail 36.8
+2026-12-06 09:54:16,717 INFO Thumbnail candidate at 1.0s: detail 36.9
+2026-12-06 09:54:17,037 INFO Thumbnail candidate at 1.5s: detail 36.9
+2026-12-06 09:54:17,373 INFO Thumbnail candidate at 2.0s: detail 36.9
+2026-12-06 09:54:17,723 INFO Thumbnail candidate at 2.5s: detail 36.9
+2026-12-06 09:54:18,083 INFO Thumbnail candidate at 3.0s: detail 36.9
+2026-12-06 09:54:18,451 INFO Thumbnail candidate at 3.5s: detail 36.9
+2026-12-06 09:54:18,829 INFO Thumbnail candidate at 4.0s: detail 37.0
+2026-12-06 09:54:19,227 INFO Thumbnail candidate at 5.0s: detail 37.0
+2026-12-06 09:54:19,278 INFO Thumbnail taken from the video at 5.0s -> output/thumbnail.jpg
+2026-12-06 09:54:20,284 INFO Upload 21%
+2026-12-06 09:54:20,483 INFO Upload 42%
+2026-12-06 09:54:20,660 INFO Upload 63%
+2026-12-06 09:54:20,803 INFO Upload 85%
+2026-12-06 09:54:21,218 INFO Uploaded: https://youtu.be/g_aKLmH_L0c (public)
+2026-12-06 09:54:23,406 INFO Thumbnail set
+2026-12-06 09:54:24,142 INFO Added to playlist: How Technology Works
+2026-12-06 09:54:27,631 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-06 09:54:29,300 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-06 09:54:30,305 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-06 09:54:38,727 INFO Watermark removal: 5%
+2026-12-06 09:54:43,733 INFO Watermark removal: 13%
+2026-12-06 09:54:48,739 INFO Watermark removal: 20%
+2026-12-06 09:54:53,745 INFO Watermark removal: 29%
+2026-12-06 09:54:58,753 INFO Watermark removal: 36%
+2026-12-06 09:55:03,758 INFO Watermark removal: 45%
+2026-12-06 09:55:08,765 INFO Watermark removal: 54%
+2026-12-06 09:55:13,772 INFO Watermark removal: 62%
+2026-12-06 09:55:18,778 INFO Watermark removal: 70%
+2026-12-06 09:55:23,784 INFO Watermark removal: 78%
+2026-12-06 09:55:28,789 INFO Watermark removal: 86%
+2026-12-06 09:55:33,795 INFO Watermark removal: 94%
+2026-12-06 09:55:39,182 INFO Clicking 'Download Clean Video'
+2026-12-06 09:55:47,234 INFO Downloaded clean video after 76s
+2026-12-06 09:55:47,420 INFO Website result: {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 75.766712, 'has_audio': True} (original {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 78.831746, 'has_audio': True})
+2026-12-06 09:56:03,814 INFO Using NotebookLM's Short (watermark removed)
+2026-12-06 09:56:05,225 INFO Uploaded: https://youtu.be/NUNvlX_u5K4 (public)
+2026-12-06 09:56:05,227 INFO Short uploaded: https://youtu.be/NUNvlX_u5K4
+2026-12-06 09:57:16,491 WARNING Instagram direct upload failed: Instagram upload failed (400): {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} - trying the public-link method
+2026-12-06 09:58:21,937 INFO Instagram Reel posted via link (id 18119257541615257)
+2026-12-06 09:58:23,486 INFO Done: Build a $30 ESP32 Drone in 60 Minutes
+2026-12-06 09:58:24,430 INFO Deleted old NotebookLM notebook 6c7ea6fe-cbca-4bd9-b1c8-9ff596c4493e
