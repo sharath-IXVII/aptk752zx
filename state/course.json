@@ -95,7 +95,11 @@
   "analog2/a13_smps.json": {
    "id": "ICbTMatOFWU",
    "publish": "2026-11-27T15:34:07.183552+05:30"
+  },
+  "analog2/a14_voltage_multipliers.json": {
+   "id": "Vdf358i3_oQ",
+   "publish": "2026-12-06T14:47:17.611939+05:30"
   }
  },
- "last_slot": "2026-11-27T15:34:07.183575+05:30"
+ "last_slot": "2026-12-06T14:47:17.611958+05:30"
 }
