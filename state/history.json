@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "topic": "soldering",
-    "title": "How Soldering Works: The Science of Electronic Connections",
-    "youtube_id": "bad-zZCv5Ss"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "microcontroller",
-    "title": "How a Microcontroller Works: The Tiny Chip Inside Everything",
-    "youtube_id": "nTJo-blT5YQ"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "face unlock",
-    "title": "How Face Unlock Works: Inside Your Phone's Security",
-    "youtube_id": "5yR-4y4GjL4"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "electric charge",
-    "title": "How Electric Charge Works: The Invisible Force Explained",
-    "youtube_id": "GL-3wfjry5s"
-  },
-  {
     "date": "2026-11-06",
     "topic": "electric meter",
     "title": "How an Electric Meter Works: Inside the Energy Guardian",
@@ -370,5 +346,11 @@
     "topic": "ece projects for 3rd year students",
     "title": "The System Design Formula Every ECE Student Needs",
     "youtube_id": "MeW8GESl6bY"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "How to build and program an ESP32 drone",
+    "title": "Build a $30 ESP32 Drone in 60 Minutes",
+    "youtube_id": "g_aKLmH_L0c"
   }
 ]
