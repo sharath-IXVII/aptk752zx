@@ -99,7 +99,11 @@
   "analog2/a14_voltage_multipliers.json": {
    "id": "Vdf358i3_oQ",
    "publish": "2026-12-06T14:47:17.611939+05:30"
+  },
+  "analog2/a15_schottky.json": {
+   "id": "TP1f0GlJEJE",
+   "publish": "2026-12-06T18:51:09.902473+05:30"
   }
  },
- "last_slot": "2026-12-06T14:47:17.611958+05:30"
+ "last_slot": "2026-12-06T18:51:09.902491+05:30"
 }
