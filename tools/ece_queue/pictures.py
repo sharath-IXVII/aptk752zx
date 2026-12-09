@@ -562,6 +562,116 @@ PICS = {
 }
 
 
+
+# ------------------------------------------------------------------ drawn devices for what used to be tables
+def _last(e):
+    return e["beats"][-1]["step"]
+
+
+def P_ff(e, v):
+    m = re.match(r"(\w+) flip-flop, Q = (\d), inputs (.+?)\. Q after", e["beats"][0]["show"]) or re.match(r"(\w+) flip-flop, Q = (\d), inputs (.+?)\. Q after", e["yt"]["title"])
+    t, q, inp = m.group(1), m.group(2), m.group(3)
+    ins = [[a.split("=")[0].strip(), a.split("=")[1].strip()] for a in inp.split(",")]
+    qn = e["answer"].split("=")[1].strip(); A = _last(e)
+    why = {"0 0": "hold", "0 1": "reset", "1 0": "set"}
+    rule = {"JK": {"00": "J=K=0 → hold", "01": "K=1 → reset to 0", "10": "J=1 → set to 1", "11": "J=K=1 → toggle"}, "SR": {"10": "S=1 → set to 1"},
+            "D": {"0": "Q copies D", "1": "Q copies D"}, "T": {"0": "T=0 → hold", "1": "T=1 → toggle"}}[t]["".join(b for _, b in ins)]
+    return [I("ff", 520, 360, t=t, ins=ins, q=q, s=1.4, until=A - 1), I("ff", 520, 360, t=t, ins=ins, q=qn, edge=True, s=1.4, at=A, pop=False),
+            txt(500, 740, rule, s=56, color="violet", at=2), txt(925, 210, "Q now", s=30, color="dim", until=A - 1), txt(925, 210, "after ↑", s=30, color="hi", at=A)]
+
+
+def P_dec(e, v):
+    _, _, n, val = e["id"].split("_"); n, val = int(n), int(val); A = _last(e)
+    b = format(val, f"0{n}b")
+    return [I("dec", 470, 450, n=n, bits=b, lit=-1, until=A - 1), I("dec", 470, 450, n=n, bits=b, lit=val, at=A, pop=False),
+            txt(150, 450 + (n * 90) / 2 + 40, f"= {val}", s=48, color="violet", at=3)]
+
+
+def P_univ(e, v):
+    _, _, gate, tgt = e["id"].split("_"); cnt = int(e["answer"].split()[0]); A = _last(e)
+    w = min(200, 900 / cnt)
+    out = [I("gate", 300, 130, gt=tgt, s=1.3), txt(560, 130, "=", s=80), txt(760, 130, f"? × {gate}", s=60, color="violet", until=A - 1),
+           I("gate", 330, 390, gt=gate, s=1.2, at=1), line((150, 390), (200, 390), at=1), line((200, 340), (200, 440), at=1),
+           line((200, 340), (262, 340), at=1), line((200, 440), (262, 440), at=1), txt(720, 390, "= NOT", s=48, color="violet", at=1)]
+    out += [I("gate", 500 - (cnt - 1) * w / 2 + i * w, 680, gt=gate, s=min(1.0, w / 170), at=A) for i in range(cnt)]
+    out += [txt(760, 130, f"{cnt} × {gate}", s=60, color="hi", at=A)]
+    return out
+
+
+def P_pipe(e, v):
+    _, _, k, n = e["id"].split("_"); k, n = int(k), int(n); A = _last(e)
+    rows = 4; cols = k + rows - 1; cw = min(120, 860 / cols); ch = 90; x0 = 500 - cols * cw / 2; y0 = 120
+    cols_c = ["cyan", "violet", "gold", "green", "red", "dim"]
+    out = [txt(x0 + c * cw + cw / 2, y0 - 40, str(c + 1), s=28, color="dim") for c in range(cols)]
+    for r in range(rows):
+        out.append(txt(x0 - 50, y0 + r * ch + ch / 2, f"I{r + 1}", s=34, color="text", at=1 if r == 0 else 2))
+        for st in range(k):
+            out.append(box(x0 + (r + st) * cw + 4, y0 + r * ch + 6, cw - 8, ch - 12, fill=cols_c[st % 6], color=cols_c[st % 6], op=0.85, r=12, at=1 if r == 0 else 2))
+            out.append(txt(x0 + (r + st) * cw + cw / 2, y0 + r * ch + ch / 2, f"S{st + 1}", s=min(30, cw * 0.35), color="#ffffff", at=1 if r == 0 else 2))
+    out += [arrow((x0 + (k - 1) * cw + cw / 2, y0 + rows * ch + 90), (x0 + (k - 1) * cw + cw / 2, y0 + rows * ch + 10), color="hi", at=1),
+            txt(x0 + (k - 1) * cw + cw / 2, y0 + rows * ch + 120, f"first done: {k}", s=34, color="hi", at=1),
+            txt(500, 700, "then +1 instruction every cycle", s=40, color="violet", at=2), txt(500, 800, f"{k} + {n} − 1 = ?", s=56, color="text", at=3, until=A - 1),
+            txt(500, 800, f"{k} + {n} − 1 = {k + n - 1}", s=56, color="hi", at=A)]
+    return out
+
+
+def P_uart(e, v):
+    data = "10000010"  # 'A' = 0x41 sent LSB first
+    bits = ["0"] + list(data) + ["1"]; w = 88; x0 = 500 - 9 * w / 2
+    cols = ["red"] + ["cyan"] * 8 + ["green"]
+    out = [I("bit", x0 + i * w, 200, v=b, s=0.95, at=1) for i, b in enumerate(bits)]
+    out += [box(x0 + i * w - 42, 145, 84, 110, color=cols[i], sw=5, at=1) for i in range(10)]
+    out += [txt(x0, 100, "start", s=28, color="red", at=1), txt(x0 + 4.5 * w, 100, "8 data bits", s=30, color="cyan", at=1), txt(x0 + 9 * w, 100, "stop", s=28, color="green", at=1)]
+    out += [scope(60, 330, w=880, h=180, wave="bits", bits="1" + "".join(bits) + "11", cyc=1, still=True, title="on the wire", at=0)]
+    out += [I("laptop", 130, 680, s=0.9), I("chip", 870, 680, text="MCU", s=0.9), flow([(230, 680), (780, 680)], n=2, labels=["10 bits"], speed=4, at=0),
+            txt(500, 600, "10 bits ÷ baud", s=40, color="violet", at=2)]
+    return out
+
+
+def P_dmap(e, v):
+    _, _, kb, blk, addr = e["id"].split("_"); kb, blk, addr = int(kb), int(blk), int(addr); A = _last(e)
+    off = int(math.log2(blk)); idx = int(math.log2(kb * 1024 // blk)); tag = addr - idx - off
+    W = 900; x0 = 50; y = 160; px = W / addr
+    parts = [("tag", tag, "violet", A), ("index", idx, "cyan", 2), ("offset", off, "gold", 1)]
+    out = [box(x0, y, W, 120, color="dim", sw=4), txt(500, 80, f"{addr}-bit address", s=36, color="dim")]
+    x = x0
+    for nm, b, c, at in parts:
+        out += [box(x + 3, y + 3, b * px - 6, 114, fill=c, color=c, op=0.85, r=10, at=at), txt(x + b * px / 2, y + 60, str(b), s=52, color="#ffffff", at=at),
+                txt(x + b * px / 2, y + 170, nm, s=32, color=c, at=at)]
+        x += b * px
+    rows = 8; ys = 420
+    out += [box(300, ys + r * 50, 400, 44, fill="#e8eef6", color="line", r=8, at=2) for r in range(rows)]
+    out += [box(300, ys + 3 * 50, 400, 44, fill="cyan", color="cyan", op=0.5, r=8, at=2), arrow((180, ys + 3 * 50 + 22), (295, ys + 3 * 50 + 22), color="cyan", at=2, label="index → line", ls=26),
+            txt(500, ys + rows * 50 + 40, f"{kb * 1024 // blk} lines × {blk} bytes", s=32, color="dim", at=2)]
+    return out
+
+
+def P_gray(e, v):
+    def row(bs, y, flip, at):
+        return [I("bit", 420 + i * 100, y, v=c, s=0.9, at=at, hl=list(range(at, 9)) if i in flip else None) for i, c in enumerate(bs)]
+    return [I("wheel", 140, 380, spin=2, s=1.2),
+            txt(800, 120, "3 → 4", s=44, color="dim", at=1), *row("011", 230, [], 1), *row("100", 350, [0, 1, 2], 1), txt(760, 440, "binary: all 3 bits flip ✗", s=34, color="red", at=1),
+            *row("010", 560, [], 2), *row("110", 680, [0], 2), txt(760, 770, "Gray: 1 bit flips ✓", s=36, color="green", at=2)]
+
+
+def P_dennard(e, v):
+    sc = float(e["id"].split("_")[-1]); A = _last(e)
+    return [I("chip", 280, 300, text="", s=2.0), txt(280, 520, "before", s=32, color="dim"),
+            I("chip", 720, 300, text="", s=2.0 / sc, at=1), txt(720, 520, f"÷{e['id'].split('_')[-1]} every side", s=32, color="violet", at=1),
+            I("heat", 280, 650, s=1.2, at=3), I("heat", 720, 650, s=1.2, at=3), txt(500, 800, "heat per mm² = ?", s=44, until=A - 1, at=3),
+            txt(500, 800, "heat per mm²: same", s=48, color="hi", at=A)]
+
+
+def P_rom(e, v):
+    return [I("chip", 180, 230, text="ROM", s=1.3), txt(180, 360, "written once", s=30, color="dim"), I("radioset", 180, 520, s=0.8),
+            I("chip", 500, 230, text="EEPROM", cs=22, s=1.3, at=1), txt(500, 360, "byte by byte", s=30, color="violet", at=1), I("gauge", 500, 520, value=0.6, at=1),
+            I("chip", 820, 230, text="Flash", s=1.3, at=2), txt(820, 360, "big blocks", s=30, color="cyan", at=2), I("laptop", 820, 520, s=0.9, at=2)]
+
+
+PICS.update({"SR flip-flop": P_ff, "JK flip-flop": P_ff, "D flip-flop": P_ff, "T flip-flop": P_ff, "2:4 decoder": P_dec, "3:8 decoder": P_dec, "4:16 decoder": P_dec,
+             "Universal gates": P_univ, "Pipelining": P_pipe, "UART byte time": P_uart, "Direct-mapped cache bits": P_dmap, "Gray code": P_gray,
+             "Dennard scaling": P_dennard, "ROM vs EEPROM vs Flash": P_rom})
+
 def apply(queue):
     done = 0
     for e in queue:
