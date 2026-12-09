@@ -71,7 +71,7 @@ def run():
     for r, xl in [(3, 4), (6, 8), (5, 12), (8, 15), (1, 1)]:
         z = math.hypot(r, xl); ph = math.degrees(math.atan2(xl, r))
         add(f"x_imp_{r}_{xl}", "network", "y2", "Impedance", f"R = {r} Ω in series with X L = {xl} Ω. Impedance and phase angle?",
-            {"kind": "plot", "x": [0, max(r, xl) * 1.3], "y": [0, max(r, xl) * 1.3], "curves": [{"fn": "pts", "pts": [[0, 0], [r, 0], [r, xl], [0, 0]], "at": 1, "label": "Z", "lx": r * 0.45, "ly": xl * 0.5}], "xl": "R", "yl": "jX"},
+            {"kind": "steps", "lines": [{"t": f"Z = {r} + j{xl} Ω", "at": 0}, {"t": f"|Z| = √({r}² + {xl}²)", "at": 1}, {"t": f"θ = arctan({xl}/{r})", "at": 1}, {"t": f"|Z| = {num(z)} Ω, θ = {num(ph)}°", "at": 2, "box": True}]},
             [("Z = R + jX", "Impedance is R plus j X, a vector."), ("|Z| = √(R² + X²)", "Its size is root of R squared plus X squared, the angle is arctan X over R.")],
             f"|Z| = {num(z)} Ω, θ = {num(ph)}°", "Is the current leading or lagging?", question="Z = ?")
     # ---------------- digital
