@@ -7,7 +7,7 @@ def run():
     for m in [4, 16, 64, 256, 1024, 4096]:
         b = int(math.log2(m))
         add(f"com_qam_bits_{m}", "comm", "y3", "QAM bits per symbol", f"Wi-Fi uses {m}-QAM. How many bits does ONE symbol carry?",
-            {"kind": "qam", "m": min(m, 64), "pick": 5, "pick_at": 2},
+            {"kind": "qam", "m": m, "pick": 5, "pick_at": 2},
             [("Each dot = one amplitude + phase", "Each dot in the constellation is one combination of amplitude and phase."),
              ("Pick 1 of M dots = log₂M bits", f"Picking one dot out of {m} carries log base two of {m} bits."),
              (f"2^{b} = {m}", f"Two to the {b} is {m}.")],
@@ -15,7 +15,7 @@ def run():
     for m, rs in [(16, 10e6), (64, 20e6), (256, 5e6), (4, 1e6), (1024, 2e6)]:
         b = int(math.log2(m)); r = b * rs
         add(f"com_qam_rate_{m}_{rs:.0e}", "comm", "gate", "Symbol rate to bit rate", f"{m}-QAM at {num(rs / 1e6)} million symbols per second. Bit rate?",
-            {"kind": "qam", "m": min(m, 64), "pick": 9, "pick_at": 1},
+            {"kind": "qam", "m": m, "pick": 9, "pick_at": 1},
             [(f"{m}-QAM → {b} bits/symbol", f"{m}-QAM carries {b} bits per symbol."), (f"R b = {b} × {num(rs / 1e6)} M", "Bit rate is bits per symbol times symbols per second.")],
             f"R b = {eng(r, 'bps')}", "What limits how high M can go?", question="R b = ?")
     add("com_wifi_ofdm", "comm", "real", "How Wi-Fi sends data", "How does Wi-Fi push 1 Gbps through the air? QAM + OFDM.",

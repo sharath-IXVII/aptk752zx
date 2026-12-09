@@ -20,7 +20,7 @@ def run():
     for a_cm2, d_mm, er in [(1, 1, 1), (100, 0.1, 4), (10, 0.01, 3.9), (4, 2, 1)]:
         c = er * E0 * a_cm2 * 1e-4 / (d_mm * 1e-3)
         add(f"em_cap_{a_cm2}_{d_mm}_{er}", "em", "y1", "Parallel-plate capacitor", f"Plates {a_cm2} cm², gap {d_mm} mm, εr = {er}. Capacitance?",
-            {"kind": "circuit", "els": [{"t": "C", "a": [2, 4.5], "b": [8, 4.5], "label": "C = ε A / d", "ls": 46}]},
+            {"kind": "steps", "lines": [{"t": "C = ε₀ εr A / d", "at": 0}, {"t": f"A = {num(a_cm2 * 1e-4)} m², d = {num(d_mm * 1e-3)} m", "at": 1}, {"t": f"= 8.85p × {er} × A / d", "at": 1}, {"t": f"C ≈ {eng(c, 'F')}", "at": 2, "box": True}]},
             [("C = ε₀ εr A / d", "Capacitance is epsilon times area over gap."), ("Convert to metres", "Convert area to square metres and the gap to metres.")],
             f"C ≈ {eng(c, 'F')}", "How do chips get big C in tiny area?", question="C = ?")
     for t_us in [100, 1000, 6.67, 2]:

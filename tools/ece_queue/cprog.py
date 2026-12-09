@@ -24,7 +24,7 @@ def gen():
           "What about signed char 127 + 1?")
     for a, b in [(5, 3), (12, 10), (6, 9), (15, 1)]:
         P(f"c_bit_{a}_{b}", "y1", "Bitwise operators", f"printf(\"%d %d %d\", {a} & {b}, {a} | {b}, {a} ^ {b}); Output?",
-          [f'printf("%d %d %d", {a} & {b}, {a} | {b}, {a} ^ {b});'], f"{a & b} {a | b} {a ^ b}",
+          [f"int x = {a}, y = {b};", 'printf("%d %d %d",', '       x & y, x | y, x ^ y);'], f"{a & b} {a | b} {a ^ b}",
           [(f"{a} = {a:04b}, {b} = {b:04b}", f"Write them in binary: {a:04b} and {b:04b}."), ("&: both 1 · |: either · ^: different", "AND needs both ones, OR either, XOR keeps bits that differ.")],
           f"What is {a} << 2?")
     for n in [3, 4, 5, 1]:
@@ -82,7 +82,7 @@ def gen():
     for a, b in [(48, 18), (17, 5), (100, 75)]:
         import math as _m
         P(f"c_gcd_{a}_{b}", "y2", "Euclid's GCD loop", f"Euclid's loop with a = {a}, b = {b}. What prints?",
-          [f"int a = {a}, b = {b};", "while (b) { int t = a % b; a = b; b = t; }", 'printf("%d", a);'], str(_m.gcd(a, b)),
+          [f"int a = {a}, b = {b};", "while (b) {", "  int t = a % b;", "  a = b; b = t;", "}", 'printf("%d", a);'], str(_m.gcd(a, b)),
           [("Replace (a, b) by (b, a % b)", "Each step replaces a, b with b and a mod b."), ("Stops when b = 0", "When b hits zero, a is the greatest common divisor.")],
           "How many loop iterations did it take?")
     P("c_array_sum", "y1", "Array loop", "int a[5] = {1, 2, 3}; Sum of all 5 elements?",
