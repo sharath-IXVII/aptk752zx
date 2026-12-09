@@ -1,0 +1,89 @@
+name: ECE Shorts (2 a day, automatic)
+
+# Every day: takes the next 2 scenes from state/ece_shorts_queue.json (built from all full-course
+# episodes in gptk755blend), renders each as a vertical Short (<= 60 s) and uploads it PUBLIC with
+# #shorts, scheduled at SHORT_TIMES IST. state/ece_shorts.json records uploads, so nothing repeats.
+# 1213 scenes queued = about 600 days. To pause: put a # in front of the two schedule lines.
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+    inputs:
+      count: {description: "How many Shorts", default: "2"}
+      upload: {description: "Upload (off = render only, for checking)", type: boolean, default: true}
+
+concurrency: {group: ece-shorts, cancel-in-progress: false}
+permissions: {contents: write}
+env: {SHORT_TIMES: "11:00,18:30"}
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs: {keys: "${{ steps.n.outputs.keys }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: n
+        run: echo "keys=$(python3 -m pipeline.ece_shorts next ${{ inputs.count || '2' }})" >> $GITHUB_OUTPUT
+
+  render:
+    needs: pick
+    if: needs.pick.outputs.keys != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {key: "${{ fromJson(needs.pick.outputs.keys) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, path: blend}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Render
+        run: |
+          ID=$(echo "${{ matrix.key }}" | tr '/#.' '___'); echo "ID=$ID" >> $GITHUB_ENV
+          mkdir -p out; python -m pipeline.ece_shorts make "${{ matrix.key }}" blend/studio/explainer/episodes out/ep.json
+          cd blend/studio/explainer
+          npm ci || npm install
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q "kokoro>=0.9.4" soundfile
+          python voice.py ../../../out/ep.json public props.json
+          npx remotion render src/index.ts Short out/short.mp4 --props=props_short.json --concurrency=4 --crf=18
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/short.mp4); echo "duration $d s"
+          if python -c "import sys; sys.exit(0 if float('$d') > 59 else 1)"; then
+            r=$(python -c "print(min(1.3, float('$d')/58))")
+            ffmpeg -y -loglevel error -i out/short.mp4 -filter_complex "[0:v]setpts=PTS/$r[v];[0:a]atempo=$r[a]" -map "[v]" -map "[a]" -c:v libx264 -crf 19 -c:a aac out/fit.mp4 && mv out/fit.mp4 out/short.mp4
+          fi
+          cp out/short.mp4 ../../../out/short.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "short-${{ env.ID }}", path: out/, retention-days: 7}
+
+  upload:
+    needs: [pick, render]
+    if: always() && needs.pick.outputs.keys != '[]' && (github.event_name == 'schedule' || inputs.upload)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "short-*", path: shorts}
+      - name: Upload each rendered Short
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          KEYS: ${{ needs.pick.outputs.keys }}
+        run: |
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin main || true
+          for k in $(echo "$KEYS" | jq -r '.[]'); do
+            ID=$(echo "$k" | tr '/#.' '___'); D=shorts/short-$ID
+            [ -f "$D/short.mp4" ] || { echo "not rendered: $k"; continue; }
+            python -m pipeline.ece_shorts upload "$k" "$D/ep.json" "$D/short.mp4"
+          done
+          git add state/ece_shorts.json && git commit -qm "ECE Shorts uploaded [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q && exit 0; sleep $((i*5)); done
