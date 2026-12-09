@@ -1,0 +1,101 @@
+name: ECE Shorts feed (new vertical Shorts, 2 a day)
+
+# Every Short is rendered NEW from state/ece_feed_queue.json (731 scripts written for phones: hook ->
+# circuit/block animation -> answer -> "Comment your answer!") by the EceShort composition in
+# gptk755blend (1080x1920, <= 60 s, Kokoro af_heart voice, same "ece" theme as the long courses).
+# Nothing is cut or reused from the long videos. state/ece_feed.json records uploads, so nothing repeats.
+#
+# Daily: 2 Shorts uploaded PUBLIC, scheduled at ECE_SHORT_TIMES (IST).
+# The schedule is OFF until the owner approves the private samples. To turn it on, remove the #
+# in front of the two schedule lines below.
+on:
+  # schedule:
+  #   - cron: "47 17 * * *"    # 23:17 IST: uploads the next 2, scheduled for 09:00 and 20:00 IST next day
+  push:
+    branches: [claude/inspiring-pasteur-w9ibwh]
+    paths: [.github/workflows/ece_feed.yml, state/ece_feed_samples.txt]   # sample run for owner review
+  workflow_dispatch:
+    inputs:
+      mode: {description: "daily = public scheduled feed, samples = PRIVATE review uploads", default: "samples"}
+      ids: {description: "Comma-separated script ids (empty = next in queue)", default: ""}
+      count: {description: "How many (when ids is empty)", default: "2"}
+
+concurrency: {group: ece-feed, cancel-in-progress: false}
+permissions: {contents: write}
+env:
+  ECE_SHORT_TIMES: "09:00,20:00"
+  BLEND_REF: claude/inspiring-pasteur-w9ibwh   # change to main once the EceShort composition is merged there
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.p.outputs.ids }}", mode: "${{ steps.p.outputs.mode }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          MODE="${{ inputs.mode }}"; [ "${{ github.event_name }}" = "schedule" ] && MODE=daily; [ "${{ github.event_name }}" = "push" ] && MODE=samples
+          IDS="${{ inputs.ids }}"; [ -z "$IDS" ] && [ "$MODE" = samples ] && IDS=$(tr '\n' ',' < state/ece_feed_samples.txt | sed 's/,$//')
+          if [ -n "$IDS" ]; then J=$(python3 -c "import json,sys; print(json.dumps([s.strip() for s in sys.argv[1].split(',') if s.strip()]))" "$IDS")
+          else J=$(python3 -m pipeline.ece_feed next ${{ inputs.count || '2' }}); fi
+          echo "ids=$J" >> $GITHUB_OUTPUT; echo "mode=$MODE" >> $GITHUB_OUTPUT; echo "$MODE: $J"
+
+  render:
+    needs: pick
+    if: needs.pick.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: {id: "${{ fromJson(needs.pick.outputs.ids) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: "${{ env.BLEND_REF }}", path: blend}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Voice + render (vertical, new composition)
+        run: |
+          mkdir -p out; python -m pipeline.ece_feed make "${{ matrix.id }}" out/ep.json
+          cd blend/studio/explainer
+          npm ci || npm install
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q "kokoro>=0.9.4" soundfile
+          python voice_short.py ../../../out/ep.json public props.json
+          npx remotion render src/index.ts EceShort out/short.mp4 --props=props.json --concurrency=4 --crf=18
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/short.mp4); echo "duration $d s"
+          python -c "import sys; sys.exit(0 if float('$d') <= 60 else 1)" || { echo "::error::Short is longer than 60 s"; exit 1; }
+          cp out/short.mp4 ../../../out/short.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "ece-${{ matrix.id }}", path: out/, retention-days: 14}
+
+  upload:
+    needs: [pick, render]
+    if: always() && needs.pick.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "ece-*", path: shorts}
+      - name: Upload (samples = PRIVATE, daily = PUBLIC scheduled)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ needs.pick.outputs.ids }}
+          MODE: ${{ needs.pick.outputs.mode }}
+        run: |
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          B=${GITHUB_REF_NAME}; git pull -q --rebase origin "$B" || true
+          for k in $(echo "$IDS" | jq -r '.[]'); do
+            D="shorts/ece-$k"; [ -f "$D/short.mp4" ] || { echo "::warning::not rendered: $k"; continue; }
+            python -m pipeline.ece_feed upload "$k" "$D/ep.json" "$D/short.mp4" $([ "$MODE" = samples ] && echo --private) | tee -a summary.txt
+          done
+          cat summary.txt >> $GITHUB_STEP_SUMMARY || true
+          git add state/ece_feed.json && git commit -qm "ECE Shorts feed: $MODE uploads [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q origin "$B" && git push -q origin "HEAD:$B" && exit 0; sleep $((i*5)); done
