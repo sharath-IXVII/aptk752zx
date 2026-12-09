@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       batches: {description: "Parallel render jobs", default: "40"}
+      force: {description: "yes = re-render and overwrite Shorts already in the release", default: "no"}
 
 permissions: {contents: write}
 env:
@@ -54,6 +55,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}", IDS: "${{ matrix.ids }}"}
         run: |
           have=$(gh release view $TAG -R ${{ github.repository }} --json assets -q '.assets[].name')
+          [ "${{ inputs.force }}" = "yes" ] && have=""
           ROOT=$PWD; fail=0
           for id in ${IDS//,/ }; do
             f=$(echo "$id" | tr -c 'A-Za-z0-9_\n-' '_').mp4
