@@ -1,0 +1,80 @@
+name: ECE Shorts - render the whole queue
+
+# Renders EVERY script in state/ece_feed_queue.json (731) as a vertical Short and stores each MP4 as an
+# asset of the GitHub release "ece-shorts" (named <id>.mp4). Nothing is uploaded to YouTube here:
+# ece_feed.yml takes 2 a day from this ready queue. Re-running skips Shorts that are already rendered.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ece_render_all.yml]
+  workflow_dispatch:
+    inputs:
+      batches: {description: "Parallel render jobs", default: "40"}
+
+permissions: {contents: write}
+env:
+  BLEND_REF: main
+  TAG: ece-shorts
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs: {batches: "${{ steps.b.outputs.b }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release that holds the rendered queue
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release view $TAG -R ${{ github.repository }} >/dev/null 2>&1 || gh release create $TAG -R ${{ github.repository }} --target ${{ github.sha }} --title "ECE Shorts (rendered queue)" --notes "Rendered vertical Shorts, one MP4 per script id. ece_feed.yml uploads 2 a day from here."
+      - id: b
+        run: echo "b=$(python3 -m pipeline.ece_feed batches ${{ inputs.batches || '40' }})" >> $GITHUB_OUTPUT
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: {ids: "${{ fromJson(needs.prep.outputs.batches) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: "${{ env.BLEND_REF }}", path: blend}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install
+        working-directory: blend/studio/explainer
+        run: |
+          npm ci || npm install
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q "kokoro>=0.9.4" soundfile
+      - name: Render this batch and add each MP4 to the release
+        env: {GH_TOKEN: "${{ github.token }}", IDS: "${{ matrix.ids }}"}
+        run: |
+          have=$(gh release view $TAG -R ${{ github.repository }} --json assets -q '.assets[].name')
+          ROOT=$PWD; fail=0
+          for id in ${IDS//,/ }; do
+            f=$(echo "$id" | tr -c 'A-Za-z0-9_\n-' '_').mp4
+            echo "$have" | grep -qx "$f" && { echo "already rendered: $id"; continue; }
+            python -m pipeline.ece_feed make "$id" ep.json
+            ( cd blend/studio/explainer && rm -rf public/audio && python voice_short.py "$ROOT/ep.json" public props.json \
+              && npx remotion render src/index.ts EceShort "$ROOT/$f" --props=props.json --concurrency=4 --crf=18 --log=error ) || { echo "::error::render failed: $id"; fail=1; continue; }
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            python -c "import sys; sys.exit(0 if float('$d') <= 60 else 1)" || { echo "::error::$id is $d s (> 60)"; fail=1; continue; }
+            for i in 1 2 3; do gh release upload $TAG "$f" -R ${{ github.repository }} --clobber && break; sleep $((i*10)); done
+            echo "rendered $id ($d s)"; rm -f "$f"
+          done
+          exit $fail
+
+  report:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          n=$(gh release view $TAG -R ${{ github.repository }} --json assets -q '.assets | length')
+          echo "Rendered Shorts in the queue: $n of $(python3 -c 'import json;print(len(json.load(open("state/ece_feed_queue.json"))))')" | tee -a $GITHUB_STEP_SUMMARY

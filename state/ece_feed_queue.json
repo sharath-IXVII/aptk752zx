@@ -475,7 +475,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Home wiring",
 "visual": {
 "kind": "circuit",
@@ -588,7 +588,7 @@
 "words": 48,
 "yt": {
 "title": "Why are lights in your house wired in parallel? #shorts",
-"description": "Why are lights in your house wired in parallel?\n\nHome wiring — Networks (REAL WORLD).\n• Each load gets the full 230 volts\n• One fails, others keep working\n\nAnswer: Full voltage + independence\n\nWhat gets bigger as you add more loads?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "Why are lights in your house wired in parallel?\n\nHome wiring — Networks.\n• Each load gets the full 230 volts\n• One fails, others keep working\n\nAnswer: Full voltage + independence\n\nWhat gets bigger as you add more loads?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -4546,7 +4546,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "LED series resistor",
 "visual": {
 "kind": "circuit",
@@ -4700,7 +4700,7 @@
 "words": 70,
 "yt": {
 "title": "Why does a red LED on 3.3 V need a resistor? Which value? #shorts",
-"description": "Why does a red LED on 3.3 V need a resistor? Which value?\n\nLED series resistor — Analog (REAL WORLD).\n• An LED is a diode: current shoots up\n• Resistor drops 3.3 minus 2.0 equals 1.3 volts\n• R equals 1.3 volts over 10 milliamps\n\nAnswer: R = 130 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why does a red LED on 3.3 V need a resistor? Which value?\n\nLED series resistor — Analog.\n• An LED is a diode: current shoots up\n• Resistor drops 3.3 minus 2.0 equals 1.3 volts\n• R equals 1.3 volts over 10 milliamps\n\nAnswer: R = 130 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -6517,7 +6517,7 @@
 "speed": 1.0,
 "subject": "control",
 "subject_name": "Control",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Cruise control",
 "visual": {
 "kind": "blocks",
@@ -6587,7 +6587,7 @@
 "words": 63,
 "yt": {
 "title": "Your car holds 80 km/h up a hill. What's doing it? #shorts",
-"description": "Your car holds 80 km/h up a hill. What's doing it?\n\nCruise control — Control (REAL WORLD).\n• Closed loop\n• PI controller\n• Hill equals disturbance\n\nAnswer: A PI feedback controller\n\nWhy add 'I' and not just 'P'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
+"description": "Your car holds 80 km/h up a hill. What's doing it?\n\nCruise control — Control.\n• Closed loop\n• PI controller\n• Hill equals disturbance\n\nAnswer: A PI feedback controller\n\nWhy add 'I' and not just 'P'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
 "tags": [
 "control systems",
 "feedback",
@@ -8334,7 +8334,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Microphone amplifier",
 "visual": {
 "kind": "blocks",
@@ -8397,7 +8397,7 @@
 "words": 54,
 "yt": {
 "title": "Your voice makes millivolts in a mic. How does the speaker get volts? #shorts",
-"description": "Your voice makes millivolts in a mic. How does the speaker get volts?\n\nMicrophone amplifier — Analog (REAL WORLD).\n• Voltage gain first\n• Then current gain\n\nAnswer: Pre-amp + power amplifier\n\nGain in dB of a ×100 amplifier?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Your voice makes millivolts in a mic. How does the speaker get volts?\n\nMicrophone amplifier — Analog.\n• Voltage gain first\n• Then current gain\n\nAnswer: Pre-amp + power amplifier\n\nGain in dB of a ×100 amplifier?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -9097,7 +9097,7 @@
 "speed": 1.0,
 "subject": "memory",
 "subject_name": "Memory",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Memory hierarchy",
 "visual": {
 "kind": "bars",
@@ -9166,7 +9166,7 @@
 "words": 58,
 "yt": {
 "title": "Registers, cache, RAM, SSD: why does a computer need 4 kinds of memory? #shorts",
-"description": "Registers, cache, RAM, SSD: why does a computer need 4 kinds of memory?\n\nMemory hierarchy — Memory (REAL WORLD).\n• Fast memory is small and expensive\n• Keep what you use often close\n\nAnswer: Speed vs cost vs size trade-off\n\nWhat is 'locality of reference'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
+"description": "Registers, cache, RAM, SSD: why does a computer need 4 kinds of memory?\n\nMemory hierarchy — Memory.\n• Fast memory is small and expensive\n• Keep what you use often close\n\nAnswer: Speed vs cost vs size trade-off\n\nWhat is 'locality of reference'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
 "tags": [
 "memory",
 "dram",
@@ -12997,7 +12997,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -13152,7 +13152,7 @@
 "words": 72,
 "yt": {
 "title": "A 1200 W microwave on a 5 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 1200 W microwave on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 1200 over 230\n• 5.22 amps > 5 amps\n\nAnswer: Yes, it blows (5.22 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 1200 W microwave on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 1200 over 230\n• 5.22 amps > 5 amps\n\nAnswer: Yes, it blows (5.22 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -15339,7 +15339,7 @@
 "speed": 1.0,
 "subject": "vlsi",
 "subject_name": "VLSI",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why PMOS is wider",
 "visual": {
 "kind": "bars",
@@ -15395,7 +15395,7 @@
 "words": 56,
 "yt": {
 "title": "In a CMOS inverter, why is the PMOS made 2–3× wider than the NMOS? #shorts",
-"description": "In a CMOS inverter, why is the PMOS made 2–3× wider than the NMOS?\n\nWhy PMOS is wider — VLSI (REAL WORLD).\n• Holes are ~2–3 times slower than electrons\n• Wider PMOS gives equal rise and fall\n\nAnswer: Lower hole mobility\n\nWhat is the switching threshold if they're equal size?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
+"description": "In a CMOS inverter, why is the PMOS made 2–3× wider than the NMOS?\n\nWhy PMOS is wider — VLSI.\n• Holes are ~2–3 times slower than electrons\n• Wider PMOS gives equal rise and fall\n\nAnswer: Lower hole mobility\n\nWhat is the switching threshold if they're equal size?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
 "tags": [
 "vlsi",
 "cmos",
@@ -15776,7 +15776,7 @@
 "speed": 1.0,
 "subject": "signals",
 "subject_name": "Signals",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Shazam",
 "visual": {
 "kind": "blocks",
@@ -15836,7 +15836,7 @@
 "words": 57,
 "yt": {
 "title": "How does Shazam recognize a song in 3 seconds of noise? #shorts",
-"description": "How does Shazam recognize a song in 3 seconds of noise?\n\nShazam — Signals (REAL WORLD).\n• Spectrogram\n• Peak pairs equals fingerprint\n\nAnswer: FFT spectrogram fingerprints\n\nWhy use peaks instead of the whole spectrum?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
+"description": "How does Shazam recognize a song in 3 seconds of noise?\n\nShazam — Signals.\n• Spectrogram\n• Peak pairs equals fingerprint\n\nAnswer: FFT spectrogram fingerprints\n\nWhy use peaks instead of the whole spectrum?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
 "tags": [
 "signals and systems",
 "fourier",
@@ -17977,7 +17977,7 @@
 "speed": 1.0,
 "subject": "memory",
 "subject_name": "Memory",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Cache is SRAM",
 "visual": {
 "kind": "mem",
@@ -18019,7 +18019,7 @@
 "words": 57,
 "yt": {
 "title": "The CPU's cache: how is ONE bit stored? #shorts",
-"description": "The CPU's cache: how is ONE bit stored?\n\nCache is SRAM — Memory (REAL WORLD).\n• Two inverters in a loop\n• No refresh, very fast\n\nAnswer: A 6-transistor latch (SRAM)\n\nWhy not build all RAM from SRAM?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
+"description": "The CPU's cache: how is ONE bit stored?\n\nCache is SRAM — Memory.\n• Two inverters in a loop\n• No refresh, very fast\n\nAnswer: A 6-transistor latch (SRAM)\n\nWhy not build all RAM from SRAM?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
 "tags": [
 "memory",
 "dram",
@@ -18526,7 +18526,7 @@
 "speed": 1.0,
 "subject": "micro",
 "subject_name": "Microprocessors",
-"level": "REAL WORLD",
+"level": "",
 "topic": "DMA",
 "visual": {
 "kind": "blocks",
@@ -18582,7 +18582,7 @@
 "words": 50,
 "yt": {
 "title": "How does a phone copy a 1 GB video without freezing the CPU? #shorts",
-"description": "How does a phone copy a 1 GB video without freezing the CPU?\n\nDMA — Microprocessors (REAL WORLD).\n• Direct memory access\n• CPU is free meanwhile\n\nAnswer: DMA (direct memory access)\n\nWhat is 'cycle stealing'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
+"description": "How does a phone copy a 1 GB video without freezing the CPU?\n\nDMA — Microprocessors.\n• Direct memory access\n• CPU is free meanwhile\n\nAnswer: DMA (direct memory access)\n\nWhat is 'cycle stealing'?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
 "tags": [
 "microprocessor",
 "8085",
@@ -20150,7 +20150,7 @@
 "speed": 1.0,
 "subject": "vlsi",
 "subject_name": "VLSI",
-"level": "REAL WORLD",
+"level": "",
 "topic": "How a chip is made",
 "visual": {
 "kind": "blocks",
@@ -20220,7 +20220,7 @@
 "words": 63,
 "yt": {
 "title": "How do they draw 10 billion transistors on a fingernail? #shorts",
-"description": "How do they draw 10 billion transistors on a fingernail?\n\nHow a chip is made — VLSI (REAL WORLD).\n• Photolithography\n• Etch, dope, deposit, repeat\n• Then dice and package\n\nAnswer: Photolithography, layer by layer\n\nWhy is a clean room 1000× cleaner than a hospital?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
+"description": "How do they draw 10 billion transistors on a fingernail?\n\nHow a chip is made — VLSI.\n• Photolithography\n• Etch, dope, deposit, repeat\n• Then dice and package\n\nAnswer: Photolithography, layer by layer\n\nWhy is a clean room 1000× cleaner than a hospital?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
 "tags": [
 "vlsi",
 "cmos",
@@ -20633,7 +20633,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Mobile handoff",
 "visual": {
 "kind": "blocks",
@@ -20692,7 +20692,7 @@
 "words": 51,
 "yt": {
 "title": "You're on a call in a moving train. How does the call not drop? #shorts",
-"description": "You're on a call in a moving train. How does the call not drop?\n\nMobile handoff — Communication (REAL WORLD).\n• Phone keeps measuring neighbour cells\n• Network switches before A gets too weak\n\nAnswer: Handover between cells\n\nWhy are cells hexagons in textbooks?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "You're on a call in a moving train. How does the call not drop?\n\nMobile handoff — Communication.\n• Phone keeps measuring neighbour cells\n• Network switches before A gets too weak\n\nAnswer: Handover between cells\n\nWhy are cells hexagons in textbooks?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -22370,7 +22370,7 @@
 "speed": 1.0,
 "subject": "memory",
 "subject_name": "Memory",
-"level": "REAL WORLD",
+"level": "",
 "topic": "RAM is DRAM",
 "visual": {
 "kind": "mem",
@@ -22418,7 +22418,7 @@
 "words": 65,
 "yt": {
 "title": "Your laptop's 16 GB RAM: what is ONE bit made of? #shorts",
-"description": "Your laptop's 16 GB RAM: what is ONE bit made of?\n\nRAM is DRAM — Memory (REAL WORLD).\n• 1 transistor + 1 capacitor\n• Charged equals 1, empty equals 0\n• It leaks: refreshed every 64 milliseconds\n\nAnswer: A capacitor (DRAM: 1T1C)\n\nWhy is DRAM cheaper per bit than SRAM?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
+"description": "Your laptop's 16 GB RAM: what is ONE bit made of?\n\nRAM is DRAM — Memory.\n• 1 transistor + 1 capacitor\n• Charged equals 1, empty equals 0\n• It leaks: refreshed every 64 milliseconds\n\nAnswer: A capacitor (DRAM: 1T1C)\n\nWhy is DRAM cheaper per bit than SRAM?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
 "tags": [
 "memory",
 "dram",
@@ -23486,7 +23486,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "How Wi-Fi sends data",
 "visual": {
 "kind": "qam",
@@ -23535,7 +23535,7 @@
 "words": 77,
 "yt": {
 "title": "How does Wi-Fi push 1 Gbps through the air? QAM + OFDM. #shorts",
-"description": "How does Wi-Fi push 1 Gbps through the air? QAM + OFDM.\n\nHow Wi-Fi sends data — Communication (REAL WORLD).\n• Split the channel into many subcarriers\n• They overlap but stay orthogonal\n• Each subcarrier carries QAM symbols\n\nAnswer: OFDM subcarriers, each with QAM\n\nWhy does OFDM survive echoes in a room?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "How does Wi-Fi push 1 Gbps through the air? QAM + OFDM.\n\nHow Wi-Fi sends data — Communication.\n• Split the channel into many subcarriers\n• They overlap but stay orthogonal\n• Each subcarrier carries QAM symbols\n\nAnswer: OFDM subcarriers, each with QAM\n\nWhy does OFDM survive echoes in a room?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -23976,7 +23976,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "LED series resistor",
 "visual": {
 "kind": "circuit",
@@ -24130,7 +24130,7 @@
 "words": 70,
 "yt": {
 "title": "Why does a blue LED on 5 V need a resistor? Which value? #shorts",
-"description": "Why does a blue LED on 5 V need a resistor? Which value?\n\nLED series resistor — Analog (REAL WORLD).\n• An LED is a diode: current shoots up\n• Resistor drops 5 minus 3.0 equals 2 volts\n• R equals 2 volts over 15 milliamps\n\nAnswer: R = 133 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why does a blue LED on 5 V need a resistor? Which value?\n\nLED series resistor — Analog.\n• An LED is a diode: current shoots up\n• Resistor drops 5 minus 3.0 equals 2 volts\n• R equals 2 volts over 15 milliamps\n\nAnswer: R = 133 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -31678,7 +31678,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Transistor as a switch",
 "visual": {
 "kind": "circuit",
@@ -31844,7 +31844,7 @@
 "words": 67,
 "yt": {
 "title": "A 3.3 V microcontroller pin drives a 12 V relay. How? #shorts",
-"description": "A 3.3 V microcontroller pin drives a 12 V relay. How?\n\nTransistor as a switch — Analog (REAL WORLD).\n• Pin can't give 12 volts or 100 milliamps\n• Small base current gives big collector current\n• Diode protects from the coil's spike\n\nAnswer: An NPN transistor switch + flyback diode\n\nWhat happens without the diode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "A 3.3 V microcontroller pin drives a 12 V relay. How?\n\nTransistor as a switch — Analog.\n• Pin can't give 12 volts or 100 milliamps\n• Small base current gives big collector current\n• Diode protects from the coil's spike\n\nAnswer: An NPN transistor switch + flyback diode\n\nWhat happens without the diode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -34121,7 +34121,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -34276,7 +34276,7 @@
 "words": 72,
 "yt": {
 "title": "A 3000 W heater on a 10 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 3000 W heater on a 10 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 3000 over 230\n• 13 amps > 10 amps\n\nAnswer: Yes, it blows (13 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 3000 W heater on a 10 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 3000 over 230\n• 13 amps > 10 amps\n\nAnswer: Yes, it blows (13 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -35182,7 +35182,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Overloaded extension board",
 "visual": {
 "kind": "bars",
@@ -35244,7 +35244,7 @@
 "words": 68,
 "yt": {
 "title": "Why does a cheap extension board melt with a heater + iron? #shorts",
-"description": "Why does a cheap extension board melt with a heater + iron?\n\nOverloaded extension board — Networks (REAL WORLD).\n• Parallel currents ADD\n• Heat equals I squared R in thin wires\n\nAnswer: 13 A in a 6 A cord: I²R heating\n\nHow many watts can a 6 A board safely take?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "Why does a cheap extension board melt with a heater + iron?\n\nOverloaded extension board — Networks.\n• Parallel currents ADD\n• Heat equals I squared R in thin wires\n\nAnswer: 13 A in a 6 A cord: I²R heating\n\nHow many watts can a 6 A board safely take?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -35736,7 +35736,7 @@
 "speed": 1.0,
 "subject": "micro",
 "subject_name": "Microprocessors",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Interrupts",
 "visual": {
 "kind": "blocks",
@@ -35795,7 +35795,7 @@
 "words": 56,
 "yt": {
 "title": "You press a key. How does the CPU notice instantly without checking every key? #shorts",
-"description": "You press a key. How does the CPU notice instantly without checking every key?\n\nInterrupts — Microprocessors (REAL WORLD).\n• Polling wastes time\n• Hardware raises an interrupt\n\nAnswer: Interrupts (ISR)\n\nWhich 8085 interrupt can't be masked?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
+"description": "You press a key. How does the CPU notice instantly without checking every key?\n\nInterrupts — Microprocessors.\n• Polling wastes time\n• Hardware raises an interrupt\n\nAnswer: Interrupts (ISR)\n\nWhich 8085 interrupt can't be masked?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
 "tags": [
 "microprocessor",
 "8085",
@@ -38889,7 +38889,7 @@
 "speed": 1.0,
 "subject": "vlsi",
 "subject_name": "VLSI",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Latch-up",
 "visual": {
 "kind": "blocks",
@@ -38945,7 +38945,7 @@
 "words": 59,
 "yt": {
 "title": "A CMOS chip suddenly shorts V DD to ground and burns. What happened? #shorts",
-"description": "A CMOS chip suddenly shorts V DD to ground and burns. What happened?\n\nLatch-up — VLSI (REAL WORLD).\n• Hidden thyristor in every CMOS\n• A spike can trigger it\n\nAnswer: Latch-up of the parasitic SCR\n\nWhy does SOI technology avoid latch-up?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
+"description": "A CMOS chip suddenly shorts V DD to ground and burns. What happened?\n\nLatch-up — VLSI.\n• Hidden thyristor in every CMOS\n• A spike can trigger it\n\nAnswer: Latch-up of the parasitic SCR\n\nWhy does SOI technology avoid latch-up?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
 "tags": [
 "vlsi",
 "cmos",
@@ -42575,7 +42575,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "LED series resistor",
 "visual": {
 "kind": "circuit",
@@ -42729,7 +42729,7 @@
 "words": 70,
 "yt": {
 "title": "Why does a green LED on 9 V need a resistor? Which value? #shorts",
-"description": "Why does a green LED on 9 V need a resistor? Which value?\n\nLED series resistor — Analog (REAL WORLD).\n• An LED is a diode: current shoots up\n• Resistor drops 9 minus 2.1 equals 6.9 volts\n• R equals 6.9 volts over 15 milliamps\n\nAnswer: R = 460 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why does a green LED on 9 V need a resistor? Which value?\n\nLED series resistor — Analog.\n• An LED is a diode: current shoots up\n• Resistor drops 9 minus 2.1 equals 6.9 volts\n• R equals 6.9 volts over 15 milliamps\n\nAnswer: R = 460 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -43110,7 +43110,7 @@
 "speed": 1.0,
 "subject": "signals",
 "subject_name": "Signals",
-"level": "REAL WORLD",
+"level": "",
 "topic": "JPEG",
 "visual": {
 "kind": "blocks",
@@ -43171,7 +43171,7 @@
 "words": 49,
 "yt": {
 "title": "How does JPEG make a photo 10× smaller? #shorts",
-"description": "How does JPEG make a photo 10× smaller?\n\nJPEG — Signals (REAL WORLD).\n• Transform to frequencies\n• Throw away what eyes miss\n\nAnswer: DCT + quantization\n\nWhy do JPEGs get blocky edges?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
+"description": "How does JPEG make a photo 10× smaller?\n\nJPEG — Signals.\n• Transform to frequencies\n• Throw away what eyes miss\n\nAnswer: DCT + quantization\n\nWhy do JPEGs get blocky edges?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
 "tags": [
 "signals and systems",
 "fourier",
@@ -43357,7 +43357,7 @@
 "speed": 1.0,
 "subject": "em",
 "subject_name": "EM Waves",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Faraday cage",
 "visual": {
 "kind": "blocks",
@@ -43413,7 +43413,7 @@
 "words": 61,
 "yt": {
 "title": "Why does your phone lose signal in a lift? #shorts",
-"description": "Why does your phone lose signal in a lift?\n\nFaraday cage — EM Waves (REAL WORLD).\n• A metal box is a Faraday cage\n• Charges rearrange to cancel the field\n\nAnswer: Faraday cage shielding\n\nWhy can you see through the microwave door but waves don't escape?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #EMWaves #GATE #Electronics #Engineering",
+"description": "Why does your phone lose signal in a lift?\n\nFaraday cage — EM Waves.\n• A metal box is a Faraday cage\n• Charges rearrange to cancel the field\n\nAnswer: Faraday cage shielding\n\nWhy can you see through the microwave door but waves don't escape?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #EMWaves #GATE #Electronics #Engineering",
 "tags": [
 "electromagnetics",
 "antenna",
@@ -45186,7 +45186,7 @@
 "speed": 1.0,
 "subject": "power",
 "subject_name": "Power",
-"level": "REAL WORLD",
+"level": "",
 "topic": "How an electric train moves",
 "visual": {
 "kind": "blocks",
@@ -45258,7 +45258,7 @@
 "words": 75,
 "yt": {
 "title": "A 25 kV electric train: how does that become wheel torque? #shorts",
-"description": "A 25 kV electric train: how does that become wheel torque?\n\nHow an electric train moves — Power (REAL WORLD).\n• Step down, rectify\n• IGBT inverter makes variable-frequency AC\n• Frequency sets speed\n\nAnswer: Transformer → rectifier → VFD → induction motor\n\nWhat is regenerative braking?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
+"description": "A 25 kV electric train: how does that become wheel torque?\n\nHow an electric train moves — Power.\n• Step down, rectify\n• IGBT inverter makes variable-frequency AC\n• Frequency sets speed\n\nAnswer: Transformer → rectifier → VFD → induction motor\n\nWhat is regenerative braking?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
 "tags": [
 "power electronics",
 "electrical machines",
@@ -45451,7 +45451,7 @@
 "speed": 1.0,
 "subject": "signals",
 "subject_name": "Signals",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Noise-cancelling headphones",
 "visual": {
 "kind": "plot",
@@ -45530,7 +45530,7 @@
 "words": 54,
 "yt": {
 "title": "How do noise-cancelling headphones delete sound? #shorts",
-"description": "How do noise-cancelling headphones delete sound?\n\nNoise-cancelling headphones — Signals (REAL WORLD).\n• Mic hears the noise\n• Play the inverted wave\n• They add to about zero\n\nAnswer: Destructive interference (anti-noise)\n\nWhy does it fail for sudden sounds?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
+"description": "How do noise-cancelling headphones delete sound?\n\nNoise-cancelling headphones — Signals.\n• Mic hears the noise\n• Play the inverted wave\n• They add to about zero\n\nAnswer: Destructive interference (anti-noise)\n\nWhy does it fail for sudden sounds?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
 "tags": [
 "signals and systems",
 "fourier",
@@ -46479,7 +46479,7 @@
 "speed": 1.0,
 "subject": "vlsi",
 "subject_name": "VLSI",
-"level": "REAL WORLD",
+"level": "",
 "topic": "FinFET",
 "visual": {
 "kind": "blocks",
@@ -46537,7 +46537,7 @@
 "words": 57,
 "yt": {
 "title": "Why did chips switch from flat transistors to FinFETs? #shorts",
-"description": "Why did chips switch from flat transistors to FinFETs?\n\nFinFET — VLSI (REAL WORLD).\n• Short channels leak\n• Wrap the gate around a fin\n\nAnswer: Better gate control, less leakage\n\nWhat does '3 nm' really measure?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
+"description": "Why did chips switch from flat transistors to FinFETs?\n\nFinFET — VLSI.\n• Short channels leak\n• Wrap the gate around a fin\n\nAnswer: Better gate control, less leakage\n\nWhat does '3 nm' really measure?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
 "tags": [
 "vlsi",
 "cmos",
@@ -46930,7 +46930,7 @@
 "speed": 1.0,
 "subject": "em",
 "subject_name": "EM Waves",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Coaxial cable",
 "visual": {
 "kind": "bars",
@@ -46992,7 +46992,7 @@
 "words": 63,
 "yt": {
 "title": "Why is TV cable 75 Ω and Wi-Fi gear 50 Ω? #shorts",
-"description": "Why is TV cable 75 Ω and Wi-Fi gear 50 Ω?\n\nCoaxial cable — EM Waves (REAL WORLD).\n• Z naught set by inner/outer diameter\n• Lowest loss about 77 ohms, max power about 30 ohms\n\nAnswer: Loss vs power trade-off\n\nWhat happens if you join 75 Ω to 50 Ω?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #EMWaves #GATE #Electronics #Engineering",
+"description": "Why is TV cable 75 Ω and Wi-Fi gear 50 Ω?\n\nCoaxial cable — EM Waves.\n• Z naught set by inner/outer diameter\n• Lowest loss about 77 ohms, max power about 30 ohms\n\nAnswer: Loss vs power trade-off\n\nWhat happens if you join 75 Ω to 50 Ω?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #EMWaves #GATE #Electronics #Engineering",
 "tags": [
 "electromagnetics",
 "antenna",
@@ -48482,7 +48482,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Optical fibre",
 "visual": {
 "kind": "blocks",
@@ -48538,7 +48538,7 @@
 "words": 52,
 "yt": {
 "title": "How does light stay inside a bent glass fibre? #shorts",
-"description": "How does light stay inside a bent glass fibre?\n\nOptical fibre — Communication (REAL WORLD).\n• Core is denser than cladding\n• Hits the wall at a shallow angle gives reflects totally\n\nAnswer: Total internal reflection\n\nCritical angle for n = 1.48 / 1.46?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "How does light stay inside a bent glass fibre?\n\nOptical fibre — Communication.\n• Core is denser than cladding\n• Hits the wall at a shallow angle gives reflects totally\n\nAnswer: Total internal reflection\n\nCritical angle for n = 1.48 / 1.46?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -48855,7 +48855,7 @@
 "speed": 1.0,
 "subject": "memory",
 "subject_name": "Memory",
-"level": "REAL WORLD",
+"level": "",
 "topic": "SSD flash",
 "visual": {
 "kind": "blocks",
@@ -48916,7 +48916,7 @@
 "words": 63,
 "yt": {
 "title": "Your SSD keeps data with the power off. How does a flash cell remember? #shorts",
-"description": "Your SSD keeps data with the power off. How does a flash cell remember?\n\nSSD flash — Memory (REAL WORLD).\n• A MOSFET with an extra floating gate\n• Trapped electrons shift the threshold\n\nAnswer: Charge trapped on a floating gate\n\nWhy does flash wear out after many writes?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
+"description": "Your SSD keeps data with the power off. How does a flash cell remember?\n\nSSD flash — Memory.\n• A MOSFET with an extra floating gate\n• Trapped electrons shift the threshold\n\nAnswer: Charge trapped on a floating gate\n\nWhy does flash wear out after many writes?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
 "tags": [
 "memory",
 "dram",
@@ -49311,7 +49311,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Solar cell",
 "visual": {
 "kind": "blocks",
@@ -49377,7 +49377,7 @@
 "words": 71,
 "yt": {
 "title": "A solar panel is just a giant diode. How does light make current? #shorts",
-"description": "A solar panel is just a giant diode. How does light make current?\n\nSolar cell — Analog (REAL WORLD).\n• Light frees electrons\n• The junction's built-in field pushes them apart\n• Each cell about 0.5–0.6 volts\n\nAnswer: A PN junction photodiode in reverse current\n\nWhy does a shaded cell kill the whole string?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "A solar panel is just a giant diode. How does light make current?\n\nSolar cell — Analog.\n• Light frees electrons\n• The junction's built-in field pushes them apart\n• Each cell about 0.5–0.6 volts\n\nAnswer: A PN junction photodiode in reverse current\n\nWhy does a shaded cell kill the whole string?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -49399,7 +49399,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "FM radio",
 "visual": {
 "kind": "blocks",
@@ -49468,7 +49468,7 @@
 "words": 59,
 "yt": {
 "title": "How does your FM radio pick ONE station out of 50? #shorts",
-"description": "How does your FM radio pick ONE station out of 50?\n\nFM radio — Communication (REAL WORLD).\n• Superheterodyne\n• Every station is shifted to 10.7 megahertz\n• A fixed sharp filter keeps only it\n\nAnswer: Superhet: mix to IF, filter, demodulate\n\nLO frequency to receive 98.3 MHz?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "How does your FM radio pick ONE station out of 50?\n\nFM radio — Communication.\n• Superheterodyne\n• Every station is shifted to 10.7 megahertz\n• A fixed sharp filter keeps only it\n\nAnswer: Superhet: mix to IF, filter, demodulate\n\nLO frequency to receive 98.3 MHz?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -50165,7 +50165,7 @@
 "speed": 1.0,
 "subject": "power",
 "subject_name": "Power",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Inverter / UPS",
 "visual": {
 "kind": "blocks",
@@ -50226,7 +50226,7 @@
 "words": 66,
 "yt": {
 "title": "Power cut! How does a home inverter make 230 V AC from a 12 V battery? #shorts",
-"description": "Power cut! How does a home inverter make 230 V AC from a 12 V battery?\n\nInverter / UPS — Power (REAL WORLD).\n• H-bridge flips DC both ways\n• PWM shapes a sine, transformer steps it up\n\nAnswer: H-bridge PWM + step-up transformer\n\nWhy is a 'pure sine' inverter better for fans?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
+"description": "Power cut! How does a home inverter make 230 V AC from a 12 V battery?\n\nInverter / UPS — Power.\n• H-bridge flips DC both ways\n• PWM shapes a sine, transformer steps it up\n\nAnswer: H-bridge PWM + step-up transformer\n\nWhy is a 'pure sine' inverter better for fans?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
 "tags": [
 "power electronics",
 "electrical machines",
@@ -50501,7 +50501,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "GPS",
 "visual": {
 "kind": "blocks",
@@ -50565,7 +50565,7 @@
 "words": 58,
 "yt": {
 "title": "How does your phone know where you are using GPS? #shorts",
-"description": "How does your phone know where you are using GPS?\n\nGPS — Communication (REAL WORLD).\n• Satellites broadcast exact time\n• Distance equals delay times c\n• 4 unknowns gives 4 satellites\n\nAnswer: Timing + trilateration with 4 satellites\n\nWhy must GPS correct for relativity?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "How does your phone know where you are using GPS?\n\nGPS — Communication.\n• Satellites broadcast exact time\n• Distance equals delay times c\n• 4 unknowns gives 4 satellites\n\nAnswer: Timing + trilateration with 4 satellites\n\nWhy must GPS correct for relativity?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -53954,7 +53954,7 @@
 "speed": 1.0,
 "subject": "memory",
 "subject_name": "Memory",
-"level": "REAL WORLD",
+"level": "",
 "topic": "ROM vs EEPROM vs Flash",
 "visual": {
 "kind": "table",
@@ -54022,7 +54022,7 @@
 "words": 48,
 "yt": {
 "title": "Your TV remote's code, your BIOS, your photos: which memory stores each? #shorts",
-"description": "Your TV remote's code, your BIOS, your photos: which memory stores each?\n\nROM vs EEPROM vs Flash — Memory (REAL WORLD).\n• Mask ROM: written at the factory\n• EEPROM: bytes; Flash: big blocks\n\nAnswer: ROM, EEPROM, Flash\n\nWhat does 'non-volatile' mean?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
+"description": "Your TV remote's code, your BIOS, your photos: which memory stores each?\n\nROM vs EEPROM vs Flash — Memory.\n• Mask ROM: written at the factory\n• EEPROM: bytes; Flash: big blocks\n\nAnswer: ROM, EEPROM, Flash\n\nWhat does 'non-volatile' mean?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Memory #GATE #Electronics #Engineering",
 "tags": [
 "memory",
 "dram",
@@ -56564,7 +56564,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Phone charger inside",
 "visual": {
 "kind": "blocks",
@@ -56637,7 +56637,7 @@
 "words": 76,
 "yt": {
 "title": "What's inside a phone charger that turns 230 V AC into 5 V? #shorts",
-"description": "What's inside a phone charger that turns 230 V AC into 5 V?\n\nPhone charger inside — Analog (REAL WORLD).\n• Rectify mains to about 325 volts DC\n• Switch it at ~100 kilohertz\n• High frequency gives tiny transformer\n\nAnswer: A switch-mode power supply (flyback)\n\nWhy does an old 50 Hz adapter weigh so much more?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "What's inside a phone charger that turns 230 V AC into 5 V?\n\nPhone charger inside — Analog.\n• Rectify mains to about 325 volts DC\n• Switch it at ~100 kilohertz\n• High frequency gives tiny transformer\n\nAnswer: A switch-mode power supply (flyback)\n\nWhy does an old 50 Hz adapter weigh so much more?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -57811,7 +57811,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -57953,7 +57953,7 @@
 "words": 73,
 "yt": {
 "title": "A 2300 W AC on a 10 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 2300 W AC on a 10 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 2300 over 230\n• 10 amps < 10 amps\n\nAnswer: No, it is safe (10 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 2300 W AC on a 10 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 2300 over 230\n• 10 amps < 10 amps\n\nAnswer: No, it is safe (10 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -58068,7 +58068,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Multiplexer in your phone",
 "visual": {
 "kind": "mux",
@@ -58123,7 +58123,7 @@
 "words": 77,
 "yt": {
 "title": "On your phone you pick option A or B. What chip decides? #shorts",
-"description": "On your phone you pick option A or B. What chip decides?\n\nMultiplexer in your phone — Digital (REAL WORLD).\n• Two signals, one output\n• Select bit S0 equals 1 gives pick input 1\n• Y equals S' A + S B\n\nAnswer: A multiplexer (MUX)\n\nHow many select lines does a 16-input MUX need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "On your phone you pick option A or B. What chip decides?\n\nMultiplexer in your phone — Digital.\n• Two signals, one output\n• Select bit S0 equals 1 gives pick input 1\n• Y equals S' A + S B\n\nAnswer: A multiplexer (MUX)\n\nHow many select lines does a 16-input MUX need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -58955,7 +58955,7 @@
 "speed": 1.0,
 "subject": "control",
 "subject_name": "Control",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Drone PID",
 "visual": {
 "kind": "blocks",
@@ -59011,7 +59011,7 @@
 "words": 49,
 "yt": {
 "title": "How does a drone stay level in wind? #shorts",
-"description": "How does a drone stay level in wind?\n\nDrone PID — Control (REAL WORLD).\n• Measure tilt fast\n• PID corrects\n\nAnswer: PID control loops\n\nWhat happens if D gain is too high?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
+"description": "How does a drone stay level in wind?\n\nDrone PID — Control.\n• Measure tilt fast\n• PID corrects\n\nAnswer: PID control loops\n\nWhat happens if D gain is too high?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
 "tags": [
 "control systems",
 "feedback",
@@ -62086,7 +62086,7 @@
 "speed": 1.0,
 "subject": "power",
 "subject_name": "Power",
-"level": "REAL WORLD",
+"level": "",
 "topic": "MCB trip",
 "visual": {
 "kind": "blocks",
@@ -62143,7 +62143,7 @@
 "words": 64,
 "yt": {
 "title": "An MCB trips in milliseconds on a short circuit. How? #shorts",
-"description": "An MCB trips in milliseconds on a short circuit. How?\n\nMCB trip — Power (REAL WORLD).\n• Two trip mechanisms\n• Short gives coil snaps the latch\n\nAnswer: Thermal + magnetic trip\n\nWhat does an RCCB detect that an MCB can't?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
+"description": "An MCB trips in milliseconds on a short circuit. How?\n\nMCB trip — Power.\n• Two trip mechanisms\n• Short gives coil snaps the latch\n\nAnswer: Thermal + magnetic trip\n\nWhat does an RCCB detect that an MCB can't?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
 "tags": [
 "power electronics",
 "electrical machines",
@@ -62506,7 +62506,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why MOSFETs won",
 "visual": {
 "kind": "bars",
@@ -62562,7 +62562,7 @@
 "words": 57,
 "yt": {
 "title": "Why are almost all transistors in chips MOSFETs, not BJTs? #shorts",
-"description": "Why are almost all transistors in chips MOSFETs, not BJTs?\n\nWhy MOSFETs won — Analog (REAL WORLD).\n• BJT needs continuous base current\n• MOSFET gate is an insulator\n\nAnswer: Insulated gate → near-zero static power\n\nThen why do power amps still use BJTs?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why are almost all transistors in chips MOSFETs, not BJTs?\n\nWhy MOSFETs won — Analog.\n• BJT needs continuous base current\n• MOSFET gate is an insulator\n\nAnswer: Insulated gate → near-zero static power\n\nThen why do power amps still use BJTs?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -75180,7 +75180,7 @@
 "speed": 1.0,
 "subject": "micro",
 "subject_name": "Microprocessors",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Microcontroller in a washing machine",
 "visual": {
 "kind": "blocks",
@@ -75238,7 +75238,7 @@
 "words": 45,
 "yt": {
 "title": "What's the brain inside a washing machine? #shorts",
-"description": "What's the brain inside a washing machine?\n\nMicrocontroller in a washing machine — Microprocessors (REAL WORLD).\n• A whole computer on one chip\n• Reads sensors, runs a state machine\n\nAnswer: A microcontroller (MCU)\n\nMicroprocessor vs microcontroller: one difference?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
+"description": "What's the brain inside a washing machine?\n\nMicrocontroller in a washing machine — Microprocessors.\n• A whole computer on one chip\n• Reads sensors, runs a state machine\n\nAnswer: A microcontroller (MCU)\n\nMicroprocessor vs microcontroller: one difference?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Microprocessors #GATE #Electronics #Engineering",
 "tags": [
 "microprocessor",
 "8085",
@@ -76173,7 +76173,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "LED series resistor",
 "visual": {
 "kind": "circuit",
@@ -76327,7 +76327,7 @@
 "words": 70,
 "yt": {
 "title": "Why does a red LED on 5 V need a resistor? Which value? #shorts",
-"description": "Why does a red LED on 5 V need a resistor? Which value?\n\nLED series resistor — Analog (REAL WORLD).\n• An LED is a diode: current shoots up\n• Resistor drops 5 minus 2.0 equals 3 volts\n• R equals 3 volts over 20 milliamps\n\nAnswer: R = 150 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why does a red LED on 5 V need a resistor? Which value?\n\nLED series resistor — Analog.\n• An LED is a diode: current shoots up\n• Resistor drops 5 minus 2.0 equals 3 volts\n• R equals 3 volts over 20 milliamps\n\nAnswer: R = 150 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -77902,7 +77902,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Switch bounce",
 "visual": {
 "kind": "plot",
@@ -78002,7 +78002,7 @@
 "words": 54,
 "yt": {
 "title": "Press a button once. The chip may count it 10 times. Why? #shorts",
-"description": "Press a button once. The chip may count it 10 times. Why?\n\nSwitch bounce — Digital (REAL WORLD).\n• Metal contacts bounce\n• Fix: RC filter + Schmitt trigger, or wait 20 milliseconds in code\n\nAnswer: Contact bounce → debouncing\n\nWhich flip-flop debounces a switch?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "Press a button once. The chip may count it 10 times. Why?\n\nSwitch bounce — Digital.\n• Metal contacts bounce\n• Fix: RC filter + Schmitt trigger, or wait 20 milliseconds in code\n\nAnswer: Contact bounce → debouncing\n\nWhich flip-flop debounces a switch?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -78614,7 +78614,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Bird on a power line",
 "visual": {
 "kind": "circuit",
@@ -78690,7 +78690,7 @@
 "words": 60,
 "yt": {
 "title": "Why doesn't a bird on an 11 kV line get shocked? #shorts",
-"description": "Why doesn't a bird on an 11 kV line get shocked?\n\nBird on a power line — Networks (REAL WORLD).\n• Current needs a voltage DIFFERENCE\n• Wire resistance there about micro-ohms\n\nAnswer: No potential difference across it\n\nWhat if its wing touches the pole?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "Why doesn't a bird on an 11 kV line get shocked?\n\nBird on a power line — Networks.\n• Current needs a voltage DIFFERENCE\n• Wire resistance there about micro-ohms\n\nAnswer: No potential difference across it\n\nWhat if its wing touches the pole?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -78794,7 +78794,7 @@
 "speed": 1.0,
 "subject": "comm",
 "subject_name": "Communication",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Bluetooth hopping",
 "visual": {
 "kind": "bars",
@@ -78861,7 +78861,7 @@
 "words": 48,
 "yt": {
 "title": "Bluetooth and Wi-Fi share 2.4 GHz. Why don't they jam each other? #shorts",
-"description": "Bluetooth and Wi-Fi share 2.4 GHz. Why don't they jam each other?\n\nBluetooth hopping — Communication (REAL WORLD).\n• Frequency hopping\n• Adaptive: avoid busy channels\n\nAnswer: Adaptive frequency hopping spread spectrum\n\nHow long does Bluetooth stay on one channel?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
+"description": "Bluetooth and Wi-Fi share 2.4 GHz. Why don't they jam each other?\n\nBluetooth hopping — Communication.\n• Frequency hopping\n• Adaptive: avoid busy channels\n\nAnswer: Adaptive frequency hopping spread spectrum\n\nHow long does Bluetooth stay on one channel?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
 "tags": [
 "communication systems",
 "modulation",
@@ -80143,7 +80143,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -80285,7 +80285,7 @@
 "words": 75,
 "yt": {
 "title": "A 1000 W iron box on a 5 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 1000 W iron box on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 1000 over 230\n• 4.35 amps < 5 amps\n\nAnswer: No, it is safe (4.35 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 1000 W iron box on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 1000 over 230\n• 4.35 amps < 5 amps\n\nAnswer: No, it is safe (4.35 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -81568,7 +81568,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "LED series resistor",
 "visual": {
 "kind": "circuit",
@@ -81722,7 +81722,7 @@
 "words": 70,
 "yt": {
 "title": "Why does a white LED on 12 V need a resistor? Which value? #shorts",
-"description": "Why does a white LED on 12 V need a resistor? Which value?\n\nLED series resistor — Analog (REAL WORLD).\n• An LED is a diode: current shoots up\n• Resistor drops 12 minus 3.2 equals 8.8 volts\n• R equals 8.8 volts over 20 milliamps\n\nAnswer: R = 440 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "Why does a white LED on 12 V need a resistor? Which value?\n\nLED series resistor — Analog.\n• An LED is a diode: current shoots up\n• Resistor drops 12 minus 3.2 equals 8.8 volts\n• R equals 8.8 volts over 20 milliamps\n\nAnswer: R = 440 Ω (use next standard value up)\n\nWhat power rating does that resistor need?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -81835,7 +81835,7 @@
 "speed": 1.0,
 "subject": "analog",
 "subject_name": "Analog",
-"level": "REAL WORLD",
+"level": "",
 "topic": "7805 regulator",
 "visual": {
 "kind": "bars",
@@ -81897,7 +81897,7 @@
 "words": 59,
 "yt": {
 "title": "A 7805 regulator on 12 V gets very hot. Why? #shorts",
-"description": "A 7805 regulator on 12 V gets very hot. Why?\n\n7805 regulator — Analog (REAL WORLD).\n• Linear regulator equals variable resistor\n• Heat equals (Vin minus Vout) times I\n\nAnswer: 7 W of heat, 42% efficient\n\nWhat would a buck converter waste?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
+"description": "A 7805 regulator on 12 V gets very hot. Why?\n\n7805 regulator — Analog.\n• Linear regulator equals variable resistor\n• Heat equals (Vin minus Vout) times I\n\nAnswer: 7 W of heat, 42% efficient\n\nWhat would a buck converter waste?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
 "tags": [
 "analog electronics",
 "diode",
@@ -85158,7 +85158,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -85313,7 +85313,7 @@
 "words": 72,
 "yt": {
 "title": "A 2000 W kettle on a 5 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 2000 W kettle on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 2000 over 230\n• 8.7 amps > 5 amps\n\nAnswer: Yes, it blows (8.7 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 2000 W kettle on a 5 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 2000 over 230\n• 8.7 amps > 5 amps\n\nAnswer: Yes, it blows (8.7 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -85501,7 +85501,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Seven-segment display",
 "visual": {
 "kind": "blocks",
@@ -85559,7 +85559,7 @@
 "words": 59,
 "yt": {
 "title": "How does a calculator show digits with just 7 lines? #shorts",
-"description": "How does a calculator show digits with just 7 lines?\n\nSeven-segment display — Digital (REAL WORLD).\n• Digit stored as 4-bit BCD\n• A decoder lights the segments\n\nAnswer: A BCD-to-7-segment decoder\n\nWhich segments light up for 8?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "How does a calculator show digits with just 7 lines?\n\nSeven-segment display — Digital.\n• Digit stored as 4-bit BCD\n• A decoder lights the segments\n\nAnswer: A BCD-to-7-segment decoder\n\nWhich segments light up for 8?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -85580,7 +85580,7 @@
 "speed": 1.0,
 "subject": "network",
 "subject_name": "Networks",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why a fuse blows",
 "visual": {
 "kind": "circuit",
@@ -85722,7 +85722,7 @@
 "words": 73,
 "yt": {
 "title": "A 2000 W geyser on a 13 A fuse at 230 V. Will the fuse blow? #shorts",
-"description": "A 2000 W geyser on a 13 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks (REAL WORLD).\n• A fuse is a thin wire that melts\n• I equals P over V equals 2000 over 230\n• 8.7 amps < 13 amps\n\nAnswer: No, it is safe (8.7 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
+"description": "A 2000 W geyser on a 13 A fuse at 230 V. Will the fuse blow?\n\nWhy a fuse blows — Networks.\n• A fuse is a thin wire that melts\n• I equals P over V equals 2000 over 230\n• 8.7 amps < 13 amps\n\nAnswer: No, it is safe (8.7 A)\n\nWhy are home sockets wired in parallel, not series?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Networks #GATE #Electronics #Engineering",
 "tags": [
 "network theory",
 "circuit analysis",
@@ -86866,7 +86866,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Traffic light FSM",
 "visual": {
 "kind": "blocks",
@@ -86928,7 +86928,7 @@
 "words": 50,
 "yt": {
 "title": "What digital circuit runs a traffic light? #shorts",
-"description": "What digital circuit runs a traffic light?\n\nTraffic light FSM — Digital (REAL WORLD).\n• States + a timer\n• Flip-flops hold the state\n\nAnswer: A finite state machine\n\nHow many flip-flops for 3 states?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "What digital circuit runs a traffic light?\n\nTraffic light FSM — Digital.\n• States + a timer\n• Flip-flops hold the state\n\nAnswer: A finite state machine\n\nHow many flip-flops for 3 states?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -88674,7 +88674,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Half adder",
 "visual": {
 "kind": "logic",
@@ -88744,7 +88744,7 @@
 "words": 56,
 "yt": {
 "title": "Your calculator adds 1 + 1. Which two gates do it? #shorts",
-"description": "Your calculator adds 1 + 1. Which two gates do it?\n\nHalf adder — Digital (REAL WORLD).\n• Sum equals A XOR B\n• Carry equals A AND B\n\nAnswer: XOR + AND = half adder\n\nGates in a full adder?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "Your calculator adds 1 + 1. Which two gates do it?\n\nHalf adder — Digital.\n• Sum equals A XOR B\n• Carry equals A AND B\n\nAnswer: XOR + AND = half adder\n\nGates in a full adder?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -90417,7 +90417,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Gray code",
 "visual": {
 "kind": "table",
@@ -90499,7 +90499,7 @@
 "words": 58,
 "yt": {
 "title": "Why does a rotary knob use Gray code, not binary? #shorts",
-"description": "Why does a rotary knob use Gray code, not binary?\n\nGray code — Digital (REAL WORLD).\n• Binary 3 gives 4 flips all 3 bits\n• Gray: only 1 bit changes\n\nAnswer: Only one bit changes per step\n\nGray code of 5?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "Why does a rotary knob use Gray code, not binary?\n\nGray code — Digital.\n• Binary 3 gives 4 flips all 3 bits\n• Gray: only 1 bit changes\n\nAnswer: Only one bit changes per step\n\nGray code of 5?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",
@@ -90894,7 +90894,7 @@
 "speed": 1.0,
 "subject": "digital",
 "subject_name": "Digital",
-"level": "REAL WORLD",
+"level": "",
 "topic": "Why CPUs need a clock",
 "visual": {
 "kind": "plot",
@@ -90953,7 +90953,7 @@
 "words": 56,
 "yt": {
 "title": "Why does a 3 GHz CPU need a clock at all? #shorts",
-"description": "Why does a 3 GHz CPU need a clock at all?\n\nWhy CPUs need a clock — Digital (REAL WORLD).\n• Gates have different delays\n• Flip-flops capture only on the edge\n\nAnswer: To sync all flip-flops\n\nPeriod of a 3 GHz clock?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
+"description": "Why does a 3 GHz CPU need a clock at all?\n\nWhy CPUs need a clock — Digital.\n• Gates have different delays\n• Flip-flops capture only on the edge\n\nAnswer: To sync all flip-flops\n\nPeriod of a 3 GHz clock?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
 "tags": [
 "digital electronics",
 "logic gates",

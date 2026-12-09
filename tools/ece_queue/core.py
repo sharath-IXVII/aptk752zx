@@ -4,7 +4,7 @@ Numbers are always computed here in Python (never typed by hand), so every answe
 import math
 
 LEVELS = {"y1": "", "y2": "", "y3": "",  # owner: no year labels on Shorts
-           "gate": "GATE", "ies": "IES", "isro": "ISRO", "real": "REAL WORLD"}
+           "gate": "GATE", "ies": "IES", "isro": "ISRO", "real": ""}  # owner: no badge on real-world Shorts either
 SUBJECT_NAMES = {"analog": "Analog", "digital": "Digital", "network": "Networks", "comm": "Communication", "micro": "Microprocessors",
                  "memory": "Memory", "c": "C Programming", "vlsi": "VLSI", "signals": "Signals", "control": "Control", "power": "Power",
                  "em": "EM Waves"}

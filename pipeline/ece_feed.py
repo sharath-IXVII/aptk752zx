@@ -66,11 +66,14 @@ if __name__ == "__main__":
             if x["id"] in st["done"] or x["subject"] in seen:
                 continue
             want_real = len(out) % 2 == 1
-            if (x["level"] == "REAL WORLD") == want_real:
+            if ("_rw_" in x["id"]) == want_real:
                 seen.add(x["subject"]); out.append(x["id"])
             if len(out) == int(sys.argv[2]):
                 break
         print(json.dumps(out))
+    elif cmd == "batches":  # split the whole queue into N render batches (JSON list of comma-joined ids)
+        ids = [x["id"] for x in queue()]; n = int(sys.argv[2])
+        print(json.dumps([",".join(ids[i::n]) for i in range(n)]))
     elif cmd == "make":
         ep = next(x for x in queue() if x["id"] == sys.argv[2])
         Path(sys.argv[3]).write_text(json.dumps(ep, ensure_ascii=False))
