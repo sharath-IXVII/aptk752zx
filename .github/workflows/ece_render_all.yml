@@ -11,6 +11,7 @@ on:
     inputs:
       batches: {description: "Parallel render jobs", default: "40"}
       force: {description: "yes = re-render and overwrite Shorts already in the release", default: "no"}
+      only: {description: "comma-separated ids to render (blank = whole queue)", default: ""}
 
 permissions: {contents: write}
 env:
@@ -27,6 +28,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: gh release view $TAG -R ${{ github.repository }} >/dev/null 2>&1 || gh release create $TAG -R ${{ github.repository }} --target ${{ github.sha }} --title "ECE Shorts (rendered queue)" --notes "Rendered vertical Shorts, one MP4 per script id. ece_feed.yml uploads 2 a day from here."
       - id: b
+        env: {ONLY: "${{ inputs.only }}"}
         run: echo "b=$(python3 -m pipeline.ece_feed batches ${{ inputs.batches || '40' }})" >> $GITHUB_OUTPUT
 
   render:

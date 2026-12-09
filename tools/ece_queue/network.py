@@ -99,7 +99,7 @@ def run():
     # 9. house wiring and fuses (real)
     for app, p, v, fuse in [("kettle", 2000, 230, 5), ("iron box", 1000, 230, 5), ("heater", 3000, 230, 10), ("microwave", 1200, 230, 5), ("AC", 2300, 230, 10), ("geyser", 2000, 230, 13)]:
         i = p / v; blows = i > fuse
-        add(f"net_fuse_{app}", "network", "real", "Why a fuse blows", f"A {p} W {app} on a {fuse} A fuse at {v} V. Will the fuse blow?",
+        add(f"net_fuse_{app.replace(' ', '_')}", "network", "real", "Why a fuse blows", f"A {p} W {app} on a {fuse} A fuse at {v} V. Will the fuse blow?",
             {"kind": "circuit", "els": [{"t": "AC", "a": [1.5, 7], "b": [1.5, 2], "label": f"{v} V"}, {"t": "FUSE", "a": [1.5, 2], "b": [5, 2], "label": f"{fuse} A", "blown_at": 4 if blows else None, "hl": 3},
                                         {"t": "W", "a": [5, 2], "b": [8.5, 2]}, {"t": "R", "a": [8.5, 2], "b": [8.5, 7], "label": app}, {"t": "W", "a": [8.5, 7], "b": [1.5, 7]}] + ([{"t": "TXT", "a": [3.25, 3.2], "label": "BLOWN!", "at": 4, "color": "#d62828", "ls": 56}] if blows else []),
              "flow": [{"path": [[1.5, 7], [1.5, 2], [8.5, 2], [8.5, 7], [1.5, 7]], "at": 1, "until": 4 if blows else None}]},

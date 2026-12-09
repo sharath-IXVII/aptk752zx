@@ -69,6 +69,12 @@ def clean(x):
     return x
 
 
+def _sayable(t):
+    import re as _re
+    t = _re.sub(r"(^|[\s(])-(?=\d)", r"\1minus ", t)
+    return t if _re.search(r"[A-Za-z]{2}", t) else "The answer is " + t
+
+
 def add(id: str, subject: str, level: str, topic: str, hook: str, visual: dict, explain: list, answer: str, cta: str,
         hook_say: str | None = None, answer_say: str | None = None, puzzle: bool = True, question: str | None = None, cta_say: str | None = None):
     """explain: list of (on-screen text, narration[, visual overrides]). Steps count 1, 2, 3 ... after the hook (step 0)."""
@@ -84,7 +90,7 @@ def add(id: str, subject: str, level: str, topic: str, hook: str, visual: dict, 
         at = len(beats) - 1 if len(explain) > 1 else len(beats)
         beats.insert(at, {"role": "explain", "show": question or "", "say": "Pause and work it out.", "think": True, "step": beats[at - 1]["step"]})
     step += 1
-    beats.append({"role": "answer", "show": answer, "say": answer_say or spoken(answer), "step": step})
+    beats.append({"role": "answer", "show": answer, "say": _sayable(answer_say or spoken(answer)), "step": step})
     beats.append({"role": "cta", "show": cta, "say": "Comment your answer! " + (cta_say or spoken(cta)), "step": step})
     words = sum(len(b["say"].split()) for b in beats)
     assert words <= MAX_WORDS, f"{id}: {words} words"

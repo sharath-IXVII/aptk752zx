@@ -1,3 +1,4 @@
+import os
 """ECE Shorts feed: 2 new vertical Shorts a day from state/ece_feed_queue.json (731 pre-written scripts).
 Each Short is rendered fresh by the EceShort composition in gptk755blend (9:16, its own script and
 animation); nothing is cut from the long videos.
@@ -72,7 +73,8 @@ if __name__ == "__main__":
                 break
         print(json.dumps(out))
     elif cmd == "batches":  # split the whole queue into N render batches (JSON list of comma-joined ids)
-        ids = [x["id"] for x in queue()]; n = int(sys.argv[2])
+        only = [a for a in os.environ.get("ONLY", "").split(",") if a]
+        ids = [x["id"] for x in queue() if not only or x["id"] in only]; n = min(int(sys.argv[2]), max(1, len(ids)))
         print(json.dumps([",".join(ids[i::n]) for i in range(n)]))
     elif cmd == "make":
         ep = next(x for x in queue() if x["id"] == sys.argv[2])

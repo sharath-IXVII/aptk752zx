@@ -2569,7 +2569,7 @@
 {
 "role": "answer",
 "show": "4",
-"say": "4",
+"say": "The answer is 4",
 "step": 3
 },
 {
@@ -2580,7 +2580,7 @@
 }
 ],
 "answer": "4",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "∫ t² · δ(t − 2) dt = ? #shorts",
 "description": "∫ t² · δ(t − 2) dt = ?\n\nImpulse sifting — Signals.\n• Impulse is zero except at t naught\n• Sifting property\n\nAnswer: 4\n\nWhat is ∫ δ(2t) dt?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
@@ -8341,7 +8341,7 @@
 {
 "role": "answer",
 "show": "256",
-"say": "256",
+"say": "The answer is 256",
 "step": 3
 },
 {
@@ -8352,7 +8352,7 @@
 }
 ],
 "answer": "256",
-"words": 44,
+"words": 47,
 "yt": {
 "title": "How many different Boolean functions of 3 variables exist? #shorts",
 "description": "How many different Boolean functions of 3 variables exist?\n\nNumber of Boolean functions — Digital (GATE).\n• 8 rows\n• Each row is a free choice\n\nAnswer: 256\n\nHow many of the 2-variable ones are 'useful' gates?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -14130,7 +14130,7 @@
 {
 "role": "answer",
 "show": "0 < K < 66",
-"say": "0 < K < 66",
+"say": "The answer is 0 < K < 66",
 "step": 4
 },
 {
@@ -14141,7 +14141,7 @@
 }
 ],
 "answer": "0 < K < 66",
-"words": 66,
+"words": 69,
 "yt": {
 "title": "s³ + 6s² + 11s + K = 0. For which K is the system stable? #shorts",
 "description": "s³ + 6s² + 11s + K = 0. For which K is the system stable?\n\nRouth-Hurwitz — Control (GATE).\n• Build the Routh array\n• s¹ row: (6 11 minus K)/6\n• First column must stay positive\n\nAnswer: 0 < K < 66\n\nWhat happens exactly at K = 66?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -14565,7 +14565,7 @@
 {
 "role": "answer",
 "show": "3000 rpm",
-"say": "3000 R P M",
+"say": "The answer is 3000 R P M",
 "step": 3
 },
 {
@@ -14576,7 +14576,7 @@
 }
 ],
 "answer": "3000 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 2-pole induction motor on 50 Hz. Synchronous speed? #shorts",
 "description": "A 2-pole induction motor on 50 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 3000 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -17581,7 +17581,7 @@
 {
 "role": "answer",
 "show": "11111011",
-"say": "1 1 1 1 1 0 1 1",
+"say": "The answer is 1 1 1 1 1 0 1 1",
 "step": 4
 },
 {
@@ -17592,7 +17592,7 @@
 }
 ],
 "answer": "11111011",
-"words": 55,
+"words": 58,
 "yt": {
 "title": "How is -5 stored in an 8-bit register? #shorts",
 "description": "How is -5 stored in an 8-bit register?\n\nTwo's complement — Digital.\n• Computers use two's complement\n• Invert the bits, then add 1\n• Top bit equals sign\n\nAnswer: 11111011\n\nWhat is 8-bit 127 + 1?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -18323,7 +18323,7 @@
 {
 "role": "answer",
 "show": "8",
-"say": "8",
+"say": "The answer is 8",
 "step": 3
 },
 {
@@ -18334,7 +18334,7 @@
 }
 ],
 "answer": "8",
-"words": 44,
+"words": 47,
 "yt": {
 "title": "∫ t + 5 · δ(t − 3) dt = ? #shorts",
 "description": "∫ t + 5 · δ(t − 3) dt = ?\n\nImpulse sifting — Signals.\n• Impulse is zero except at t naught\n• Sifting property\n\nAnswer: 8\n\nWhat is ∫ δ(2t) dt?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
@@ -19507,7 +19507,7 @@
 {
 "role": "answer",
 "show": "45",
-"say": "45",
+"say": "The answer is 45",
 "step": 3
 },
 {
@@ -19518,7 +19518,7 @@
 }
 ],
 "answer": "45",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "Convert 101101 to decimal in 5 seconds. #shorts",
 "description": "Convert 101101 to decimal in 5 seconds.\n\nBinary to decimal — Digital.\n• Each bit is a power of 2\n• Add the weights of the 1 seconds\n\nAnswer: 45\n\nWhat is 45 in hex?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -29922,7 +29922,7 @@
 {
 "role": "answer",
 "show": "-0.05 ns (violation)",
-"say": "-0.05 nanoseconds (violation)",
+"say": "minus 0.05 nanoseconds (violation)",
 "step": 3
 },
 {
@@ -29933,7 +29933,7 @@
 }
 ],
 "answer": "-0.05 ns (violation)",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "t clk-q 0.1 ns, shortest logic 0.05 ns, hold 0.2 ns. Hold slack? #shorts",
 "description": "t clk-q 0.1 ns, shortest logic 0.05 ns, hold 0.2 ns. Hold slack?\n\nHold time check — VLSI (GATE).\n• New data must not arrive too early\n• Clock frequency doesn't matter\n\nAnswer: -0.05 ns (violation)\n\nHow do tools fix a hold violation?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
@@ -30873,7 +30873,7 @@
 {
 "role": "answer",
 "show": "-3.01 dB",
-"say": "-3.01 dB",
+"say": "minus 3.01 dB",
 "step": 3
 },
 {
@@ -30884,7 +30884,7 @@
 }
 ],
 "answer": "-3.01 dB",
-"words": 44,
+"words": 45,
 "yt": {
 "title": "G(jω) = 10/(jω + 10). Magnitude in dB at ω = 10? #shorts",
 "description": "G(jω) = 10/(jω + 10). Magnitude in dB at ω = 10?\n\nBode magnitude — Control (GATE).\n• DC gain equals 10/10\n• At the corner: minus 3 dB\n\nAnswer: -3.01 dB\n\nSlope above the corner?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -38385,7 +38385,7 @@
 {
 "role": "answer",
 "show": "-1",
-"say": "-1",
+"say": "minus 1",
 "step": 3
 },
 {
@@ -38396,7 +38396,7 @@
 }
 ],
 "answer": "-1",
-"words": 42,
+"words": 43,
 "yt": {
 "title": "∫ cos(πt) · δ(t − 1) dt = ? #shorts",
 "description": "∫ cos(πt) · δ(t − 1) dt = ?\n\nImpulse sifting — Signals.\n• Impulse is zero except at t naught\n• Sifting property\n\nAnswer: -1\n\nWhat is ∫ δ(2t) dt?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
@@ -40646,7 +40646,7 @@
 {
 "role": "answer",
 "show": "V out ≈ -14 V (saturates)",
-"say": "V out about -14 volts (saturates)",
+"say": "V out about minus 14 volts (saturates)",
 "step": 4
 },
 {
@@ -40657,7 +40657,7 @@
 }
 ],
 "answer": "V out ≈ -14 V (saturates)",
-"words": 82,
+"words": 83,
 "yt": {
 "title": "Inverting op-amp: R f = 220 kΩ, R in = 10 kΩ, V in = 1 V, rails ±15 V. V out? #shorts",
 "description": "Inverting op-amp: R f = 220 kΩ, R in = 10 kΩ, V in = 1 V, rails ±15 V. V out?\n\nInverting op-amp — Analog (GATE).\n• Gain equals minus R f over R in\n• Gain equals -22\n• -22 times 1 equals -22 volts > rails!\n\nAnswer: V out ≈ -14 V (saturates)\n\nWhat does an op-amp do with open-loop gain of 100,000?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
@@ -48601,7 +48601,7 @@
 {
 "role": "answer",
 "show": "65,536",
-"say": "65,536",
+"say": "The answer is 65,536",
 "step": 3
 },
 {
@@ -48612,7 +48612,7 @@
 }
 ],
 "answer": "65,536",
-"words": 44,
+"words": 47,
 "yt": {
 "title": "How many different Boolean functions of 4 variables exist? #shorts",
 "description": "How many different Boolean functions of 4 variables exist?\n\nNumber of Boolean functions — Digital (GATE).\n• 16 rows\n• Each row is a free choice\n\nAnswer: 65,536\n\nHow many of the 2-variable ones are 'useful' gates?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -51127,7 +51127,7 @@
 {
 "role": "answer",
 "show": "1000 rpm",
-"say": "1000 R P M",
+"say": "The answer is 1000 R P M",
 "step": 3
 },
 {
@@ -51138,7 +51138,7 @@
 }
 ],
 "answer": "1000 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 6-pole induction motor on 50 Hz. Synchronous speed? #shorts",
 "description": "A 6-pole induction motor on 50 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 1000 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -51235,7 +51235,7 @@
 {
 "role": "answer",
 "show": "0 < K < 6",
-"say": "0 < K < 6",
+"say": "The answer is 0 < K < 6",
 "step": 4
 },
 {
@@ -51246,7 +51246,7 @@
 }
 ],
 "answer": "0 < K < 6",
-"words": 66,
+"words": 69,
 "yt": {
 "title": "s³ + 3s² + 2s + K = 0. For which K is the system stable? #shorts",
 "description": "s³ + 3s² + 2s + K = 0. For which K is the system stable?\n\nRouth-Hurwitz — Control (GATE).\n• Build the Routh array\n• s¹ row: (3 2 minus K)/3\n• First column must stay positive\n\nAnswer: 0 < K < 6\n\nWhat happens exactly at K = 6?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -55737,7 +55737,7 @@
 {
 "role": "answer",
 "show": "1500 rpm",
-"say": "1500 R P M",
+"say": "The answer is 1500 R P M",
 "step": 3
 },
 {
@@ -55748,7 +55748,7 @@
 }
 ],
 "answer": "1500 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 4-pole induction motor on 50 Hz. Synchronous speed? #shorts",
 "description": "A 4-pole induction motor on 50 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 1500 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -57084,7 +57084,7 @@
 {
 "role": "answer",
 "show": "Slack = -0.05 ns → FAIL",
-"say": "Slack equals -0.05 nanoseconds gives FAIL",
+"say": "Slack equals minus 0.05 nanoseconds gives FAIL",
 "step": 4
 },
 {
@@ -57095,7 +57095,7 @@
 }
 ],
 "answer": "Slack = -0.05 ns → FAIL",
-"words": 60,
+"words": 61,
 "yt": {
 "title": "Clock 1.25 ns. t clk-q 0.1, logic 1.0, setup 0.2 ns. Slack? Does it pass? #shorts",
 "description": "Clock 1.25 ns. t clk-q 0.1, logic 1.0, setup 0.2 ns. Slack? Does it pass?\n\nSetup timing slack — VLSI (GATE).\n• Data must arrive before setup time\n• Slack equals T minus (t cq + t logic + t setup)\n• 1.25 minus 1.3\n\nAnswer: Slack = -0.05 ns → FAIL\n\nMax frequency of this path?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
@@ -59718,7 +59718,7 @@
 {
 "role": "answer",
 "show": "0 < K < 30",
-"say": "0 < K < 30",
+"say": "The answer is 0 < K < 30",
 "step": 4
 },
 {
@@ -59729,7 +59729,7 @@
 }
 ],
 "answer": "0 < K < 30",
-"words": 66,
+"words": 69,
 "yt": {
 "title": "s³ + 10s² + 3s + K = 0. For which K is the system stable? #shorts",
 "description": "s³ + 10s² + 3s + K = 0. For which K is the system stable?\n\nRouth-Hurwitz — Control (GATE).\n• Build the Routh array\n• s¹ row: (10 3 minus K)/10\n• First column must stay positive\n\nAnswer: 0 < K < 30\n\nWhat happens exactly at K = 30?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -63696,7 +63696,7 @@
 {
 "role": "answer",
 "show": "-3.01 dB",
-"say": "-3.01 dB",
+"say": "minus 3.01 dB",
 "step": 3
 },
 {
@@ -63707,7 +63707,7 @@
 }
 ],
 "answer": "-3.01 dB",
-"words": 44,
+"words": 45,
 "yt": {
 "title": "G(jω) = 1/(jω + 1). Magnitude in dB at ω = 1? #shorts",
 "description": "G(jω) = 1/(jω + 1). Magnitude in dB at ω = 1?\n\nBode magnitude — Control (GATE).\n• DC gain equals 1/1\n• At the corner: minus 3 dB\n\nAnswer: -3.01 dB\n\nSlope above the corner?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -65558,7 +65558,7 @@
 {
 "role": "answer",
 "show": "V out ≈ -11 V (saturates)",
-"say": "V out about -11 volts (saturates)",
+"say": "V out about minus 11 volts (saturates)",
 "step": 4
 },
 {
@@ -65569,7 +65569,7 @@
 }
 ],
 "answer": "V out ≈ -11 V (saturates)",
-"words": 82,
+"words": 83,
 "yt": {
 "title": "Inverting op-amp: R f = 47 kΩ, R in = 4.7 kΩ, V in = 2 V, rails ±12 V. V out? #shorts",
 "description": "Inverting op-amp: R f = 47 kΩ, R in = 4.7 kΩ, V in = 2 V, rails ±12 V. V out?\n\nInverting op-amp — Analog (GATE).\n• Gain equals minus R f over R in\n• Gain equals -10\n• -10 times 2 equals -20 volts > rails!\n\nAnswer: V out ≈ -11 V (saturates)\n\nWhat does an op-amp do with open-loop gain of 100,000?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
@@ -66726,7 +66726,7 @@
 {
 "role": "answer",
 "show": "Γ = -0.333, VSWR = 2",
-"say": "gamma equals -0.333, VSWR equals 2",
+"say": "gamma equals minus 0.333, VSWR equals 2",
 "step": 4
 },
 {
@@ -66737,7 +66737,7 @@
 }
 ],
 "answer": "Γ = -0.333, VSWR = 2",
-"words": 62,
+"words": 63,
 "yt": {
 "title": "A 50 Ω line feeds a 25 Ω load. Reflection coefficient and VSWR? #shorts",
 "description": "A 50 Ω line feeds a 25 Ω load. Reflection coefficient and VSWR?\n\nReflection and VSWR — EM Waves (GATE).\n• Mismatch reflects power back\n• gamma equals (Z L minus Z naught)/(Z L + Z naught)\n• VSWR from |gamma|\n\nAnswer: Γ = -0.333, VSWR = 2\n\nWhat fraction of the power is reflected?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #EMWaves #GATE #Electronics #Engineering",
@@ -68336,7 +68336,7 @@
 {
 "role": "answer",
 "show": "-0.03 ns (violation)",
-"say": "-0.03 nanoseconds (violation)",
+"say": "minus 0.03 nanoseconds (violation)",
 "step": 3
 },
 {
@@ -68347,7 +68347,7 @@
 }
 ],
 "answer": "-0.03 ns (violation)",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "t clk-q 0.05 ns, shortest logic 0.02 ns, hold 0.1 ns. Hold slack? #shorts",
 "description": "t clk-q 0.05 ns, shortest logic 0.02 ns, hold 0.1 ns. Hold slack?\n\nHold time check — VLSI (GATE).\n• New data must not arrive too early\n• Clock frequency doesn't matter\n\nAnswer: -0.03 ns (violation)\n\nHow do tools fix a hold violation?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
@@ -68884,7 +68884,7 @@
 {
 "role": "answer",
 "show": "750 rpm",
-"say": "750 R P M",
+"say": "The answer is 750 R P M",
 "step": 3
 },
 {
@@ -68895,7 +68895,7 @@
 }
 ],
 "answer": "750 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 8-pole induction motor on 50 Hz. Synchronous speed? #shorts",
 "description": "A 8-pole induction motor on 50 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 750 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -72273,7 +72273,7 @@
 {
 "role": "answer",
 "show": "Output: -3 -1",
-"say": "It prints -3 -1.",
+"say": "It prints minus 3 minus 1.",
 "step": 3
 },
 {
@@ -72284,7 +72284,7 @@
 }
 ],
 "answer": "Output: -3 -1",
-"words": 53,
+"words": 55,
 "yt": {
 "title": "What does this print? -7 / 2 in C. #shorts",
 "description": "What does this print? -7 / 2 in C.\n\nInteger division — C Programming.\n• int over int gives int, truncated toward 0\n• percent gives the remainder with the sign of a\n\nAnswer: Output: -3 -1\n\nWhat changes if a is a float?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #CProgramming #GATE #Electronics #Engineering",
@@ -75846,7 +75846,7 @@
 {
 "role": "answer",
 "show": "01111111",
-"say": "0 1 1 1 1 1 1 1",
+"say": "The answer is 0 1 1 1 1 1 1 1",
 "step": 4
 },
 {
@@ -75857,7 +75857,7 @@
 }
 ],
 "answer": "01111111",
-"words": 52,
+"words": 55,
 "yt": {
 "title": "How is 127 stored in an 8-bit register? #shorts",
 "description": "How is 127 stored in an 8-bit register?\n\nTwo's complement — Digital.\n• Computers use two's complement\n• Top bit 0 means positive\n• Top bit equals sign\n\nAnswer: 01111111\n\nWhat is 8-bit 127 + 1?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -76646,7 +76646,7 @@
 {
 "role": "answer",
 "show": "Slack = -0.25 ns → FAIL",
-"say": "Slack equals -0.25 nanoseconds gives FAIL",
+"say": "Slack equals minus 0.25 nanoseconds gives FAIL",
 "step": 4
 },
 {
@@ -76657,7 +76657,7 @@
 }
 ],
 "answer": "Slack = -0.25 ns → FAIL",
-"words": 60,
+"words": 61,
 "yt": {
 "title": "Clock 2.0 ns. t clk-q 0.2, logic 1.9, setup 0.15 ns. Slack? Does it pass? #shorts",
 "description": "Clock 2.0 ns. t clk-q 0.2, logic 1.9, setup 0.15 ns. Slack? Does it pass?\n\nSetup timing slack — VLSI (GATE).\n• Data must arrive before setup time\n• Slack equals T minus (t cq + t logic + t setup)\n• 2.0 minus 2.25\n\nAnswer: Slack = -0.25 ns → FAIL\n\nMax frequency of this path?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #VLSI #GATE #Electronics #Engineering",
@@ -76919,7 +76919,7 @@
 {
 "role": "answer",
 "show": "0 < K < 16",
-"say": "0 < K < 16",
+"say": "The answer is 0 < K < 16",
 "step": 4
 },
 {
@@ -76930,7 +76930,7 @@
 }
 ],
 "answer": "0 < K < 16",
-"words": 66,
+"words": 69,
 "yt": {
 "title": "s³ + 2s² + 8s + K = 0. For which K is the system stable? #shorts",
 "description": "s³ + 2s² + 8s + K = 0. For which K is the system stable?\n\nRouth-Hurwitz — Control (GATE).\n• Build the Routh array\n• s¹ row: (2 8 minus K)/2\n• First column must stay positive\n\nAnswer: 0 < K < 16\n\nWhat happens exactly at K = 16?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -78094,7 +78094,7 @@
 {
 "role": "answer",
 "show": "0010",
-"say": "0010",
+"say": "The answer is 0010",
 "step": 4
 },
 {
@@ -78105,7 +78105,7 @@
 }
 ],
 "answer": "0010",
-"words": 64,
+"words": 67,
 "yt": {
 "title": "4-bit ring counter starts at 1000. After 6 clocks? #shorts",
 "description": "4-bit ring counter starts at 1000. After 6 clocks?\n\nRing counter — Digital.\n• One 1 circulates through the flip-flops\n• It repeats every 4 clocks\n• Shift right 2 times\n\nAnswer: 0010\n\nHow many states does a 4-bit Johnson counter have?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -78202,7 +78202,7 @@
 {
 "role": "answer",
 "show": "0 < K < 20",
-"say": "0 < K < 20",
+"say": "The answer is 0 < K < 20",
 "step": 4
 },
 {
@@ -78213,7 +78213,7 @@
 }
 ],
 "answer": "0 < K < 20",
-"words": 66,
+"words": 69,
 "yt": {
 "title": "s³ + 5s² + 4s + K = 0. For which K is the system stable? #shorts",
 "description": "s³ + 5s² + 4s + K = 0. For which K is the system stable?\n\nRouth-Hurwitz — Control (GATE).\n• Build the Routh array\n• s¹ row: (5 4 minus K)/5\n• First column must stay positive\n\nAnswer: 0 < K < 20\n\nWhat happens exactly at K = 20?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Control #GATE #Electronics #Engineering",
@@ -87645,7 +87645,7 @@
 {
 "role": "answer",
 "show": "≈ -144 dBm",
-"say": "about -144 dBm",
+"say": "about minus 144 dBm",
 "step": 3
 },
 {
@@ -87656,7 +87656,7 @@
 }
 ],
 "answer": "≈ -144 dBm",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "Thermal noise power in 1 kHz bandwidth at room temperature? #shorts",
 "description": "Thermal noise power in 1 kHz bandwidth at room temperature?\n\nThermal noise floor — Communication (GATE).\n• Thermal noise equals kTB\n• minus 174 dBm per hertz at 290 K\n\nAnswer: ≈ -144 dBm\n\nWhy is a narrow bandwidth better for weak signals?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -92123,7 +92123,7 @@
 {
 "role": "answer",
 "show": "1",
-"say": "1",
+"say": "The answer is 1",
 "step": 3
 },
 {
@@ -92134,7 +92134,7 @@
 }
 ],
 "answer": "1",
-"words": 42,
+"words": 45,
 "yt": {
 "title": "∫ e^(3t) · δ(t − 0) dt = ? #shorts",
 "description": "∫ e^(3t) · δ(t − 0) dt = ?\n\nImpulse sifting — Signals.\n• Impulse is zero except at t naught\n• Sifting property\n\nAnswer: 1\n\nWhat is ∫ δ(2t) dt?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Signals #GATE #Electronics #Engineering",
@@ -92896,7 +92896,7 @@
 {
 "role": "answer",
 "show": "1110",
-"say": "1110",
+"say": "The answer is 1110",
 "step": 4
 },
 {
@@ -92907,7 +92907,7 @@
 }
 ],
 "answer": "1110",
-"words": 61,
+"words": 64,
 "yt": {
 "title": "4-bit Johnson counter from 0000. State after 11 clocks? #shorts",
 "description": "4-bit Johnson counter from 0000. State after 11 clocks?\n\nJohnson counter — Digital (GATE).\n• Inverted last bit is fed back\n• 8 states, not 16\n• 11 mod 8 equals 3\n\nAnswer: 1110\n\nWhy is a Johnson counter glitch-free to decode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -93098,7 +93098,7 @@
 {
 "role": "answer",
 "show": "00100",
-"say": "00100",
+"say": "The answer is 00100",
 "step": 4
 },
 {
@@ -93109,7 +93109,7 @@
 }
 ],
 "answer": "00100",
-"words": 64,
+"words": 67,
 "yt": {
 "title": "5-bit ring counter starts at 10000. After 12 clocks? #shorts",
 "description": "5-bit ring counter starts at 10000. After 12 clocks?\n\nRing counter — Digital.\n• One 1 circulates through the flip-flops\n• It repeats every 5 clocks\n• Shift right 2 times\n\nAnswer: 00100\n\nHow many states does a 5-bit Johnson counter have?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -102218,7 +102218,7 @@
 {
 "role": "answer",
 "show": "1800 rpm",
-"say": "1800 R P M",
+"say": "The answer is 1800 R P M",
 "step": 3
 },
 {
@@ -102229,7 +102229,7 @@
 }
 ],
 "answer": "1800 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 4-pole induction motor on 60 Hz. Synchronous speed? #shorts",
 "description": "A 4-pole induction motor on 60 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 1800 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -108393,7 +108393,7 @@
 {
 "role": "answer",
 "show": "1200 rpm",
-"say": "1200 R P M",
+"say": "The answer is 1200 R P M",
 "step": 3
 },
 {
@@ -108404,7 +108404,7 @@
 }
 ],
 "answer": "1200 rpm",
-"words": 49,
+"words": 52,
 "yt": {
 "title": "A 6-pole induction motor on 60 Hz. Synchronous speed? #shorts",
 "description": "A 6-pole induction motor on 60 Hz. Synchronous speed?\n\nSynchronous speed — Power.\n• The stator field rotates\n• N s equals 120 f over P\n\nAnswer: 1200 rpm\n\nCan the rotor ever reach this speed? Why not?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Power #GATE #Electronics #Engineering",
@@ -110571,7 +110571,7 @@
 {
 "role": "answer",
 "show": "≈ -121 dBm",
-"say": "about -121 dBm",
+"say": "about minus 121 dBm",
 "step": 3
 },
 {
@@ -110582,7 +110582,7 @@
 }
 ],
 "answer": "≈ -121 dBm",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "Thermal noise power in 200 kHz bandwidth at room temperature? #shorts",
 "description": "Thermal noise power in 200 kHz bandwidth at room temperature?\n\nThermal noise floor — Communication (GATE).\n• Thermal noise equals kTB\n• minus 174 dBm per hertz at 290 K\n\nAnswer: ≈ -121 dBm\n\nWhy is a narrow bandwidth better for weak signals?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -111825,7 +111825,7 @@
 {
 "role": "answer",
 "show": "100",
-"say": "100",
+"say": "The answer is 100",
 "step": 3
 },
 {
@@ -111836,7 +111836,7 @@
 }
 ],
 "answer": "100",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "Convert 1100100 to decimal in 5 seconds. #shorts",
 "description": "Convert 1100100 to decimal in 5 seconds.\n\nBinary to decimal — Digital.\n• Each bit is a power of 2\n• Add the weights of the 1 seconds\n\nAnswer: 100\n\nWhat is 100 in hex?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -114496,7 +114496,7 @@
 {
 "role": "answer",
 "show": "0111",
-"say": "0111",
+"say": "The answer is 0111",
 "step": 4
 },
 {
@@ -114507,7 +114507,7 @@
 }
 ],
 "answer": "0111",
-"words": 61,
+"words": 64,
 "yt": {
 "title": "4-bit Johnson counter from 0000. State after 5 clocks? #shorts",
 "description": "4-bit Johnson counter from 0000. State after 5 clocks?\n\nJohnson counter — Digital (GATE).\n• Inverted last bit is fed back\n• 8 states, not 16\n• 5 mod 8 equals 5\n\nAnswer: 0111\n\nWhy is a Johnson counter glitch-free to decode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -115321,7 +115321,7 @@
 {
 "role": "answer",
 "show": "≈ -114 dBm",
-"say": "about -114 dBm",
+"say": "about minus 114 dBm",
 "step": 3
 },
 {
@@ -115332,7 +115332,7 @@
 }
 ],
 "answer": "≈ -114 dBm",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "Thermal noise power in 1 MHz bandwidth at room temperature? #shorts",
 "description": "Thermal noise power in 1 MHz bandwidth at room temperature?\n\nThermal noise floor — Communication (GATE).\n• Thermal noise equals kTB\n• minus 174 dBm per hertz at 290 K\n\nAnswer: ≈ -114 dBm\n\nWhy is a narrow bandwidth better for weak signals?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -116446,7 +116446,7 @@
 {
 "role": "answer",
 "show": "255",
-"say": "255",
+"say": "The answer is 255",
 "step": 3
 },
 {
@@ -116457,7 +116457,7 @@
 }
 ],
 "answer": "255",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "Convert 11111111 to decimal in 5 seconds. #shorts",
 "description": "Convert 11111111 to decimal in 5 seconds.\n\nBinary to decimal — Digital.\n• Each bit is a power of 2\n• Add the weights of the 1 seconds\n\nAnswer: 255\n\nWhat is 255 in hex?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -118820,7 +118820,7 @@
 {
 "role": "answer",
 "show": "010",
-"say": "010",
+"say": "The answer is 010",
 "step": 4
 },
 {
@@ -118831,7 +118831,7 @@
 }
 ],
 "answer": "010",
-"words": 64,
+"words": 67,
 "yt": {
 "title": "3-bit ring counter starts at 100. After 7 clocks? #shorts",
 "description": "3-bit ring counter starts at 100. After 7 clocks?\n\nRing counter — Digital.\n• One 1 circulates through the flip-flops\n• It repeats every 3 clocks\n• Shift right 1 times\n\nAnswer: 010\n\nHow many states does a 3-bit Johnson counter have?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -120566,7 +120566,7 @@
 }
 },
 {
-"id": "net_fuse_iron box",
+"id": "net_fuse_iron_box",
 "theme": "ece",
 "engine": "kokoro",
 "kokoro_voice": "af_heart",
@@ -121592,7 +121592,7 @@
 {
 "role": "answer",
 "show": "512",
-"say": "512",
+"say": "The answer is 512",
 "step": 3
 },
 {
@@ -121603,7 +121603,7 @@
 }
 ],
 "answer": "512",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "Convert 1000000000 to decimal in 5 seconds. #shorts",
 "description": "Convert 1000000000 to decimal in 5 seconds.\n\nBinary to decimal — Digital.\n• Each bit is a power of 2\n• Add the weights of the 1 seconds\n\nAnswer: 512\n\nWhat is 512 in hex?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -121727,7 +121727,7 @@
 {
 "role": "answer",
 "show": "-3.01 dB",
-"say": "-3.01 dB",
+"say": "minus 3.01 dB",
 "step": 3
 },
 {
@@ -121738,7 +121738,7 @@
 }
 ],
 "answer": "-3.01 dB",
-"words": 49,
+"words": 50,
 "yt": {
 "title": "A power ratio of 0.5. How many dB? #shorts",
 "description": "A power ratio of 0.5. How many dB?\n\nDecibels — Communication.\n• Power: 10 log, voltage: 20 log\n• log one naught(0.5) equals -0.301\n\nAnswer: -3.01 dB\n\nWhat's −3 dB as a power ratio?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -122012,7 +122012,7 @@
 {
 "role": "answer",
 "show": "≈ -94 dBm",
-"say": "about -94 dBm",
+"say": "about minus 94 dBm",
 "step": 3
 },
 {
@@ -122023,7 +122023,7 @@
 }
 ],
 "answer": "≈ -94 dBm",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "Thermal noise power in 100 MHz bandwidth at room temperature? #shorts",
 "description": "Thermal noise power in 100 MHz bandwidth at room temperature?\n\nThermal noise floor — Communication (GATE).\n• Thermal noise equals kTB\n• minus 174 dBm per hertz at 290 K\n\nAnswer: ≈ -94 dBm\n\nWhy is a narrow bandwidth better for weak signals?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -124296,7 +124296,7 @@
 {
 "role": "answer",
 "show": "0100",
-"say": "0100",
+"say": "The answer is 0100",
 "step": 4
 },
 {
@@ -124307,7 +124307,7 @@
 }
 ],
 "answer": "0100",
-"words": 64,
+"words": 67,
 "yt": {
 "title": "4-bit ring counter starts at 1000. After 9 clocks? #shorts",
 "description": "4-bit ring counter starts at 1000. After 9 clocks?\n\nRing counter — Digital.\n• One 1 circulates through the flip-flops\n• It repeats every 4 clocks\n• Shift right 1 times\n\nAnswer: 0100\n\nHow many states does a 4-bit Johnson counter have?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -125002,7 +125002,7 @@
 {
 "role": "answer",
 "show": "≈ -101 dBm",
-"say": "about -101 dBm",
+"say": "about minus 101 dBm",
 "step": 3
 },
 {
@@ -125013,7 +125013,7 @@
 }
 ],
 "answer": "≈ -101 dBm",
-"words": 52,
+"words": 53,
 "yt": {
 "title": "Thermal noise power in 20 MHz bandwidth at room temperature? #shorts",
 "description": "Thermal noise power in 20 MHz bandwidth at room temperature?\n\nThermal noise floor — Communication (GATE).\n• Thermal noise equals kTB\n• minus 174 dBm per hertz at 290 K\n\nAnswer: ≈ -101 dBm\n\nWhy is a narrow bandwidth better for weak signals?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Communication #GATE #Electronics #Engineering",
@@ -125826,7 +125826,7 @@
 {
 "role": "answer",
 "show": "V out = -5 V",
-"say": "V out equals -5 volts",
+"say": "V out equals minus 5 volts",
 "step": 4
 },
 {
@@ -125837,7 +125837,7 @@
 }
 ],
 "answer": "V out = -5 V",
-"words": 70,
+"words": 71,
 "yt": {
 "title": "Inverting op-amp: R f = 100 kΩ, R in = 10 kΩ, V in = 0.5 V, rails ±15 V. V out? #shorts",
 "description": "Inverting op-amp: R f = 100 kΩ, R in = 10 kΩ, V in = 0.5 V, rails ±15 V. V out?\n\nInverting op-amp — Analog.\n• Gain equals minus R f over R in\n• Gain equals -10\n• -10 times 0.5 equals -5 volts\n\nAnswer: V out = -5 V\n\nWhat does an op-amp do with open-loop gain of 100,000?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Analog #GATE #Electronics #Engineering",
@@ -125911,7 +125911,7 @@
 {
 "role": "answer",
 "show": "011",
-"say": "011",
+"say": "The answer is 011",
 "step": 4
 },
 {
@@ -125922,7 +125922,7 @@
 }
 ],
 "answer": "011",
-"words": 61,
+"words": 64,
 "yt": {
 "title": "3-bit Johnson counter from 000. State after 4 clocks? #shorts",
 "description": "3-bit Johnson counter from 000. State after 4 clocks?\n\nJohnson counter — Digital (GATE).\n• Inverted last bit is fed back\n• 6 states, not 8\n• 4 mod 6 equals 4\n\nAnswer: 011\n\nWhy is a Johnson counter glitch-free to decode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -129514,7 +129514,7 @@
 {
 "role": "answer",
 "show": "16",
-"say": "16",
+"say": "The answer is 16",
 "step": 3
 },
 {
@@ -129525,7 +129525,7 @@
 }
 ],
 "answer": "16",
-"words": 44,
+"words": 47,
 "yt": {
 "title": "How many different Boolean functions of 2 variables exist? #shorts",
 "description": "How many different Boolean functions of 2 variables exist?\n\nNumber of Boolean functions — Digital (GATE).\n• 4 rows\n• Each row is a free choice\n\nAnswer: 16\n\nHow many of the 2-variable ones are 'useful' gates?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -129704,7 +129704,7 @@
 {
 "role": "answer",
 "show": "110",
-"say": "110",
+"say": "The answer is 110",
 "step": 4
 },
 {
@@ -129715,7 +129715,7 @@
 }
 ],
 "answer": "110",
-"words": 61,
+"words": 64,
 "yt": {
 "title": "3-bit Johnson counter from 000. State after 8 clocks? #shorts",
 "description": "3-bit Johnson counter from 000. State after 8 clocks?\n\nJohnson counter — Digital (GATE).\n• Inverted last bit is fed back\n• 6 states, not 8\n• 8 mod 6 equals 2\n\nAnswer: 110\n\nWhy is a Johnson counter glitch-free to decode?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -130668,7 +130668,7 @@
 {
 "role": "answer",
 "show": "4",
-"say": "4",
+"say": "The answer is 4",
 "step": 3
 },
 {
@@ -130679,7 +130679,7 @@
 }
 ],
 "answer": "4",
-"words": 44,
+"words": 47,
 "yt": {
 "title": "How many different Boolean functions of 1 variable exist? #shorts",
 "description": "How many different Boolean functions of 1 variable exist?\n\nNumber of Boolean functions — Digital (GATE).\n• 2 rows\n• Each row is a free choice\n\nAnswer: 4\n\nHow many of the 2-variable ones are 'useful' gates?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -130857,7 +130857,7 @@
 {
 "role": "answer",
 "show": "10000000",
-"say": "1 0 0 0 0 0 0 0",
+"say": "The answer is 1 0 0 0 0 0 0 0",
 "step": 4
 },
 {
@@ -130868,7 +130868,7 @@
 }
 ],
 "answer": "10000000",
-"words": 55,
+"words": 58,
 "yt": {
 "title": "How is -128 stored in an 8-bit register? #shorts",
 "description": "How is -128 stored in an 8-bit register?\n\nTwo's complement — Digital.\n• Computers use two's complement\n• Invert the bits, then add 1\n• Top bit equals sign\n\nAnswer: 10000000\n\nWhat is 8-bit 127 + 1?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -132487,7 +132487,7 @@
 {
 "role": "answer",
 "show": "11111111",
-"say": "1 1 1 1 1 1 1 1",
+"say": "The answer is 1 1 1 1 1 1 1 1",
 "step": 4
 },
 {
@@ -132498,7 +132498,7 @@
 }
 ],
 "answer": "11111111",
-"words": 55,
+"words": 58,
 "yt": {
 "title": "How is -1 stored in an 8-bit register? #shorts",
 "description": "How is -1 stored in an 8-bit register?\n\nTwo's complement — Digital.\n• Computers use two's complement\n• Invert the bits, then add 1\n• Top bit equals sign\n\nAnswer: 11111111\n\nWhat is 8-bit 127 + 1?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -135938,7 +135938,7 @@
 {
 "role": "answer",
 "show": "10011100",
-"say": "1 0 0 1 1 1 0 0",
+"say": "The answer is 1 0 0 1 1 1 0 0",
 "step": 4
 },
 {
@@ -135949,7 +135949,7 @@
 }
 ],
 "answer": "10011100",
-"words": 55,
+"words": 58,
 "yt": {
 "title": "How is -100 stored in an 8-bit register? #shorts",
 "description": "How is -100 stored in an 8-bit register?\n\nTwo's complement — Digital.\n• Computers use two's complement\n• Invert the bits, then add 1\n• Top bit equals sign\n\nAnswer: 10011100\n\nWhat is 8-bit 127 + 1?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
@@ -136224,7 +136224,7 @@
 {
 "role": "answer",
 "show": "32",
-"say": "32",
+"say": "The answer is 32",
 "step": 3
 },
 {
@@ -136235,7 +136235,7 @@
 }
 ],
 "answer": "32",
-"words": 43,
+"words": 46,
 "yt": {
 "title": "Convert 100000 to decimal in 5 seconds. #shorts",
 "description": "Convert 100000 to decimal in 5 seconds.\n\nBinary to decimal — Digital.\n• Each bit is a power of 2\n• Add the weights of the 1 seconds\n\nAnswer: 32\n\nWhat is 32 in hex?\nComment your answer! New ECE Shorts every day.\n\n#shorts #ECE #Digital #GATE #Electronics #Engineering",
