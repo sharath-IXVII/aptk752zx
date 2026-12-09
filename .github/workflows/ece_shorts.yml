@@ -7,6 +7,7 @@ name: ECE Shorts (2 a day, automatic)
 on:
   schedule:
     - cron: "23 1 * * *"
+  push: {branches: [claude/affectionate-babbage-boyjc3]}  # test: render only
   workflow_dispatch:
     inputs:
       count: {description: "How many Shorts", default: "2"}
