@@ -23,8 +23,16 @@
   "net_rw_parallel": {
    "id": "8DDyamh9sn0",
    "publish": "2026-12-14T09:00:00+05:30"
+  },
+  "c_char_math": {
+   "id": "mM1teAgq79M",
+   "publish": "2026-12-14T20:00:00+05:30"
+  },
+  "mem_chips_1048576_8_262144_4": {
+   "id": "gfNOkYFzC1Y",
+   "publish": "2026-12-15T09:00:00+05:30"
   }
  },
  "samples": {},
- "last_slot": "2026-12-14T09:00:00+05:30"
+ "last_slot": "2026-12-15T09:00:00+05:30"
 }
