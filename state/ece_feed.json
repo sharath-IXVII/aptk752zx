@@ -39,8 +39,16 @@
   "mic_pipe_5_100": {
    "id": "L7rICVrQ-4c",
    "publish": "2026-12-16T09:00:00+05:30"
+  },
+  "vlsi_scale_2": {
+   "id": "hKaELHVxsyI",
+   "publish": "2026-12-16T20:00:00+05:30"
+  },
+  "ctl_poles_m1pmj2": {
+   "id": "GRTXVp3TCHs",
+   "publish": "2026-12-17T09:00:00+05:30"
   }
  },
  "samples": {},
- "last_slot": "2026-12-16T09:00:00+05:30"
+ "last_slot": "2026-12-17T09:00:00+05:30"
 }
