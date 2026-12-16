@@ -119,7 +119,11 @@
   "analog2/b04_fixed_bias.json": {
    "id": "c0z2KslGsZI",
    "publish": "2026-12-13T14:52:38.171728+05:30"
+  },
+  "analog2/b05_collector_feedback_bias.json": {
+   "id": "8_wD92MDhco",
+   "publish": "2026-12-16T15:07:29.815495+05:30"
   }
  },
- "last_slot": "2026-12-13T14:52:38.171749+05:30"
+ "last_slot": "2026-12-16T15:07:29.815516+05:30"
 }
