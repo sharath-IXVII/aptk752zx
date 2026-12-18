@@ -32,7 +32,7 @@ jobs:
         run: |
           sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q python-dotenv httpx
-          python3 -m pipeline.ece_feed reels
+          python3 -u -m pipeline.ece_feed reels
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/ece_feed.json && git commit -qm "ECE Shorts: Instagram Reels [skip ci]" || exit 0
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done

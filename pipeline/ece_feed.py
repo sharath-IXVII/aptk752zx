@@ -70,6 +70,8 @@ def reels() -> None:
             break
         if rec.get("ig") or dt.datetime.fromisoformat(rec["publish"]) > now + dt.timedelta(minutes=5):
             continue
+        posted += 1  # count every attempt, so one run never blocks for hours
+        print(f"Reel {key}: uploading", flush=True)
         f = Path("".join(c if c.isalnum() or c in "_-" else "_" for c in key) + ".mp4")
         try:
             subprocess.run(["gh", "release", "download", os.getenv("TAG", "ece-shorts"), "-p", f.name, "--clobber"], check=True)
@@ -84,7 +86,6 @@ def reels() -> None:
                 print(f"direct upload failed ({exc}) - trying the public-link method")
                 with social._PublicLink(ready) as url:
                     rec["ig"] = social._instagram(url, caption)
-            posted += 1
             print(f"Instagram Reel posted: {key}")
         except Exception as exc:  # noqa: BLE001 - retried next run
             print(f"::warning::Instagram Reel failed for {key}: {exc}")
