@@ -56,8 +56,47 @@ def upload(key: str, ep_path: Path, video: Path, private: bool) -> None:
     STATE.write_text(json.dumps(state, indent=1))
 
 
+def reels() -> None:
+    """Instagram cannot schedule: post each Short as a Reel once its YouTube publish time has passed.
+    The MP4 comes from the release ece-shorts. Any error is printed and retried next run."""
+    import subprocess
+    from pipeline import social
+    if not social._enabled():
+        print("No Instagram secrets - skipping Reels"); return
+    state = load(); now = dt.datetime.now(IST); q = {x["id"]: x for x in queue()}
+    posted, limit = 0, int(os.getenv("REELS_PER_RUN", "2"))  # don't flood Instagram with the backlog
+    for key, rec in state["done"].items():
+        if posted >= limit:
+            break
+        if rec.get("ig") or dt.datetime.fromisoformat(rec["publish"]) > now + dt.timedelta(minutes=5):
+            continue
+        f = Path("".join(c if c.isalnum() or c in "_-" else "_" for c in key) + ".mp4")
+        try:
+            subprocess.run(["gh", "release", "download", os.getenv("TAG", "ece-shorts"), "-p", f.name, "--clobber"], check=True)
+            meta = q[key]["yt"]; title = meta["title"].replace(" #shorts", "")
+            caption = f"{title}\n\nComment your answer! 👇\nFull Shorts on YouTube: GetYr ECE\n\n#ece #electronics #engineering #gate #placements #reels"
+            ready = social._ig_ready(f)
+            try:  # direct upload first; Instagram often rejects it (ProcessingFailedError)
+                if not os.getenv("IG_ACCESS_TOKEN"):
+                    raise RuntimeError("no Instagram Login token")
+                rec["ig"] = social._instagram_upload(ready, caption)
+            except Exception as exc:  # noqa: BLE001 - backup: Instagram fetches a temporary public link
+                print(f"direct upload failed ({exc}) - trying the public-link method")
+                with social._PublicLink(ready) as url:
+                    rec["ig"] = social._instagram(url, caption)
+            posted += 1
+            print(f"Instagram Reel posted: {key}")
+        except Exception as exc:  # noqa: BLE001 - retried next run
+            print(f"::warning::Instagram Reel failed for {key}: {exc}")
+        finally:
+            f.unlink(missing_ok=True)
+        STATE.write_text(json.dumps(state, indent=1))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
+    if cmd == "reels":
+        reels(); sys.exit(0)
     if cmd == "next":
         done = load()["done"]
         print(json.dumps([x["id"] for x in queue() if x["id"] not in done][: int(sys.argv[2])]))

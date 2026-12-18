@@ -1,0 +1,38 @@
+name: ECE Shorts - Instagram Reels
+
+# Instagram cannot schedule posts, so this runs just after each YouTube slot (09:00 and 20:00 IST)
+# and posts every ECE Short whose YouTube time has come as an Instagram Reel (state/ece_feed.json).
+on:
+  schedule:
+    - cron: "7 4 * * *"     # 09:37 IST
+    - cron: "7 15 * * *"    # 20:37 IST
+  workflow_dispatch:
+
+concurrency: {group: ece-feed, cancel-in-progress: false}
+permissions: {contents: write}
+env: {TAG: ece-shorts}
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Post due Reels
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_ADMIN_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q python-dotenv httpx
+          python3 -m pipeline.ece_feed reels
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ece_feed.json && git commit -qm "ECE Shorts: Instagram Reels [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
