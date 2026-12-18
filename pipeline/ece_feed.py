@@ -74,19 +74,18 @@ def reels() -> None:
         print(f"Reel {key}: uploading", flush=True)
         f = Path("".join(c if c.isalnum() or c in "_-" else "_" for c in key) + ".mp4")
         try:
+            print("  downloading", flush=True)
             subprocess.run(["gh", "release", "download", os.getenv("TAG", "ece-shorts"), "-p", f.name, "--clobber"], check=True)
             meta = q[key]["yt"]; title = meta["title"].replace(" #shorts", "")
             caption = f"{title}\n\nComment your answer! 👇\nFull Shorts on YouTube: GetYr ECE\n\n#ece #electronics #engineering #gate #placements #reels"
             ready = social._ig_ready(f)
-            try:  # direct upload first; Instagram often rejects it (ProcessingFailedError)
-                if not os.getenv("IG_ACCESS_TOKEN"):
-                    raise RuntimeError("no Instagram Login token")
-                rec["ig"] = social._instagram_upload(ready, caption)
-            except Exception as exc:  # noqa: BLE001 - backup: Instagram fetches a temporary public link
-                print(f"direct upload failed ({exc}) - trying the public-link method")
-                with social._PublicLink(ready) as url:
-                    rec["ig"] = social._instagram(url, caption)
-            print(f"Instagram Reel posted: {key}")
+            print("  re-encoded; creating public link", flush=True)
+            # Instagram always rejects the direct file upload here, so go straight to the
+            # public-link method that works for the daily videos.
+            with social._PublicLink(ready) as url:
+                print("  link ready; Instagram is processing", flush=True)
+                rec["ig"] = social._instagram(url, caption)
+            print(f"Instagram Reel posted: {key}", flush=True)
         except Exception as exc:  # noqa: BLE001 - retried next run
             print(f"::warning::Instagram Reel failed for {key}: {exc}")
         finally:
