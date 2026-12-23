@@ -1,1 +1,5 @@
-{"hold": false, "lessons": {}, "shorts": {}}
+{
+ "hold": true,
+ "lessons": {},
+ "shorts": {}
+}
