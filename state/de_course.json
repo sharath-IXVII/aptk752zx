@@ -1,5 +1,39 @@
 {
  "hold": false,
- "lessons": {},
- "shorts": {}
+ "lessons": {
+  "de01_number_systems": {
+   "id": "uY2C9Tsx-AA",
+   "n": 1,
+   "title": "Number Systems Explained in 3D: Decimal, Binary, Octal, Hexadecimal | Digital Electronics 1",
+   "publish": "2026-12-24T11:00:00+05:30",
+   "uploaded": "2026-12-24T02:42:48.408383+05:30",
+   "key": "84402c637b9b54b2"
+  }
+ },
+ "shorts": {
+  "de01s_why01": {
+   "id": "M7whGUCzZrU",
+   "ep": "de01_number_systems",
+   "title": "Why Computers Use Only 0 and 1 #shorts",
+   "desc": "Ten levels break with a little noise. Two levels do not.",
+   "publish": "2026-12-24T13:30:00+05:30",
+   "uploaded": "2026-12-24T02:43:14.089906+05:30"
+  },
+  "de01s_ten": {
+   "id": "d5CYh76ZcX4",
+   "ep": "de01_number_systems",
+   "title": "10 Is Not Always Ten #shorts",
+   "desc": "One zero means one full round and nothing extra. How big is the round? That depends on the number system.",
+   "publish": "2026-12-24T20:30:00+05:30",
+   "uploaded": "2026-12-24T02:43:16.125751+05:30"
+  },
+  "de01s_colour": {
+   "id": "qozDuY95iwI",
+   "ep": "de01_number_systems",
+   "title": "Read Any Colour Code Yourself #shorts",
+   "desc": "Three lights, two symbols for each one. That is every colour on your screen.",
+   "publish": "2026-12-25T08:30:00+05:30",
+   "uploaded": "2026-12-24T02:43:18.732180+05:30"
+  }
+ }
 }
