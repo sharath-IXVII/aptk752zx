@@ -1,0 +1,107 @@
+"""Digital Electronics playlist: finished lessons and Shorts of sharath11yr/gptk755blend -> YouTube and Instagram.
+
+  python -m pipeline.de_course lessons    upload the next finished lessons, in playlist order, scheduled at LESSON_TIMES (IST)
+  python -m pipeline.de_course shorts     upload the next finished Shorts of lessons that are already scheduled, at SHORT_TIMES (IST)
+  python -m pipeline.de_course reels      post every Short whose YouTube time has passed to Instagram (Instagram cannot schedule)
+  python -m pipeline.de_course report     what is scheduled
+
+A lesson lives in the release course-<ep> (mp4, thumb.jpg, info.json, video.key; the key is written last, after all checks).
+The Shorts of a lesson live in the release shorts-<ep> (<id>.mp4 and shorts.json; written after all checks).
+state/de_course.json remembers everything, so nothing is uploaded twice. HOLD=1 (or "hold": true in the state) stops all uploads."""
+import datetime as dt, json, os, subprocess, sys
+from pathlib import Path
+
+STATE = Path("state/de_course.json"); SRC = "sharath11yr/gptk755blend"
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+LEAD = dt.timedelta(hours=float(os.getenv("LEAD_HOURS") or 5))  # time left to look at a video before it is public
+
+
+def load(): return json.loads(STATE.read_text()) if STATE.exists() else {"hold": False, "lessons": {}, "shorts": {}}
+def save(s): STATE.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+
+
+def fetch(tag, name, dest="dl") -> Path | None:
+    Path(dest).mkdir(exist_ok=True); f = Path(dest) / name
+    r = subprocess.run(["gh", "release", "download", tag, "-R", SRC, "-p", name, "-D", dest, "--clobber"], capture_output=True, text=True)
+    return f if r.returncode == 0 and f.exists() else None
+
+
+def slot(times: str, last: str | None, not_before: dt.datetime | None = None) -> dt.datetime:
+    ts = sorted(tuple(map(int, t.split(":"))) for t in times.split(",")); after = dt.datetime.now(IST) + LEAD
+    if last: after = max(after, dt.datetime.fromisoformat(last) + dt.timedelta(minutes=1))
+    if not_before: after = max(after, not_before)
+    day = after.astimezone(IST).date()
+    while True:
+        for hh, mm in ts:
+            s = dt.datetime.combine(day, dt.time(hh, mm), IST)
+            if s >= after: return s
+        day += dt.timedelta(days=1)
+
+
+def today(items) -> int:  # uploads made in the last 24 hours (YouTube's daily limit)
+    lim = dt.datetime.now(IST) - dt.timedelta(hours=24)
+    return sum(dt.datetime.fromisoformat(v["uploaded"]) > lim for v in items.values())
+
+
+def seconds(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout or 0)
+
+
+def lessons():
+    from pipeline import youtube_upload as yt
+    st = load(); plan = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/publish.json", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
+    for L in plan:
+        ep = L["ep"]
+        if ep in st["lessons"]: continue
+        if today(st["lessons"]) >= int(os.getenv("LESSONS_PER_RUN_DAY") or 2): print("enough lessons uploaded today"); return
+        f, key = fetch(f"course-{ep}", "info.json"), fetch(f"course-{ep}", "video.key")
+        if not f or not key or json.loads(f.read_text())["key"] != key.read_text().strip(): print(f"lesson {L['n']} is not finished yet: {ep}"); return  # keep the order
+        info = json.loads(f.read_text()); video, thumb = fetch(f"course-{ep}", f"{ep}.mp4"), fetch(f"course-{ep}", "thumb.jpg")
+        if abs(seconds(video) - info["seconds"]) > 2: print(f"::error::{ep}: wrong length"); sys.exit(1)
+        when = slot(os.getenv("LESSON_TIMES") or "18:00", max((v["publish"] for v in st["lessons"].values()), default=None))
+        os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, thumb, info, publish_at=when)
+        st["lessons"][ep] = {"id": vid, "n": L["n"], "title": info["title"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat(), "key": info["key"]}; save(st)  # first remember it, then the playlist
+        yt.add_to_playlist(vid, info["playlist"]); print(f"Lesson {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
+
+
+def shorts():
+    from pipeline import youtube_upload as yt
+    st = load(); room = int(os.getenv("SHORTS_PER_RUN_DAY") or 3) - today(st["shorts"])
+    for ep, L in sorted(st["lessons"].items(), key=lambda x: x[1]["n"]):
+        f = fetch(f"shorts-{ep}", "shorts.json")
+        for s in json.loads(f.read_text()) if f else []:
+            if s["id"] in st["shorts"]: continue
+            if room <= 0: print("enough Shorts uploaded today"); return
+            video = fetch(f"shorts-{ep}", s["id"] + ".mp4")
+            if not video or not 10 < seconds(video) <= 60: print(f"::warning::{s['id']}: not there or longer than 60 s"); continue
+            when = slot(os.getenv("SHORT_TIMES") or "08:30,13:30,20:30", max((v["publish"] for v in st["shorts"].values()), default=None), dt.datetime.fromisoformat(L["publish"]))  # after its lesson
+            meta = {"title": s["title"][:100], "description": f"{s['desc']}\n\nFull lesson: https://youtu.be/{L['id']}\n\n#shorts #digitalelectronics #electronics", "tags": s.get("tags", []) + ["digital electronics", "electronics", "shorts"]}
+            os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, None, meta, publish_at=when); room -= 1
+            st["shorts"][s["id"]] = {"id": vid, "ep": ep, "title": s["title"], "desc": s["desc"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
+            print(f"Short {s['id']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {s['title']}"); video.unlink()
+
+
+def reels():
+    from pipeline import social
+    if not social._enabled(): print("::error::no Instagram secrets"); sys.exit(1)
+    st = load(); now = dt.datetime.now(IST); left = int(os.getenv("REELS_PER_RUN") or 2)
+    for key, s in sorted(st["shorts"].items(), key=lambda x: x[1]["publish"]):
+        if s.get("ig") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("ig_tries", 0) >= 5 or left <= 0: continue
+        left -= 1
+        try:
+            f = fetch(f"shorts-{s['ep']}", key + ".mp4"); f = social._ig_ready(f)
+            with social._PublicLink(f) as url: s["ig"] = social._instagram(url, f"{s['title'].replace('#shorts', '').strip()}\n\n{s['desc']}\n\nThe full lesson is on our YouTube channel: GetYr ECE\n\n#digitalelectronics #electronics #ece #engineering #reels")
+            print("Instagram Reel posted:", key)
+        except Exception as exc:  # noqa: BLE001 - tried again on the next run
+            s["ig_tries"] = s.get("ig_tries", 0) + 1; print(f"::warning::Reel {key} failed (try {s['ig_tries']}): {exc}")
+        save(st)
+
+
+def report():
+    st = load()
+    for k in ("lessons", "shorts"):
+        for v in sorted(st[k].values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "")
+
+
+if __name__ == "__main__":
+    if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
+    {"lessons": lessons, "shorts": shorts, "reels": reels, "report": report}[sys.argv[1]]()

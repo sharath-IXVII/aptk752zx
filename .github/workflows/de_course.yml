@@ -1,0 +1,49 @@
+name: Digital Electronics - publish
+# Takes finished lessons and Shorts from gptk755blend, schedules them on YouTube, and posts the Shorts to Instagram once they are public.
+# To pause everything: set "hold": true in state/de_course.json.
+on:
+  schedule: [{cron: "41 */2 * * *"}]   # Shorts are public at 08:30, 13:30 and 20:30 IST; the Reel follows within about two hours
+  workflow_dispatch:
+concurrency: {group: de-course, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+      YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+      YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
+      LESSON_TIMES: "18:00"
+      SHORT_TIMES: "08:30,13:30,20:30"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Lessons
+        run: python -m pipeline.de_course lessons | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: Shorts
+        if: always()
+        run: python -m pipeline.de_course shorts | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: Instagram
+        if: always()
+        env:
+          IG_USER_ID: "${{ secrets.IG_USER_ID }}"
+          IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}"
+          GH_ADMIN_TOKEN: "${{ secrets.GH_ADMIN_TOKEN }}"
+          META_PAGE_ID: "${{ secrets.META_PAGE_ID }}"
+          META_PAGE_TOKEN: "${{ secrets.META_PAGE_TOKEN }}"
+          META_IG_USER_ID: "${{ secrets.META_IG_USER_ID }}"
+        run: python -m pipeline.de_course reels | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: Remember what was uploaded
+        if: always()
+        run: |
+          python -m pipeline.de_course report | tee -a $GITHUB_STEP_SUMMARY
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/de_course.json; git diff --cached --quiet && exit 0
+          git commit -qm "Digital Electronics: schedule updated [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done; exit 1
