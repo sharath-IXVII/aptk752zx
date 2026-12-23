@@ -15,8 +15,8 @@ jobs:
       YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
       YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
       YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
-      LESSON_TIMES: "18:00"
-      SHORT_TIMES: "08:30,13:30,20:30"
+      LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST)
+      SHORT_TIMES: "08:30,13:30,20:30"   # 3 Shorts a day (IST), the same ones on Instagram
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

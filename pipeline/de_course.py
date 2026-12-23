@@ -10,6 +10,7 @@ The Shorts of a lesson live in the release shorts-<ep> (<id>.mp4 and shorts.json
 state/de_course.json remembers everything, so nothing is uploaded twice. HOLD=1 (or "hold": true in the state) stops all uploads."""
 import datetime as dt, json, os, subprocess, sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 STATE = Path("state/de_course.json"); SRC = "sharath11yr/gptk755blend"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -38,9 +39,9 @@ def slot(times: str, last: str | None, not_before: dt.datetime | None = None) ->
         day += dt.timedelta(days=1)
 
 
-def today(items) -> int:  # uploads made in the last 24 hours (YouTube's daily limit)
-    lim = dt.datetime.now(IST) - dt.timedelta(hours=24)
-    return sum(dt.datetime.fromisoformat(v["uploaded"]) > lim for v in items.values())
+def today(items) -> int:  # uploads of the current YouTube day (its daily limit starts again at midnight in California)
+    day = lambda t: t.astimezone(ZoneInfo("America/Los_Angeles")).date()
+    return sum(day(dt.datetime.fromisoformat(v["uploaded"])) == day(dt.datetime.now(IST)) for v in items.values())
 
 
 def seconds(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout or 0)
@@ -57,7 +58,7 @@ def lessons():
         if not f or not key or json.loads(f.read_text())["key"] != key.read_text().strip(): print(f"lesson {L['n']} is not finished yet: {ep}"); return  # keep the order
         info = json.loads(f.read_text()); video, thumb = fetch(f"course-{ep}", f"{ep}.mp4"), fetch(f"course-{ep}", "thumb.jpg")
         if abs(seconds(video) - info["seconds"]) > 2: print(f"::error::{ep}: wrong length"); sys.exit(1)
-        when = slot(os.getenv("LESSON_TIMES") or "18:00", max((v["publish"] for v in st["lessons"].values()), default=None))
+        when = slot(os.getenv("LESSON_TIMES") or "11:00,18:00", max((v["publish"] for v in st["lessons"].values()), default=None))
         os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, thumb, info, publish_at=when)
         st["lessons"][ep] = {"id": vid, "n": L["n"], "title": info["title"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat(), "key": info["key"]}; save(st)  # first remember it, then the playlist
         yt.add_to_playlist(vid, info["playlist"]); print(f"Lesson {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
