@@ -84,6 +84,7 @@ def reels():
     from pipeline import social
     if not social._enabled(): print("::error::no Instagram secrets"); sys.exit(1)
     st = load(); now = dt.datetime.now(IST); left = int(os.getenv("REELS_PER_RUN") or 2)
+    social.renew_ig_token(st); save(st)  # the Instagram key lives 60 days; this renews it every 30
     for key, s in sorted(st["shorts"].items(), key=lambda x: x[1]["publish"]):
         if s.get("ig") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("ig_tries", 0) >= 5 or left <= 0: continue
         left -= 1

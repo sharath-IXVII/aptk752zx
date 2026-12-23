@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: |
-          pip install -q python-dotenv google-api-python-client google-auth httpx
+          pip install -q python-dotenv google-api-python-client google-auth httpx pynacl
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Lessons
         run: python -m pipeline.de_course lessons | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
