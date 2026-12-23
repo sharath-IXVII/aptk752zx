@@ -1,0 +1,134 @@
+[
+ {
+  "id": "5L_cLd4g2cU",
+  "why": "old Analog lesson, b06_voltage_divider_bias.json",
+  "views": 108,
+  "title": "Voltage-Divider Bias Explained | The Most Stable BJT Bias, Thevenin Method | Analog Electronics"
+ },
+ {
+  "id": "8_wD92MDhco",
+  "why": "old Analog lesson, b05_collector_feedback_bias.json",
+  "views": 41,
+  "title": "Collector-Feedback Bias Explained | Negative Feedback Stabilises the Q-Point | Analog Electronics"
+ },
+ {
+  "id": "c0z2KslGsZI",
+  "why": "old Analog lesson, b04_fixed_bias.json",
+  "views": 124,
+  "title": "Fixed Bias (Base Bias) Explained | Q-Point, β Problem, Every Value Calculated | Analog Electronics"
+ },
+ {
+  "id": "NUe-e1dw2hI",
+  "why": "old Analog lesson, b03_pnp.json",
+  "views": 110,
+  "title": "PNP Transistor Explained | Holes, Reversed Currents & How to Bias It | Analog Electronics"
+ },
+ {
+  "id": "iB_DWR-8w6I",
+  "why": "old Analog lesson, b02_npn.json",
+  "views": 83,
+  "title": "NPN Transistor Explained | Currents, Alpha & Beta, Every Value Calculated | Analog Electronics"
+ },
+ {
+  "id": "la20N542pyo",
+  "why": "old Analog lesson, b01_bjt_basics.json",
+  "views": 144,
+  "title": "BJT Basics Explained | How a Transistor Works, From Zero | Analog Electronics"
+ },
+ {
+  "id": "TP1f0GlJEJE",
+  "why": "old Analog lesson, a15_schottky.json",
+  "views": 63,
+  "title": "Schottky Diode Explained | Metal-Semiconductor Junction, 0.3 V Drop, Fast Switching"
+ },
+ {
+  "id": "Vdf358i3_oQ",
+  "why": "old Analog lesson, a14_voltage_multipliers.json",
+  "views": 115,
+  "title": "Voltage Multiplier Explained | Doubler, Tripler, Quadrupler with Diodes & Capacitors"
+ },
+ {
+  "id": "ICbTMatOFWU",
+  "why": "old Analog lesson, a13_smps.json",
+  "views": 154,
+  "title": "SMPS Explained | How a Phone Charger Turns 230 V AC into 5 V | Analog Electronics"
+ },
+ {
+  "id": "DOwVChCLWBw",
+  "why": "old Analog lesson, a12_buck_boost.json",
+  "views": 112,
+  "title": "Buck-Boost Converter Explained | Step Up or Down, Negative Output | Analog Electronics"
+ },
+ {
+  "id": "5rx0qbWdyEs",
+  "why": "old Analog lesson, a11_boost.json",
+  "views": 72,
+  "title": "Boost Converter Explained | How 12 V Becomes 24 V, Step by Step | Analog Electronics"
+ },
+ {
+  "id": "EKNGWmVDB50",
+  "why": "old Analog lesson, a10_buck.json",
+  "views": 136,
+  "title": "Buck Converter Explained | Step-Down DC-DC, Ripple & Every Value Calculated | Analog Electronics"
+ },
+ {
+  "id": "f6LIqWZRNuU",
+  "why": "old Analog lesson, a09_switching_reg.json",
+  "views": 139,
+  "title": "Switching Regulator Explained | PWM, Duty Cycle, Inductor & Feedback | Analog Electronics"
+ },
+ {
+  "id": "jlc98uoLt_w",
+  "why": "old Analog lesson, a08_shunt_reg.json",
+  "views": 112,
+  "title": "Shunt Voltage Regulator Explained | Zener in Parallel, Limits & Power | Analog Electronics"
+ },
+ {
+  "id": "u4Ncrcdn7B8",
+  "why": "old Analog lesson, a07_series_reg.json",
+  "views": 233,
+  "title": "Series Voltage Regulator Explained | Zener + Transistor, Every Value Calculated | Analog Electronics"
+ },
+ {
+  "id": "Wb08q0k5Z6o",
+  "why": "old Analog lesson, a06_lin_vs_sw.json",
+  "views": 247,
+  "title": "Linear vs Switching Voltage Regulator Explained | Efficiency, Heat, Ripple | Analog Electronics"
+ },
+ {
+  "id": "jGB0J2_Zroo",
+  "why": "old Analog lesson, a05_bandstop.json",
+  "views": 88,
+  "title": "Band-Stop (Notch) Filter Explained | Series LC, 50 Hz Notch, Q | Analog Electronics"
+ },
+ {
+  "id": "hVu-xNAXOh4",
+  "why": "old Analog lesson, a04_bandpass.json",
+  "views": 144,
+  "title": "Band-Pass Filter Explained | RC Stages, Resonance, Bandwidth & Q | Analog Electronics"
+ },
+ {
+  "id": "rhGji7NhS7Q",
+  "why": "old Analog lesson, a03_butterworth.json",
+  "views": 119,
+  "title": "Butterworth Filter Explained | Order, Maximally Flat Response & Part Values | Analog Electronics"
+ },
+ {
+  "id": "XEqwFGJu3Z4",
+  "why": "old Analog lesson, a02_rl_highpass.json",
+  "views": 70,
+  "title": "RL High-Pass Filter Explained | How It Works, Half-Cycle by Half-Cycle | Analog Electronics"
+ },
+ {
+  "id": "BpYrfm3sfeQ",
+  "why": "old Analog lesson, a01_rc_highpass.json",
+  "views": 120,
+  "title": "RC High-Pass Filter Explained | How It Works, Half-Cycle by Half-Cycle | Analog Electronics"
+ },
+ {
+  "id": "R84yhZiYRdc",
+  "why": "old Short, still scheduled",
+  "views": 0,
+  "title": "(not public)"
+ }
+]
