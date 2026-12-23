@@ -1,0 +1,32 @@
+name: 3D course - join a finished render
+# Takes the 20 finished pieces of a lesson from the render repository, adds the voice, checks the result
+# and keeps the MP4 in this repository's release course-<ep> for review. Uploads nothing to YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "lesson file name", required: true}
+      run_id: {description: "the render run", required: true}
+permissions: {contents: write, actions: read}
+env: {GH_TOKEN: "${{ github.token }}", EP: "${{ inputs.ep }}", RUN: "${{ inputs.run_id }}", SRC: sharath11yr/gptk755blend}
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          curl -fsSL -o voice.tgz "https://github.com/$SRC/releases/download/course-$EP/voice.tgz" && tar xzf voice.tgz
+          for i in $(seq 0 19); do gh run download "$RUN" -R "$SRC" -n "part-$i" -D "parts/part-$i"; echo "file 'parts/part-$i/part.mp4'" >> list.txt; done
+          python3 - <<'P'
+          import json, subprocess
+          bs = json.load(open("props.json"))["ep"]["beats"]; ins = []; fl = []
+          for i, b in enumerate(bs):
+              ins += ["-i", "public/audio/" + b["audio"]]; fl.append(f"[{i}:a]aresample=48000,apad,atrim=0:{b['frames']/30}[a{i}]")
+          g = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(bs))) + f"concat=n={len(bs)}:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[o]"
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", g, "-map", "[o]", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "voice.m4a"], check=True)
+          print("expected seconds", sum(b["frames"] for b in bs) / 30)
+          P
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i voice.m4a -map 0:v -map 1:a -c copy -movflags +faststart "$EP.mp4"
+          ffprobe -v error -show_entries stream=codec_type,duration,nb_frames -of csv=p=0 "$EP.mp4"
+          gh release view "course-$EP" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "course-$EP" -R "$GITHUB_REPOSITORY" --title "3D course: $EP" --notes "For review"
+          gh release upload "course-$EP" "$EP.mp4" -R "$GITHUB_REPOSITORY" --clobber
