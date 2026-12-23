@@ -8,7 +8,7 @@
 A lesson lives in the release course-<ep> (mp4, thumb.jpg, info.json, video.key; the key is written last, after all checks).
 The Shorts of a lesson live in the release shorts-<ep> (<id>.mp4 and shorts.json; written after all checks).
 state/de_course.json remembers everything, so nothing is uploaded twice. HOLD=1 (or "hold": true in the state) stops all uploads."""
-import datetime as dt, json, os, subprocess, sys
+import datetime as dt, hashlib, json, os, subprocess, sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -25,6 +25,11 @@ def fetch(tag, name, dest="dl") -> Path | None:
     Path(dest).mkdir(exist_ok=True); f = Path(dest) / name
     r = subprocess.run(["gh", "release", "download", tag, "-R", SRC, "-p", name, "-D", dest, "--clobber"], capture_output=True, text=True)
     return f if r.returncode == 0 and f.exists() else None
+
+
+def wanted(ep) -> str:  # the fingerprint of the lesson as it is written now (the same as videokey in course_queue.py); an older video is never uploaded
+    d = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/{ep}.json", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
+    return hashlib.sha1(json.dumps([d["kokoro_voice"], d["speed"], d["beats"], d["sets"], d["chapters"], d.get("early")], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
 def slot(times: str, last: str | None, not_before: dt.datetime | None = None) -> dt.datetime:
@@ -55,7 +60,7 @@ def lessons():
         if ep in st["lessons"]: continue
         if today(st["lessons"]) >= int(os.getenv("LESSONS_PER_RUN_DAY") or 2): print("enough lessons uploaded today"); return
         f, key = fetch(f"course-{ep}", "info.json"), fetch(f"course-{ep}", "video.key")
-        if not f or not key or json.loads(f.read_text())["key"] != key.read_text().strip(): print(f"lesson {L['n']} is not finished yet: {ep}"); return  # keep the order
+        if not f or not key or not json.loads(f.read_text())["key"] == key.read_text().strip() == wanted(ep): print(f"lesson {L['n']} is not finished yet: {ep}"); return  # keep the order
         info = json.loads(f.read_text()); video, thumb = fetch(f"course-{ep}", f"{ep}.mp4"), fetch(f"course-{ep}", "thumb.jpg")
         if abs(seconds(video) - info["seconds"]) > 2: print(f"::error::{ep}: wrong length"); sys.exit(1)
         when = slot(os.getenv("LESSON_TIMES") or "11:00,18:00", max((v["publish"] for v in st["lessons"].values()), default=None))
