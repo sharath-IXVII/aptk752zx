@@ -69,21 +69,32 @@ def lessons():
         yt.add_to_playlist(vid, info["playlist"]); print(f"Lesson {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
 
 
+def next_short(st, times, lib):
+    """The next Short: always from the lesson with the fewest Shorts online, so a new lesson soon gets one, and the older ones fill the other places. lib remembers the shorts.json of this run."""
+    used = lambda ep: sum(v["ep"] == ep for v in st["shorts"].values()); free = slot(times, max((v["publish"] for v in st["shorts"].values()), default=None)); late = None
+    for ep, L in sorted(st["lessons"].items(), key=lambda x: (used(x[0]), x[1]["n"])):
+        if ep not in lib: f = fetch(f"shorts-{ep}", "shorts.json"); lib[ep] = json.loads(f.read_text()) if f else []
+        s = next((s for s in lib[ep] if s["id"] not in st["shorts"] and not s.get("bad")), None)
+        if not s: continue
+        if dt.datetime.fromisoformat(L["publish"]) <= free: return ep, L, s, free
+        when = slot(times, free.isoformat(), dt.datetime.fromisoformat(L["publish"]))  # never before its lesson
+        if not late or when < late[3]: late = (ep, L, s, when)
+    return late
+
+
 def shorts():
     from pipeline import youtube_upload as yt
-    st = load(); room = int(os.getenv("SHORTS_PER_RUN_DAY") or 3) - today(st["shorts"])
-    for ep, L in sorted(st["lessons"].items(), key=lambda x: x[1]["n"]):
-        f = fetch(f"shorts-{ep}", "shorts.json")
-        for s in json.loads(f.read_text()) if f else []:
-            if s["id"] in st["shorts"]: continue
-            if room <= 0: print("enough Shorts uploaded today"); return
-            video = fetch(f"shorts-{ep}", s["id"] + ".mp4")
-            if not video or not 10 < seconds(video) <= 60: print(f"::warning::{s['id']}: not there or longer than 60 s"); continue
-            when = slot(os.getenv("SHORT_TIMES") or "08:30,13:30,20:30", max((v["publish"] for v in st["shorts"].values()), default=None), dt.datetime.fromisoformat(L["publish"]))  # after its lesson
-            meta = {"title": s["title"][:100], "description": f"{s['desc']}\n\nFull lesson: https://youtu.be/{L['id']}\n\n#shorts #digitalelectronics #electronics", "tags": s.get("tags", []) + ["digital electronics", "electronics", "shorts"]}
-            os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, None, meta, publish_at=when); room -= 1
-            st["shorts"][s["id"]] = {"id": vid, "ep": ep, "title": s["title"], "desc": s["desc"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
-            print(f"Short {s['id']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {s['title']}"); video.unlink()
+    st = load(); room = int(os.getenv("SHORTS_PER_RUN_DAY") or 3) - today(st["shorts"]); times = os.getenv("SHORT_TIMES") or "08:30,13:30,20:30"; lib = {}
+    while True:
+        if room <= 0: print("enough Shorts uploaded today"); return
+        n = next_short(st, times, lib)
+        if not n: print("no more finished Shorts"); return
+        ep, L, s, when = n; video = fetch(f"shorts-{ep}", s["id"] + ".mp4")
+        if not video or not 10 < seconds(video) <= 60: print(f"::warning::{s['id']}: not there or longer than 60 s"); s["bad"] = 1; continue
+        meta = {"title": s["title"][:100], "description": f"{s['desc']}\n\nFull lesson: https://youtu.be/{L['id']}\n\n#shorts #digitalelectronics #electronics", "tags": s.get("tags", []) + ["digital electronics", "electronics", "shorts"]}
+        os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, None, meta, publish_at=when); room -= 1
+        st["shorts"][s["id"]] = {"id": vid, "ep": ep, "title": s["title"], "desc": s["desc"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
+        print(f"Short {s['id']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {s['title']}"); video.unlink()
 
 
 def reels():
