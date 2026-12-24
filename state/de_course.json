@@ -16,6 +16,22 @@
    "publish": "2026-12-24T18:00:00+05:30",
    "uploaded": "2026-12-24T06:19:02.355250+05:30",
    "key": "88cc50e672b00b6d"
+  },
+  "de03_decimal_to_binary": {
+   "id": "zXsfwA7-3BU",
+   "n": 3,
+   "title": "Decimal to Binary: Why We Read the Remainders Upwards | Digital Electronics 3",
+   "publish": "2026-12-25T11:00:00+05:30",
+   "uploaded": "2026-12-24T13:32:53.467714+05:30",
+   "key": "898cd9e776cb3c09"
+  },
+  "de04_binary_and_octal": {
+   "id": "lrmOly9iAl4",
+   "n": 4,
+   "title": "Binary to Octal and Octal to Binary: Just Groups of Three | Digital Electronics 4",
+   "publish": "2026-12-25T18:00:00+05:30",
+   "uploaded": "2026-12-24T13:33:05.427183+05:30",
+   "key": "9ea7357eeb8ee69c"
   }
  },
  "shorts": {
@@ -25,7 +41,8 @@
    "title": "Why Computers Use Only 0 and 1 #shorts",
    "desc": "Ten levels break with a little noise. Two levels do not.",
    "publish": "2026-12-24T13:30:00+05:30",
-   "uploaded": "2026-12-24T02:43:14.089906+05:30"
+   "uploaded": "2026-12-24T02:43:14.089906+05:30",
+   "ig": "18031812857704008"
   },
   "de01s_ten": {
    "id": "d5CYh76ZcX4",
@@ -42,6 +59,30 @@
    "desc": "Three lights, two symbols for each one. That is every colour on your screen.",
    "publish": "2026-12-25T08:30:00+05:30",
    "uploaded": "2026-12-24T02:43:18.732180+05:30"
+  },
+  "de01s_octal129": {
+   "id": "voCLWdLr_h8",
+   "ep": "de01_number_systems",
+   "title": "Can 129 Be an Octal Number? #shorts",
+   "desc": "The biggest digit of a number system is always one less than its base.",
+   "publish": "2026-12-25T13:30:00+05:30",
+   "uploaded": "2026-12-24T13:33:09.834218+05:30"
+  },
+  "de01s_same": {
+   "id": "2jFoInOsRPk",
+   "ep": "de01_number_systems",
+   "title": "Which Is Bigger: 1111 or F? #shorts",
+   "desc": "Same quantity, different writing. Put them on a balance and see.",
+   "publish": "2026-12-25T20:30:00+05:30",
+   "uploaded": "2026-12-24T13:33:12.959923+05:30"
+  },
+  "de01s_nodigit": {
+   "id": "4Sjbs7I6WAM",
+   "ep": "de01_number_systems",
+   "title": "Why Is There No Digit for Ten? #shorts",
+   "desc": "After nine, the wheel starts again and pushes the next wheel by one.",
+   "publish": "2026-12-26T08:30:00+05:30",
+   "uploaded": "2026-12-24T13:33:16.155618+05:30"
   }
  }
 }
