@@ -3,6 +3,7 @@
   python -m pipeline.de_course lessons    upload the next finished lessons, in playlist order, scheduled at LESSON_TIMES (IST)
   python -m pipeline.de_course shorts     upload the next finished Shorts of lessons that are already scheduled, at SHORT_TIMES (IST)
   python -m pipeline.de_course reels      post every Short whose YouTube time has passed to Instagram (Instagram cannot schedule)
+  python -m pipeline.de_course facebook   the same for the Facebook page (META_PAGE_ID, META_PAGE_TOKEN); without them it does nothing
   python -m pipeline.de_course report     what is scheduled
 
 A lesson lives in the release course-<ep> (mp4, thumb.jpg, info.json, video.key; the key is written last, after all checks).
@@ -114,12 +115,52 @@ def reels():
         save(st)
 
 
+def fb_state(vid, key) -> tuple[str, str]:  # what Facebook says about an uploaded Reel: (done | error | busy, link or reason)
+    import httpx
+    j = httpx.get(f"https://graph.facebook.com/v21.0/{vid}", params={"fields": "status,permalink_url", "access_token": key}, timeout=30).json(); p = j.get("status", {})
+    if p.get("video_status") == "ready" or p.get("publishing_phase", {}).get("status") == "complete": return "done", j.get("permalink_url", "")
+    bad = [q for q in ("uploading_phase", "processing_phase", "publishing_phase") if p.get(q, {}).get("status") == "error"]
+    return ("error", str({q: p[q] for q in bad})[:300]) if bad or p.get("video_status") == "error" else ("busy", "")
+
+
+def facebook():
+    import httpx, time
+    page, key = (os.getenv("META_PAGE_ID") or "").strip(), (os.getenv("META_PAGE_TOKEN") or "").strip()
+    if not page or not key: print("no Facebook page keys: nothing to do"); return
+    G = f"https://graph.facebook.com/v21.0/{page}/video_reels"; st = load(); now = dt.datetime.now(IST); left = int(os.getenv("REELS_PER_RUN") or 2)
+
+    def ok(r, step):
+        if r.status_code >= 400: raise RuntimeError(f"{step}: {r.status_code} {r.text[:300]}")
+        return r.json()
+    for name, s in sorted(st["shorts"].items(), key=lambda x: x[1]["publish"]):
+        if s.get("fb") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("fb_tries", 0) >= 5 or left <= 0: continue
+        left -= 1
+        try:
+            if s.get("fb_vid") and fb_state(s["fb_vid"], key)[0] != "error": s["fb"] = s["fb_vid"]; save(st); continue  # the last run ended too early, but the Reel is there: never post twice
+            from pipeline import social
+            f = social._ig_ready(fetch(f"shorts-{s['ep']}", name + ".mp4")); data = f.read_bytes()
+            a = ok(httpx.post(G, timeout=60, data={"upload_phase": "start", "access_token": key}), "start")
+            ok(httpx.post(a["upload_url"], timeout=600, content=data, headers={"Authorization": f"OAuth {key}", "offset": "0", "file_size": str(len(data))}), "upload")
+            s["fb_vid"] = a["video_id"]; save(st)
+            text = f"{s['title'].replace('#shorts', '').strip()}\n\n{s['desc']}\n\nThe full lesson is on our YouTube channel: GetYr ECE\n\n#digitalelectronics #electronics #ece #engineering #reels"
+            ok(httpx.post(G, timeout=60, data={"upload_phase": "finish", "video_id": a["video_id"], "video_state": "PUBLISHED", "title": s["title"].replace("#shorts", "").strip(), "description": text, "access_token": key}), "publish")
+            for _ in range(40):
+                w, note = fb_state(a["video_id"], key)
+                if w != "busy": break
+                time.sleep(10)
+            if w == "error": s.pop("fb_vid"); raise RuntimeError(note)
+            s["fb"] = a["video_id"]; print("Facebook Reel posted:", name, note or "(still being processed)")
+        except Exception as exc:  # noqa: BLE001 - tried again on the next run
+            s["fb_tries"] = s.get("fb_tries", 0) + 1; print(f"::warning::Facebook {name} failed (try {s['fb_tries']}): {str(exc).replace(key, '***')}")
+        save(st)
+
+
 def report():
     st = load()
     for k in ("lessons", "shorts"):
-        for v in sorted(st[k].values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "")
+        for v in sorted(st[k].values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
 
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
-    {"lessons": lessons, "shorts": shorts, "reels": reels, "report": report}[sys.argv[1]]()
+    {"lessons": lessons, "shorts": shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()

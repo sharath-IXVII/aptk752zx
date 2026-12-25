@@ -39,6 +39,12 @@ jobs:
           META_PAGE_TOKEN: "${{ secrets.META_PAGE_TOKEN }}"
           META_IG_USER_ID: "${{ secrets.META_IG_USER_ID }}"
         run: python -m pipeline.de_course reels | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: Facebook page
+        if: always()
+        env:
+          META_PAGE_ID: "${{ secrets.META_PAGE_ID }}"
+          META_PAGE_TOKEN: "${{ secrets.META_PAGE_TOKEN }}"
+        run: python -m pipeline.de_course facebook | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
       - name: Remember what was uploaded
         if: always()
         run: |
