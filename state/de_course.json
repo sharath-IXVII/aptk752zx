@@ -32,6 +32,22 @@
    "publish": "2026-12-25T18:00:00+05:30",
    "uploaded": "2026-12-24T13:33:05.427183+05:30",
    "key": "9ea7357eeb8ee69c"
+  },
+  "de05_octal_and_decimal": {
+   "id": "npGtldtuVmM",
+   "n": 5,
+   "title": "Octal to Decimal and Decimal to Octal: No Weights to Memorize | Digital Electronics 5",
+   "publish": "2026-12-26T11:00:00+05:30",
+   "uploaded": "2026-12-25T13:32:11.534184+05:30",
+   "key": "5e1bf1f57bbf88ce"
+  },
+  "de06_binary_and_hexadecimal": {
+   "id": "MWfiqKFKrSY",
+   "n": 6,
+   "title": "Binary to Hexadecimal: Why Every Engineer Uses Hex | Digital Electronics 6",
+   "publish": "2026-12-26T18:00:00+05:30",
+   "uploaded": "2026-12-25T13:32:24.675322+05:30",
+   "key": "d404f45b1283b9d7"
   }
  },
  "shorts": {
@@ -64,7 +80,9 @@
    "desc": "Three lights, two symbols for each one. That is every colour on your screen.",
    "publish": "2026-12-25T08:30:00+05:30",
    "uploaded": "2026-12-24T02:43:18.732180+05:30",
-   "ig": "18076059491785844"
+   "ig": "18076059491785844",
+   "fb_vid": "1564650155499411",
+   "fb": "1564650155499411"
   },
   "de01s_octal129": {
    "id": "voCLWdLr_h8",
@@ -72,7 +90,10 @@
    "title": "Can 129 Be an Octal Number? #shorts",
    "desc": "The biggest digit of a number system is always one less than its base.",
    "publish": "2026-12-25T13:30:00+05:30",
-   "uploaded": "2026-12-24T13:33:09.834218+05:30"
+   "uploaded": "2026-12-24T13:33:09.834218+05:30",
+   "ig": "18105743555392943",
+   "fb_vid": "950448194725402",
+   "fb": "950448194725402"
   },
   "de01s_same": {
    "id": "2jFoInOsRPk",
@@ -89,6 +110,30 @@
    "desc": "After nine, the wheel starts again and pushes the next wheel by one.",
    "publish": "2026-12-26T08:30:00+05:30",
    "uploaded": "2026-12-24T13:33:16.155618+05:30"
+  },
+  "de02s_double": {
+   "id": "2wJtp7Xv2VA",
+   "ep": "de02_binary_to_decimal",
+   "title": "Binary to Decimal in Your Head #shorts",
+   "desc": "Double what you have, add the next bit. That is all you need to read any binary number.",
+   "publish": "2026-12-26T13:30:00+05:30",
+   "uploaded": "2026-12-25T13:32:29.234430+05:30"
+  },
+  "de03s_half": {
+   "id": "fsN5ksIdFJ0",
+   "ep": "de03_decimal_to_binary",
+   "title": "Decimal to Binary: Why We Divide by 2 #shorts",
+   "desc": "Make pairs. What is left alone becomes the next bit.",
+   "publish": "2026-12-26T20:30:00+05:30",
+   "uploaded": "2026-12-25T13:32:32.252800+05:30"
+  },
+  "de04s_three": {
+   "id": "DSR4IYoQYJw",
+   "ep": "de04_binary_and_octal",
+   "title": "Binary to Octal in 5 Seconds #shorts",
+   "desc": "Three bits are one octal digit. Start on the right side.",
+   "publish": "2026-12-27T08:30:00+05:30",
+   "uploaded": "2026-12-25T13:32:35.736684+05:30"
   }
  }
 }
