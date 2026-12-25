@@ -5,11 +5,11 @@ on:
   schedule: [{cron: "41 */2 * * *"}]   # Shorts are public at 08:30, 13:30 and 20:30 IST; the Reel follows within about two hours
   workflow_dispatch:
 concurrency: {group: de-course, cancel-in-progress: false}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 355
     env:
       GH_TOKEN: "${{ github.token }}"
       YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
@@ -47,3 +47,14 @@ jobs:
           git add state/de_course.json; git diff --cached --quiet && exit 0
           git commit -qm "Digital Electronics: schedule updated [skip ci]"
           for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done; exit 1
+      - name: Wait for the next Reel   # GitHub starts timed runs hours late; if a Reel is due within 4.5 hours, this run waits for it and starts the next run on time
+        run: |
+          W=$(python - <<'E'
+          import json, datetime as dt
+          s = json.load(open("state/de_course.json")); n = dt.datetime.now(dt.timezone.utc)
+          w = [(dt.datetime.fromisoformat(v["publish"]) - n).total_seconds() for v in s["shorts"].values() if not v.get("ig")]
+          w = [x for x in w if x > 0]; print(0 if s.get("hold") or not w or min(w) > 16200 else int(min(w)) + 90)
+          E
+          )
+          echo "waiting $W s"; [ "$W" -gt 0 ] || exit 0
+          sleep $W; gh workflow run de_course.yml --ref main -R $GITHUB_REPOSITORY
