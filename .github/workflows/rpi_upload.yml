@@ -1,0 +1,40 @@
+name: Raspberry Pi course - private upload
+# Uploads the finished Raspberry Pi course (release rpi-course of gptk753c) to YouTube as PRIVATE, one time only (state/rpi_course.json remembers it).
+# The text and the thumbnail come from gptk755blend, branch stm32-course, studio/explainer/episodes/rpi.
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: rpi-upload, cancel-in-progress: false}
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+      YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+      YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
+      YT_PRIVACY: private
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          test ! -f state/rpi_course.json || { echo "already uploaded"; cat state/rpi_course.json; exit 1; }
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          gh release download rpi-course -R sharath11yr/gptk753c -p rpi_full.mp4 -p chapters.txt
+          for f in info.json thumb.jpg; do gh api "repos/sharath11yr/gptk755blend/contents/studio/explainer/episodes/rpi/$f?ref=stm32-course" -H "Accept: application/vnd.github.raw" > $f; done
+          python - <<'P' | tee -a $GITHUB_STEP_SUMMARY
+          import json
+          from pathlib import Path
+          from pipeline import youtube_upload as yt
+          m = json.loads(Path("info.json").read_text()); ch = Path("chapters.txt").read_text().split("\n\nlength")[0].strip()
+          assert ch.startswith("0:00") and len(m["title"]) <= 100
+          vid = yt.upload(Path("rpi_full.mp4"), Path("thumb.jpg"), {"title": m["title"], "description": m["desc"].replace("{chapters}", ch), "tags": m["tags"]})
+          Path("state/rpi_course.json").write_text(json.dumps({"id": vid, "title": m["title"], "privacy": "private"}, indent=1)); print("https://youtu.be/" + vid)
+          P
+      - run: |
+          test -f state/rpi_course.json || exit 1
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/rpi_course.json; git commit -qm "Raspberry Pi course uploaded as private [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done; exit 1
