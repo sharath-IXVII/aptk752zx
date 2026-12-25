@@ -19,6 +19,7 @@ jobs:
       SHORT_TIMES: "08:30,13:30,20:30"   # 3 Shorts a day (IST), the same ones on Instagram
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # a run that waited must see what the run before it has uploaded, not the list from the time it was created
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: |

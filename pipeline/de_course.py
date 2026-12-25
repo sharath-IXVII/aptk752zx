@@ -22,6 +22,14 @@ def load(): return json.loads(STATE.read_text()) if STATE.exists() else {"hold":
 def save(s): STATE.write_text(json.dumps(s, indent=1, ensure_ascii=False))
 
 
+def fresh():
+    """the newest list from GitHub must be the one we work with, else videos are uploaded twice (25 December 2026)"""
+    r = subprocess.run("git fetch -q origin main && git show origin/main:state/de_course.json", shell=True, capture_output=True, text=True)
+    if r.returncode: print("::error::cannot read the newest list, so nothing is uploaded"); sys.exit(1)
+    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts") for k, v in new[g].items() if old[g].get(k, {}).get("id") != v["id"] or (v.get("ig") and not old[g][k].get("ig")) or (v.get("fb") and not old[g][k].get("fb"))]
+    if miss: print(f"::error::this run has an old list (without {miss}), so nothing is uploaded"); sys.exit(1)
+
+
 def fetch(tag, name, dest="dl") -> Path | None:
     Path(dest).mkdir(exist_ok=True); f = Path(dest) / name
     r = subprocess.run(["gh", "release", "download", tag, "-R", SRC, "-p", name, "-D", dest, "--clobber"], capture_output=True, text=True)
@@ -163,4 +171,5 @@ def report():
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
+    if sys.argv[1] != "report": fresh()
     {"lessons": lessons, "shorts": shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
