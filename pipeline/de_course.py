@@ -27,7 +27,7 @@ def fresh():
     """the newest list from GitHub must be the one we work with, else videos are uploaded twice (25 December 2026)"""
     r = subprocess.run("git fetch -q origin main && git show origin/main:state/de_course.json", shell=True, capture_output=True, text=True)
     if r.returncode: print("::error::cannot read the newest list, so nothing is uploaded"); sys.exit(1)
-    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old[g][k].get("ig")) or (v.get("fb") and not old[g][k].get("fb"))]
+    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate", "gate_shorts") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old.get(g, {}).get(k, {}).get("ig")) or (v.get("fb") and not old.get(g, {}).get(k, {}).get("fb"))]
     if miss: print(f"::error::this run has an old list (without {miss}), so nothing is uploaded"); sys.exit(1)
 
 
@@ -83,12 +83,15 @@ def lessons(kind="lessons", plan_file="publish.json", word="Lesson", per_day="LE
 def gate(): lessons("gate", "publish_gate.json", "GATE question", "GATE_PER_RUN_DAY", 1, "GATE_TIMES", "20:00")  # one solved GATE question a day (approved by the owner on 25 December 2026)
 
 
-def next_short(st, times, lib):
+def all_shorts(st): return {**st["shorts"], **st.get("gate_shorts", {})}  # the Shorts of the lessons and of the GATE questions (the same objects as in st)
+
+
+def next_short(st, times, lib, mine="shorts", of="lessons"):
     """The next Short: always from the lesson with the fewest Shorts online, so a new lesson soon gets one, and the older ones fill the other places. lib remembers the shorts.json of this run."""
-    used = lambda ep: sum(v["ep"] == ep for v in st["shorts"].values()); free = slot(times, max((v["publish"] for v in st["shorts"].values()), default=None)); late = None
-    for ep, L in sorted(st["lessons"].items(), key=lambda x: (used(x[0]), x[1]["n"])):
+    used = lambda ep: sum(v["ep"] == ep for v in st[mine].values()); free = slot(times, max((v["publish"] for v in st[mine].values()), default=None)); late = None
+    for ep, L in sorted(st.get(of, {}).items(), key=lambda x: (used(x[0]), x[1]["n"])):
         if ep not in lib: f = fetch(f"shorts-{ep}", "shorts.json"); lib[ep] = json.loads(f.read_text()) if f else []
-        s = next((s for s in lib[ep] if s["id"] not in st["shorts"] and not s.get("bad")), None)
+        s = next((s for s in lib[ep] if s["id"] not in st[mine] and not s.get("bad")), None)
         if not s: continue
         if dt.datetime.fromisoformat(L["publish"]) <= free: return ep, L, s, free
         when = slot(times, free.isoformat(), dt.datetime.fromisoformat(L["publish"]))  # never before its lesson
@@ -96,19 +99,22 @@ def next_short(st, times, lib):
     return late
 
 
-def shorts():
+def shorts(mine="shorts", of="lessons", per_day="SHORTS_PER_RUN_DAY", n_day=3, times="SHORT_TIMES", default="08:30,13:30,20:30", word="Full lesson"):
     from pipeline import youtube_upload as yt
-    st = load(); room = int(os.getenv("SHORTS_PER_RUN_DAY") or 3) - today(st["shorts"]); times = os.getenv("SHORT_TIMES") or "08:30,13:30,20:30"; lib = {}
+    st = load(); st.setdefault(mine, {}); room = int(os.getenv(per_day) or n_day) - today(st[mine]); times = os.getenv(times) or default; lib = {}
     while True:
         if room <= 0: print("enough Shorts uploaded today"); return
-        n = next_short(st, times, lib)
+        n = next_short(st, times, lib, mine, of)
         if not n: print("no more finished Shorts"); return
         ep, L, s, when = n; video = fetch(f"shorts-{ep}", s["id"] + ".mp4")
         if not video or not 10 < seconds(video) <= 60: print(f"::warning::{s['id']}: not there or longer than 60 s"); s["bad"] = 1; continue
-        meta = {"title": s["title"][:100], "description": f"{s['desc']}\n\nFull lesson: https://youtu.be/{L['id']}\n\n#shorts #digitalelectronics #electronics", "tags": s.get("tags", []) + ["digital electronics", "electronics", "shorts"]}
+        meta = {"title": s["title"][:100], "description": f"{s['desc']}\n\n{word}: https://youtu.be/{L['id']}\n\n#shorts #digitalelectronics #electronics", "tags": s.get("tags", []) + ["digital electronics", "electronics", "shorts"]}
         os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, None, meta, publish_at=when); room -= 1
-        st["shorts"][s["id"]] = {"id": vid, "ep": ep, "title": s["title"], "desc": s["desc"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
+        st[mine][s["id"]] = {"id": vid, "ep": ep, "title": s["title"], "desc": s["desc"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
         print(f"Short {s['id']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {s['title']}"); video.unlink()
+
+
+def gate_shorts(): shorts("gate_shorts", "gate", "GATE_SHORTS_PER_RUN_DAY", 1, "GATE_SHORT_TIMES", "16:00", "The question solved step by step")  # one Short of a GATE question a day (asked for by the owner on 25 December 2026)
 
 
 def reels():
@@ -116,7 +122,7 @@ def reels():
     if not social._enabled(): print("::error::no Instagram secrets"); sys.exit(1)
     st = load(); now = dt.datetime.now(IST); left = int(os.getenv("REELS_PER_RUN") or 2)
     social.renew_ig_token(st); save(st)  # the Instagram key lives 60 days; this renews it every 30
-    for key, s in sorted(st["shorts"].items(), key=lambda x: x[1]["publish"]):
+    for key, s in sorted(all_shorts(st).items(), key=lambda x: x[1]["publish"]):
         if s.get("ig") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("ig_tries", 0) >= 5 or left <= 0: continue
         left -= 1
         try:
@@ -145,7 +151,7 @@ def facebook():
     def ok(r, step):
         if r.status_code >= 400: raise RuntimeError(f"{step}: {r.status_code} {r.text[:300]}")
         return r.json()
-    for name, s in sorted(st["shorts"].items(), key=lambda x: x[1]["publish"]):
+    for name, s in sorted(all_shorts(st).items(), key=lambda x: x[1]["publish"]):
         if s.get("fb") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("fb_tries", 0) >= 5 or left <= 0: continue
         left -= 1
         try:
@@ -170,11 +176,11 @@ def facebook():
 
 def report():
     st = load()
-    for k in ("lessons", "shorts", "gate"):
+    for k in ("lessons", "shorts", "gate", "gate_shorts"):
         for v in sorted(st.get(k, {}).values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
 
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
     if sys.argv[1] != "report": fresh()
-    {"lessons": lessons, "gate": gate, "shorts": shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
+    {"lessons": lessons, "gate": gate, "shorts": shorts, "gate_shorts": gate_shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()

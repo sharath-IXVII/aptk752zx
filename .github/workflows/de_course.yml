@@ -17,6 +17,7 @@ jobs:
       YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
       LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST)
       GATE_TIMES: "20:00"   # one solved GATE question a day (IST)
+      GATE_SHORT_TIMES: "16:00"   # one Short of a GATE question a day (IST)
       SHORT_TIMES: "08:30,13:30,20:30"   # 3 Shorts a day (IST), the same ones on Instagram
     steps:
       - uses: actions/checkout@v4
@@ -34,6 +35,9 @@ jobs:
       - name: Shorts
         if: always()
         run: python -m pipeline.de_course shorts | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: GATE Shorts
+        if: always()
+        run: python -m pipeline.de_course gate_shorts | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
       - name: Instagram
         if: always()
         env:
@@ -63,7 +67,7 @@ jobs:
           W=$(python - <<'E'
           import json, datetime as dt
           s = json.load(open("state/de_course.json")); n = dt.datetime.now(dt.timezone.utc)
-          w = [(dt.datetime.fromisoformat(v["publish"]) - n).total_seconds() for v in s["shorts"].values() if not v.get("ig")]
+          w = [(dt.datetime.fromisoformat(v["publish"]) - n).total_seconds() for v in [*s["shorts"].values(), *s.get("gate_shorts", {}).values()] if not v.get("ig")]
           w = [x for x in w if x > 0]; print(0 if s.get("hold") or not w or min(w) > 16200 else int(min(w)) + 90)
           E
           )
