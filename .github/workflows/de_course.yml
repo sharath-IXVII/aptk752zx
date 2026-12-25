@@ -16,6 +16,7 @@ jobs:
       YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
       YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
       LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST)
+      GATE_TIMES: "20:00"   # one solved GATE question a day (IST)
       SHORT_TIMES: "08:30,13:30,20:30"   # 3 Shorts a day (IST), the same ones on Instagram
     steps:
       - uses: actions/checkout@v4
@@ -27,6 +28,9 @@ jobs:
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Lessons
         run: python -m pipeline.de_course lessons | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: GATE questions
+        if: always()
+        run: python -m pipeline.de_course gate | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
       - name: Shorts
         if: always()
         run: python -m pipeline.de_course shorts | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}

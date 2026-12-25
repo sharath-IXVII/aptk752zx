@@ -1,6 +1,7 @@
 """Digital Electronics playlist: finished lessons and Shorts of sharath11yr/gptk755blend -> YouTube and Instagram.
 
   python -m pipeline.de_course lessons    upload the next finished lessons, in playlist order, scheduled at LESSON_TIMES (IST)
+  python -m pipeline.de_course gate       the same for the playlist of solved GATE questions, one a day at GATE_TIMES (IST)
   python -m pipeline.de_course shorts     upload the next finished Shorts of lessons that are already scheduled, at SHORT_TIMES (IST)
   python -m pipeline.de_course reels      post every Short whose YouTube time has passed to Instagram (Instagram cannot schedule)
   python -m pipeline.de_course facebook   the same for the Facebook page (META_PAGE_ID, META_PAGE_TOKEN); without them it does nothing
@@ -26,7 +27,7 @@ def fresh():
     """the newest list from GitHub must be the one we work with, else videos are uploaded twice (25 December 2026)"""
     r = subprocess.run("git fetch -q origin main && git show origin/main:state/de_course.json", shell=True, capture_output=True, text=True)
     if r.returncode: print("::error::cannot read the newest list, so nothing is uploaded"); sys.exit(1)
-    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts") for k, v in new[g].items() if old[g].get(k, {}).get("id") != v["id"] or (v.get("ig") and not old[g][k].get("ig")) or (v.get("fb") and not old[g][k].get("fb"))]
+    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old[g][k].get("ig")) or (v.get("fb") and not old[g][k].get("fb"))]
     if miss: print(f"::error::this run has an old list (without {miss}), so nothing is uploaded"); sys.exit(1)
 
 
@@ -61,21 +62,25 @@ def today(items) -> int:  # uploads of the current YouTube day (its daily limit 
 def seconds(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout or 0)
 
 
-def lessons():
+def lessons(kind="lessons", plan_file="publish.json", word="Lesson", per_day="LESSONS_PER_RUN_DAY", n_day=2, times="LESSON_TIMES", default="11:00,18:00"):
     from pipeline import youtube_upload as yt
-    st = load(); plan = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/publish.json", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
+    st = load(); mine = st.setdefault(kind, {}); plan = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/{plan_file}", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
     for L in plan:
         ep = L["ep"]
-        if ep in st["lessons"]: continue
-        if today(st["lessons"]) >= int(os.getenv("LESSONS_PER_RUN_DAY") or 2): print("enough lessons uploaded today"); return
+        if ep in mine: continue
+        if not L.get("ready"): print(f"{word} {L['n']} is not approved yet: {ep}"); return
+        if today(mine) >= int(os.getenv(per_day) or n_day): print(f"enough {kind} uploaded today"); return
         f, key = fetch(f"course-{ep}", "info.json"), fetch(f"course-{ep}", "video.key")
-        if not f or not key or not json.loads(f.read_text())["key"] == key.read_text().strip() == wanted(ep): print(f"lesson {L['n']} is not finished yet: {ep}"); return  # keep the order
+        if not f or not key or not json.loads(f.read_text())["key"] == key.read_text().strip() == wanted(ep): print(f"{word} {L['n']} is not finished yet: {ep}"); return  # keep the order
         info = json.loads(f.read_text()); video, thumb = fetch(f"course-{ep}", f"{ep}.mp4"), fetch(f"course-{ep}", "thumb.jpg")
         if abs(seconds(video) - info["seconds"]) > 2: print(f"::error::{ep}: wrong length"); sys.exit(1)
-        when = slot(os.getenv("LESSON_TIMES") or "11:00,18:00", max((v["publish"] for v in st["lessons"].values()), default=None))
+        when = slot(os.getenv(times) or default, max((v["publish"] for v in mine.values()), default=None))
         os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, thumb, info, publish_at=when)
-        st["lessons"][ep] = {"id": vid, "n": L["n"], "title": info["title"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat(), "key": info["key"]}; save(st)  # first remember it, then the playlist
-        yt.add_to_playlist(vid, info["playlist"]); print(f"Lesson {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
+        mine[ep] = {"id": vid, "n": L["n"], "title": info["title"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat(), "key": info["key"]}; save(st)  # first remember it, then the playlist
+        yt.add_to_playlist(vid, info["playlist"]); print(f"{word} {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
+
+
+def gate(): lessons("gate", "publish_gate.json", "GATE question", "GATE_PER_RUN_DAY", 1, "GATE_TIMES", "20:00")  # one solved GATE question a day (approved by the owner on 25 December 2026)
 
 
 def next_short(st, times, lib):
@@ -165,11 +170,11 @@ def facebook():
 
 def report():
     st = load()
-    for k in ("lessons", "shorts"):
-        for v in sorted(st[k].values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
+    for k in ("lessons", "shorts", "gate"):
+        for v in sorted(st.get(k, {}).values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
 
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
     if sys.argv[1] != "report": fresh()
-    {"lessons": lessons, "shorts": shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
+    {"lessons": lessons, "gate": gate, "shorts": shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
