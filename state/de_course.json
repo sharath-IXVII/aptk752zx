@@ -135,5 +135,15 @@
    "publish": "2026-12-27T08:30:00+05:30",
    "uploaded": "2026-12-25T13:32:35.736684+05:30"
   }
+ },
+ "gate": {
+  "gq001_t_and_d_in_a_circle": {
+   "id": "LZO95bVh88k",
+   "n": 1,
+   "title": "GATE 2017 Solved in 3D: T and D Flip-Flop in a Circle | Cycle by Cycle | GATE Digital Q1",
+   "publish": "2026-12-26T20:00:00+05:30",
+   "uploaded": "2026-12-25T17:43:22.677263+05:30",
+   "key": "666f2f234839f251"
+  }
  }
 }
