@@ -16,4 +16,20 @@ for i, k in COPIES.items():
     s = {a: c["status"][a] for a in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids") if a in c["status"]}
     yt.videos().update(part="status", body={"id": i, "status": {**s, "privacyStatus": "private"}}).execute()
 for i, v in {**look([known[k]["id"] for k in COPIES.values()]), **look(list(COPIES))}.items(): print("COPY" if i in COPIES else "main", i, v["status"]["privacyStatus"], v["status"].get("publishAt", "not scheduled"), v["snippet"]["title"])
+# the copies also leave every playlist of the channel; the videos themselves stay
+page = None; lists = []
+while True:
+    r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=page).execute(); lists += r["items"]; page = r.get("nextPageToken")
+    if not page: break
+for P in lists:
+    if not P["snippet"]["title"].startswith("Digital Electronics: Complete Course"): continue
+    page = None; items = []
+    while True:
+        r = yt.playlistItems().list(part="snippet", playlistId=P["id"], maxResults=50, pageToken=page).execute(); items += r["items"]; page = r.get("nextPageToken")
+        if not page: break
+    here = [x["snippet"]["resourceId"]["videoId"] for x in items]
+    for x in items:
+        v = x["snippet"]["resourceId"]["videoId"]
+        if v in COPIES and known[COPIES[v]]["id"] in here: yt.playlistItems().delete(id=x["id"]).execute(); print("out of the playlist:", v, x["snippet"]["title"])
+        else: print("in the playlist:", v, x["snippet"]["title"])
 sys.exit(bad)
