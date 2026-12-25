@@ -19,3 +19,5 @@ t = (os.getenv("META_PAGE_TOKEN") or "").strip(); pid = (os.getenv("META_PAGE_ID
 if t and pid:
     c, j = get(pid, fields="id,name,followers_count,instagram_business_account{username}"); print("page key ->", f"{j.get('id')} | {j.get('name')} | followers {j.get('followers_count')} | Instagram {j.get('instagram_business_account', {}).get('username', '-')}" if c == 200 else f"{c} {err(j)}")
     c, j = get("debug_token", input_token=t); d = j.get("data", {}); print("page key valid:", d.get("is_valid"), "| type:", d.get("type"), "| expires:", d.get("expires_at"), "| rights:", ", ".join(d.get("scopes", [])) or f"{c} {err(j)}", "|", str(d.get("error", {}).get("message", ""))[:160])
+    for v in [x for x in (os.getenv("VIDEOS") or "").split(",") if x.strip().isdigit()]:
+        c, j = get(v, fields="permalink_url,length,published,status"); print("video", v, "|", c, "| https://www.facebook.com" + str(j.get("permalink_url")), "| length", j.get("length"), "| published", j.get("published"), "|", str(j.get("status") or err(j))[:300])

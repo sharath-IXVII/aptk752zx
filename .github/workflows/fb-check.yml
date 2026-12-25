@@ -1,5 +1,8 @@
 name: Facebook check (read-only)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      videos: {description: "video ids, with commas", default: ""}
 permissions:
   contents: read
 jobs:
@@ -14,4 +17,5 @@ jobs:
           IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}"
           META_PAGE_ID: "${{ secrets.META_PAGE_ID }}"
           META_PAGE_TOKEN: "${{ secrets.META_PAGE_TOKEN }}"
+          VIDEOS: "${{ inputs.videos }}"
         run: python tools/fb_who.py
