@@ -48,6 +48,22 @@
    "publish": "2026-12-26T18:00:00+05:30",
    "uploaded": "2026-12-25T13:32:24.675322+05:30",
    "key": "d404f45b1283b9d7"
+  },
+  "de07_hexadecimal_and_decimal": {
+   "id": "UbU5woEXjso",
+   "n": 7,
+   "title": "Hex to Decimal and Decimal to Hex: The Easy Way | Digital Electronics 7",
+   "publish": "2026-12-27T11:00:00+05:30",
+   "uploaded": "2026-12-26T14:36:49.299659+05:30",
+   "key": "dab1700647472f55"
+  },
+  "de08_octal_and_hexadecimal": {
+   "id": "rELMBQoH3ho",
+   "n": 8,
+   "title": "Octal to Hexadecimal: Same Bits, New Groups | Digital Electronics 8",
+   "publish": "2026-12-27T18:00:00+05:30",
+   "uploaded": "2026-12-26T14:37:03.001344+05:30",
+   "key": "1333b8ce28b83ed1"
   }
  },
  "shorts": {
@@ -123,7 +139,10 @@
    "title": "Binary to Decimal in Your Head #shorts",
    "desc": "Double what you have, add the next bit. That is all you need to read any binary number.",
    "publish": "2026-12-26T13:30:00+05:30",
-   "uploaded": "2026-12-25T13:32:29.234430+05:30"
+   "uploaded": "2026-12-25T13:32:29.234430+05:30",
+   "ig": "18100188725679674",
+   "fb_vid": "1577806344190632",
+   "fb": "1577806344190632"
   },
   "de03s_half": {
    "id": "fsN5ksIdFJ0",
@@ -140,6 +159,30 @@
    "desc": "Three bits are one octal digit. Start on the right side.",
    "publish": "2026-12-27T08:30:00+05:30",
    "uploaded": "2026-12-25T13:32:35.736684+05:30"
+  },
+  "de05s_chain": {
+   "id": "mtxr4qf0lm0",
+   "ep": "de05_octal_and_decimal",
+   "title": "Octal to Decimal Without Any Table #shorts",
+   "desc": "Times eight, plus the next digit. From left to right.",
+   "publish": "2026-12-27T13:30:00+05:30",
+   "uploaded": "2026-12-26T14:37:18.290643+05:30"
+  },
+  "de06s_four": {
+   "id": "xSsdtORuW-s",
+   "ep": "de06_binary_and_hexadecimal",
+   "title": "Binary to Hex in Your Head #shorts",
+   "desc": "Four bits are one hex digit.",
+   "publish": "2026-12-27T20:30:00+05:30",
+   "uploaded": "2026-12-26T14:37:22.247107+05:30"
+  },
+  "de07s_two": {
+   "id": "HoQd68r8mRs",
+   "ep": "de07_hexadecimal_and_decimal",
+   "title": "Hex to Decimal in 5 Seconds #shorts",
+   "desc": "First digit times 16, plus the second digit.",
+   "publish": "2026-12-28T08:30:00+05:30",
+   "uploaded": "2026-12-26T14:37:25.528415+05:30"
   }
  },
  "gate": {
@@ -150,6 +193,14 @@
    "publish": "2026-12-26T20:00:00+05:30",
    "uploaded": "2026-12-25T17:43:22.677263+05:30",
    "key": "666f2f234839f251"
+  },
+  "gq002_base3_to_hex": {
+   "id": "ZJv57PIYF6Q",
+   "n": 2,
+   "title": "GATE 2021 Solved: 210 in Base 3 to Hexadecimal | GATE Digital Q2",
+   "publish": "2026-12-27T20:00:00+05:30",
+   "uploaded": "2026-12-26T14:37:12.924372+05:30",
+   "key": "2f970ed6927ec874"
   }
  },
  "gate_shorts": {
@@ -160,6 +211,14 @@
    "desc": "T looks at Q0, D copies Q1. Start with 1 1.",
    "publish": "2026-12-27T16:00:00+05:30",
    "uploaded": "2026-12-25T21:44:41.514846+05:30"
+  },
+  "gq002s_base3": {
+   "id": "S8ReWCh-vUg",
+   "ep": "gq002_base3_to_hex",
+   "title": "Base 3 to Hexadecimal in 30 Seconds #shorts",
+   "desc": "Times 3, plus the next digit.",
+   "publish": "2026-12-28T16:00:00+05:30",
+   "uploaded": "2026-12-26T14:37:30.011391+05:30"
   }
  }
 }
