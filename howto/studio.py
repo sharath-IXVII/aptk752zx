@@ -71,7 +71,7 @@ def frames(story, share, size=(W, H), only=None):
 class Font:
     """The script's own letters, with punctuation from the Latin font (the Indian fonts have none)."""
     def __init__(self, own, latin): self.f, self.p = own, latin
-    def split(self, w): c = w.rstrip(".,?!"); return c, w[len(c):]
+    def split(self, w): c = w.rstrip(".,?!:;-"); return c, w[len(c):]
     def getlength(self, s): return sum(self.f.getlength(c) + self.p.getlength(p) for c, p in map(self.split, s.split(" "))) + self.f.getlength(" ") * s.count(" ")
     def text(self, d, xy, w, **k): c, p = self.split(w); d.text(xy, c, font=self.f, **k); p and d.text((xy[0] + self.f.getlength(c), xy[1]), p, font=self.p, **k)
 
