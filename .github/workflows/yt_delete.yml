@@ -14,4 +14,4 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           pip install -q python-dotenv google-api-python-client google-auth httpx
-          python tools/yt_delete.py tools/delete_2026-12-23.json
+          python tools/yt_delete.py tools/delete_2026-12-27.json
