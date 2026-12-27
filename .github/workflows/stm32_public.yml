@@ -1,0 +1,36 @@
+name: STM32 course - make public
+# The owner said yes: makes only the video in state/stm32_course_v3.json public, after checking it is fully processed.
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+      YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+      YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          python - <<'P'
+          import json
+          from pathlib import Path
+          from pipeline import youtube_upload as yt
+          s = json.loads(Path("state/stm32_course_v3.json").read_text()); y = yt._client()
+          def get():
+              return y.videos().list(part="snippet,status,contentDetails,processingDetails", id=s["id"]).execute()["items"][0]
+          def show(v):
+              print("RESULT", v["id"], v["snippet"]["title"], v["contentDetails"].get("duration"), v["contentDetails"].get("definition"), v["status"], v.get("processingDetails", {}).get("processingStatus"), sorted(v["snippet"]["thumbnails"]))
+          v = get(); show(v)
+          assert v["snippet"]["title"] == s["title"], "wrong video"
+          assert v["status"]["uploadStatus"] == "processed", "not processed yet"
+          st = {k: v["status"][k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids") if k in v["status"]}
+          y.videos().update(part="status", body={"id": s["id"], "status": {**st, "privacyStatus": "public"}}).execute()
+          v = get(); show(v)
+          assert v["status"]["privacyStatus"] == "public"
+          P
