@@ -64,6 +64,22 @@
    "publish": "2026-12-27T18:00:00+05:30",
    "uploaded": "2026-12-26T14:37:03.001344+05:30",
    "key": "1333b8ce28b83ed1"
+  },
+  "de09_analog_and_digital": {
+   "id": "UTRogeO2pVs",
+   "n": 9,
+   "title": "Analog vs Digital: One Picture Explains Everything | Digital Electronics 9",
+   "publish": "2026-12-28T11:00:00+05:30",
+   "uploaded": "2026-12-27T13:33:01.236336+05:30",
+   "key": "e0e92759a586566a"
+  },
+  "de10_logic_levels_and_pulses": {
+   "id": "E7X5H4JPl5s",
+   "n": 10,
+   "title": "Logic Levels and Pulse Waveforms: How One Wire Moves a Robot Arm | Digital Electronics 10",
+   "publish": "2026-12-28T18:00:00+05:30",
+   "uploaded": "2026-12-27T13:33:13.693448+05:30",
+   "key": "4099bec64bca3fed"
   }
  },
  "shorts": {
@@ -172,7 +188,10 @@
    "title": "Octal to Decimal Without Any Table #shorts",
    "desc": "Times eight, plus the next digit. From left to right.",
    "publish": "2026-12-27T13:30:00+05:30",
-   "uploaded": "2026-12-26T14:37:18.290643+05:30"
+   "uploaded": "2026-12-26T14:37:18.290643+05:30",
+   "ig": "18144129169792490",
+   "fb_vid": "1804522071683540",
+   "fb": "1804522071683540"
   },
   "de06s_four": {
    "id": "xSsdtORuW-s",
@@ -189,6 +208,30 @@
    "desc": "First digit times 16, plus the second digit.",
    "publish": "2026-12-28T08:30:00+05:30",
    "uploaded": "2026-12-26T14:37:25.528415+05:30"
+  },
+  "de08s_regroup": {
+   "id": "mKVTr1N7r-U",
+   "ep": "de08_octal_and_hexadecimal",
+   "title": "Octal to Hex: Only the Groups Change #shorts",
+   "desc": "Open into bits, make new groups of four.",
+   "publish": "2026-12-28T13:30:00+05:30",
+   "uploaded": "2026-12-27T13:33:26.364229+05:30"
+  },
+  "de09s_step": {
+   "id": "lIWy7bUSu8c",
+   "ep": "de09_analog_and_digital",
+   "title": "5.7 Volts in 3 Bits #shorts",
+   "desc": "Three bits, eight steps. The voltage takes the step below.",
+   "publish": "2026-12-28T20:30:00+05:30",
+   "uploaded": "2026-12-27T13:33:29.594718+05:30"
+  },
+  "de10s_servo": {
+   "id": "t3py1vD1A8A",
+   "ep": "de10_logic_levels_and_pulses",
+   "title": "How One Pulse Moves a Servo Motor #shorts",
+   "desc": "1 ms is zero degrees, 2 ms is 180 degrees. Only the width counts.",
+   "publish": "2026-12-29T08:30:00+05:30",
+   "uploaded": "2026-12-27T13:33:32.392275+05:30"
   }
  },
  "gate": {
@@ -207,6 +250,14 @@
    "publish": "2026-12-27T20:00:00+05:30",
    "uploaded": "2026-12-26T14:37:12.924372+05:30",
    "key": "2f970ed6927ec874"
+  },
+  "gq003_base4_to_base5": {
+   "id": "RdxLaX6ubIA",
+   "n": 3,
+   "title": "GATE 2023 Solved: 132 in Radix 4 to Radix 5 | GATE Digital Q3",
+   "publish": "2026-12-28T20:00:00+05:30",
+   "uploaded": "2026-12-27T13:33:22.954886+05:30",
+   "key": "0101b55fbc6d940a"
   }
  },
  "gate_shorts": {
@@ -225,6 +276,14 @@
    "desc": "Times 3, plus the next digit.",
    "publish": "2026-12-28T16:00:00+05:30",
    "uploaded": "2026-12-26T14:37:30.011391+05:30"
+  },
+  "gq003s_base4to5": {
+   "id": "RCw1Xjbf3vE",
+   "ep": "gq003_base4_to_base5",
+   "title": "From Base 4 to Base 5: 2 Small Steps #shorts",
+   "desc": "First count, then pack again.",
+   "publish": "2026-12-29T16:00:00+05:30",
+   "uploaded": "2026-12-27T13:33:35.272522+05:30"
   }
  }
 }
