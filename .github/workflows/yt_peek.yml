@@ -1,0 +1,21 @@
+name: Look at named videos (read only, encrypted)
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "video ids, separated by spaces", required: true}
+permissions: {contents: read}
+jobs:
+  peek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          pip install -q python-dotenv google-api-python-client google-auth httpx
+          python tools/yt_peek.py " $IDS"
