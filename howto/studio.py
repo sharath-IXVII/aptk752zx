@@ -92,7 +92,7 @@ class Captions:
         """The channel's name, upright along the left edge (the right side belongs to the app's buttons)."""
         from PIL import Image, ImageDraw, ImageFont
         if not hasattr(self, "nm"):
-            f = ImageFont.truetype(str(HERE / "fonts/poppins-700.ttf"), int(38 * self.k)); w = int(f.getlength("GetYr_ece") + 44 * self.k); h = int(62 * self.k); im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(38, 32, 74, 165)); d.text((w / 2, h / 2), "GetYr_ece", font=f, fill=(255, 255, 255, 240), anchor="mm"); a = np.asarray(im.rotate(90, expand=True)).astype(np.float32); self.nm = (a[..., 2::-1], a[..., 3:] / 255)
+            f = ImageFont.truetype(str(HERE / "fonts/poppins-700.ttf"), int(38 * self.k)); w = int(f.getlength("GetYr_ECE") + 44 * self.k); h = int(62 * self.k); im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(38, 32, 74, 165)); d.text((w / 2, h / 2), "GetYr_ECE", font=f, fill=(255, 255, 255, 240), anchor="mm"); a = np.asarray(im.rotate(90, expand=True)).astype(np.float32); self.nm = (a[..., 2::-1], a[..., 3:] / 255)
         c, al = self.nm; y0, x0 = int(self.size[1] * .665) - c.shape[0] // 2, int(26 * self.k); q = x[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]; q[:] = q * (1 - al) + c * al; return x
     def lay(self, x, t):
         from PIL import Image, ImageDraw, ImageFont, ImageFilter
