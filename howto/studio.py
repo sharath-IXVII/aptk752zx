@@ -65,7 +65,7 @@ def frames(story, share, size=(W, H), only=None):
         p = B / "f" / f"{i:05d}.jpg"
         if p.exists() and not only: continue
         t0 = time.time(); hz = m.pose(i / FPS); s.render.filepath = str(B.resolve() / f"tmp{a}.exr"); bpy.ops.render.render(write_still=True)
-        x = look.ink(look.read(s.render.filepath), world.sky(*size, int(np.clip(hz, .02, 2) * size[1]), i / FPS)); x = cap.lay(np.clip(x + g, 0, 255), i / FPS); cv2.imwrite(str(p), x.astype(np.uint8), [1, 95]); print("frame", i, round(time.time() - t0, 1), "s", flush=True)
+        x = look.ink(look.read(s.render.filepath), world.sky(*size, int(np.clip(hz, .02, 2) * size[1]), i / FPS)); x = cap.name(cap.lay(np.clip(x + g, 0, 255), i / FPS)); cv2.imwrite(str(p), x.astype(np.uint8), [1, 95]); print("frame", i, round(time.time() - t0, 1), "s", flush=True)
 
 
 class Font:
@@ -88,6 +88,12 @@ class Captions:
             if part: self.g += self.share(part)
     @staticmethod
     def share(p): n = -(-len(p) // 4); q = [round(i * len(p) / n) for i in range(n + 1)]; return [p[x:y] for x, y in zip(q, q[1:])]
+    def name(self, x):
+        """The channel's name, upright along the left edge (the right side belongs to the app's buttons)."""
+        from PIL import Image, ImageDraw, ImageFont
+        if not hasattr(self, "nm"):
+            f = ImageFont.truetype(str(HERE / "fonts/poppins-700.ttf"), int(38 * self.k)); w = int(f.getlength("GetYr_ece") + 44 * self.k); h = int(62 * self.k); im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(38, 32, 74, 165)); d.text((w / 2, h / 2), "GetYr_ece", font=f, fill=(255, 255, 255, 240), anchor="mm"); a = np.asarray(im.rotate(90, expand=True)).astype(np.float32); self.nm = (a[..., 2::-1], a[..., 3:] / 255)
+        c, al = self.nm; y0, x0 = int(self.size[1] * .665) - c.shape[0] // 2, int(26 * self.k); q = x[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]; q[:] = q * (1 - al) + c * al; return x
     def lay(self, x, t):
         from PIL import Image, ImageDraw, ImageFont, ImageFilter
         for i, g in enumerate(self.g):
