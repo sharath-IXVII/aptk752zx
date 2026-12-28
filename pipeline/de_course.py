@@ -156,7 +156,7 @@ def reels():
         if s.get("ig") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("ig_tries", 0) >= 5 or left <= 0: continue
         left -= 1
         try:
-            f = fetch(*place(key, s)); f = social._ig_ready(f)
+            f = fetch(*place(key, s)); f = social._ig_ready(f, 178)
             with social._PublicLink(f) as url: s["ig"] = social._instagram(url, caption(s))
             print("Instagram Reel posted:", key)
         except Exception as exc:  # noqa: BLE001 - tried again on the next run

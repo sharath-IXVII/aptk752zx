@@ -128,15 +128,20 @@ def _delete_release(tag: str) -> None:
                     "--yes", "--cleanup-tag"], capture_output=True, text=True)
 
 
-def _ig_ready(src: Path) -> Path:
-    """Re-encode to exactly what Instagram Reels accepts: H.264 + AAC 48 kHz, 30 fps, 1080x1920."""
+def _ig_ready(src: Path, cap: float = 89) -> Path:
+    """Re-encode to exactly what Instagram Reels accepts: H.264 + AAC 48 kHz, 30 fps, 1080x1920.
+    Longer than cap seconds: played a little faster instead of losing its ending."""
     dst = src.with_name("reel_ig.mp4")
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)], check=True, capture_output=True, text=True).stdout)
+    k = max(1.0, (dur + .1) / cap)
+    if k > 1.25: raise RuntimeError(f"{dur:.0f} s is too long for a Reel of {cap:.0f} s")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf",
+                    f"setpts=PTS/{k:.5f},"
                     "scale=1080:1920:force_original_aspect_ratio=decrease,"
                     "pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p",
                     "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-crf", "21", "-g", "60", "-bf", "2", "-maxrate", "8M", "-bufsize", "16M",
                     "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
-                    "-movflags", "+faststart", "-t", "89", str(dst)], check=True)
+                    "-movflags", "+faststart", "-af", f"atempo={k:.5f}", "-t", str(cap), str(dst)], check=True)
     return dst
 
 
