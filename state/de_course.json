@@ -80,6 +80,22 @@
    "publish": "2026-12-28T18:00:00+05:30",
    "uploaded": "2026-12-27T13:33:13.693448+05:30",
    "key": "4099bec64bca3fed"
+  },
+  "de11_components_and_operations": {
+   "id": "eio0r2BvEsY",
+   "n": 11,
+   "title": "Parts of a Digital System and Their 9 Operations: What Is Inside a Lift | Digital Electronics 11",
+   "publish": "2026-12-29T11:00:00+05:30",
+   "uploaded": "2026-12-28T13:32:16.204128+05:30",
+   "key": "9852f4c4210d0fcc"
+  },
+  "de12_advantages_and_limits": {
+   "id": "8Mh8xN5bKVM",
+   "n": 12,
+   "title": "Advantages and Limitations of Digital Systems: How Voyager 1 Was Repaired With Bits | Digital Electr",
+   "publish": "2026-12-29T18:00:00+05:30",
+   "uploaded": "2026-12-28T13:32:32.969724+05:30",
+   "key": "fbb11be67c2b60df"
   }
  },
  "shorts": {
@@ -221,7 +237,10 @@
    "title": "Octal to Hex: Only the Groups Change #shorts",
    "desc": "Open into bits, make new groups of four.",
    "publish": "2026-12-28T13:30:00+05:30",
-   "uploaded": "2026-12-27T13:33:26.364229+05:30"
+   "uploaded": "2026-12-27T13:33:26.364229+05:30",
+   "ig": "18150481156737392",
+   "fb_vid": "1572592388253696",
+   "fb": "1572592388253696"
   },
   "de09s_step": {
    "id": "lIWy7bUSu8c",
@@ -238,6 +257,30 @@
    "desc": "1 ms is zero degrees, 2 ms is 180 degrees. Only the width counts.",
    "publish": "2026-12-29T08:30:00+05:30",
    "uploaded": "2026-12-27T13:33:32.392275+05:30"
+  },
+  "de11s_card": {
+   "id": "SSa4AFjSVSw",
+   "ep": "de11_components_and_operations",
+   "title": "Your Bank Card Is a Computer Without a Battery #shorts",
+   "desc": "Processor, memory and a secret key, under a small gold square.",
+   "publish": "2026-12-29T13:30:00+05:30",
+   "uploaded": "2026-12-28T13:32:48.045276+05:30"
+  },
+  "de12s_secret": {
+   "id": "Gs3R5-YYiIk",
+   "ep": "de12_advantages_and_limits",
+   "title": "Crack This Secret Message #shorts",
+   "desc": "Every letter is a number. Take three away.",
+   "publish": "2026-12-29T20:30:00+05:30",
+   "uploaded": "2026-12-28T13:32:51.850013+05:30"
+  },
+  "de02s_byte": {
+   "id": "_olMxtCQPJc",
+   "ep": "de02_binary_to_decimal",
+   "title": "Read Any Byte: Binary to Decimal With Weights #shorts",
+   "desc": "Weights from the right, take only the ones, and add.",
+   "publish": "2026-12-30T08:30:00+05:30",
+   "uploaded": "2026-12-28T13:32:55.174430+05:30"
   }
  },
  "gate": {
@@ -264,6 +307,14 @@
    "publish": "2026-12-28T20:00:00+05:30",
    "uploaded": "2026-12-27T13:33:22.954886+05:30",
    "key": "0101b55fbc6d940a"
+  },
+  "gq004_224_in_base5": {
+   "id": "CNS7H0Aczmk",
+   "n": 4,
+   "title": "GATE 2024 Solved: Which Numbers Equal 224 in Base 5? | GATE Digital Q4",
+   "publish": "2026-12-29T20:00:00+05:30",
+   "uploaded": "2026-12-28T13:32:43.528045+05:30",
+   "key": "a93ec2a8dc2518e8"
   }
  },
  "gate_shorts": {
@@ -293,6 +344,14 @@
    "desc": "First count, then pack again.",
    "publish": "2026-12-29T16:00:00+05:30",
    "uploaded": "2026-12-27T13:33:35.272522+05:30"
+  },
+  "gq004s_faces": {
+   "id": "eOZom087_lc",
+   "ep": "gq004_224_in_base5",
+   "title": "One Number with Four Faces #shorts",
+   "desc": "Change everything into decimal, then compare.",
+   "publish": "2026-12-30T16:00:00+05:30",
+   "uploaded": "2026-12-28T13:32:59.304734+05:30"
   }
  }
 }
