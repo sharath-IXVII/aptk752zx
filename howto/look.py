@@ -138,13 +138,15 @@ def read(path):
                 idx=next(v for k, v in ch.items() if ".IndexOB." in k or "Object Index" in k).astype(np.float32), emit=g(pick("Emit", "Emission"), "RGB"), a=next(v for k, v in ch.items() if k.endswith("Combined.A")).astype(np.float32))
 
 
-def ink(L, sky, haze=(.86, .58, .62), far=(30, 420), line=1.0):
+def ink(L, sky, haze=(.86, .58, .62), far=(30, 420), line=1.0, day=0):
     """Layers -> painted picture (float BGR 0..255). sky: BGR float image of the same size."""
     import cv2
     a = np.clip(L["a"], 0, 1)[..., None]; col = L["col"] / np.maximum(a, 1e-3); z = np.where(L["z"] > 1e5, 1e4, L["z"]); s = L["sun"] / np.maximum(a[..., 0], 1e-3)
     step = lambda x, lo, hi: (lambda q: q * q * (3 - 2 * q))(np.clip((x - lo) / (hi - lo), 0, 1))
-    lit = .62 * step(s, .10, .20) + .38 * step(s, .52, .66); shade = np.array([.66, .58, .95], np.float32); up = (.5 + .5 * L["nor"][..., 2:3])
-    x = col * (shade * (.62 + .30 * up) * (1 - lit[..., None]) + np.array([1.24, 1.04, .86], np.float32) * lit[..., None]) + L["emit"] / np.maximum(a, 1e-3)
+    mix = lambda sun, noon, night: np.array(sun, np.float32) * (1 - abs(day)) + np.array(noon if day > 0 else night, np.float32) * abs(day)   # day: 0 sunset, 1 noon, -1 night
+    haze = mix(haze, (.70, .86, .95), (.16, .17, .36)); warm = mix((1.24, 1.04, .86), (1.22, 1.17, 1.06), (.34, .38, .70))
+    lit = .62 * step(s, .10, .20) + .38 * step(s, .52, .66); shade = mix((.66, .58, .95), (.70, .74, .98), (.24, .24, .52)); up = (.5 + .5 * L["nor"][..., 2:3])
+    x = col * (shade * (.62 + .30 * up) * (1 - lit[..., None]) + warm * lit[..., None]) + L["emit"] / np.maximum(a, 1e-3)
     f = step(z, *far)[..., None] * .72; x = x * (1 - f) + np.array(haze, np.float32) ** 2.2 * f
     hh, ww = z.shape; c = 11 * hh / 1920   # fine print dots, only where it is shady and near
     if c > 4: yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32); u, v = (xx + yy) / c * .7071, (xx - yy) / c * .7071; d = np.hypot(u - np.round(u), v - np.round(v)); dot = step(.33 - d, 0, .10) * (1 - lit) * (1 - step(z, 14, 26)) * (L["emit"].sum(-1) < .05); x = x * (1 - .20 * dot[..., None])

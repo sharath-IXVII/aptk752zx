@@ -60,13 +60,21 @@ def build(seed=3, rail=False):
     return land
 
 
-def sky(w, h, horizon, t=0):
-    """Sunset: violet at the top, orange at the hills, a big low sun, first stars and long thin clouds (BGR float)."""
+def sky(w, h, horizon, t=0, day=0, sun=.70):
+    """Sunset: violet at the top, orange at the hills, a big low sun, first stars and long thin clouds (BGR float). day: 1 = noon, -1 = night with a moon."""
     import cv2
+    if day:
+        a = sky(w, h, horizon, t, 0, sun); k = w / 1080; y = np.clip(np.arange(h, dtype=np.float32) / max(1, horizon), 0, 1); cs = np.array([(64, 142, 206), (124, 194, 226), (232, 240, 222)] if day > 0 else [(13, 14, 40), (30, 30, 74), (66, 58, 118)], np.float32)[:, ::-1]
+        f = np.stack([np.interp(y, [0, .6, 1], cs[:, i]) for i in range(3)], -1).astype(np.float32)[:, None].repeat(w, 1); r = np.random.default_rng(9)
+        if day > 0: c = (int(w * sun), int(horizon - 300 * k - day * 30 * k)); cv2.circle(f, c, int(150 * k), (150, 236, 250), -1, cv2.LINE_AA); cv2.circle(f, c, int(105 * k), (120, 226, 255), -1, cv2.LINE_AA)
+        else:
+            for i in range(120): cv2.circle(f, (int(r.random() * w), int(r.random() * horizon * .9)), max(1, int(r.uniform(1, 3.4) * k)), (235, 225, 220), -1, cv2.LINE_AA)
+            c = (int(w * .24), int(horizon - 430 * k + (1 + day) * 330 * k)); cv2.circle(f, c, int(80 * k), (214, 240, 250), -1, cv2.LINE_AA); [cv2.circle(f, (c[0] + int(x * k), c[1] + int(q * k)), int(s * k), (188, 214, 228), -1, cv2.LINE_AA) for x, q, s in ((-24, -18, 17), (22, 10, 22), (-12, 32, 11))]
+        return a * (1 - abs(day)) + f * abs(day)
     y = np.clip(np.arange(h, dtype=np.float32) / max(1, horizon), 0, 1); st = np.array([0, .38, .68, .88, 1]); cs = np.array([(48, 34, 88), (112, 58, 138), (222, 100, 122), (255, 156, 104), (255, 208, 138)], np.float32)[:, ::-1]
     f = np.stack([np.interp(y, st, cs[:, i]) for i in range(3)], -1).astype(np.float32)[:, None].repeat(w, 1); r = np.random.default_rng(4); k = w / 1080
     for i in range(70): x0, y0 = r.random() * w, r.random() ** 1.6 * horizon * .55; a = .5 + .5 * math.sin(t * 2 + i); cv2.circle(f, (int(x0), int(y0)), max(1, int(r.uniform(1, 3) * k)), tuple(float(q) for q in np.array([235, 225, 255]) * (.65 + .35 * a)), -1, cv2.LINE_AA)
-    cx, cy, R = int(w * .70), int(horizon - 300 * k), int(120 * k); m = np.zeros((h, w), np.float32); cv2.circle(m, (cx, cy), R, 1, -1, cv2.LINE_AA); gl = cv2.GaussianBlur(cv2.resize(m, (w // 8, h // 8), interpolation=cv2.INTER_AREA), (0, 0), 16 * k); gl = cv2.resize(gl, (w, h))[..., None]; f = f + gl * np.array([60, 120, 150], np.float32); f = f * (1 - m[..., None]) + np.array([150, 226, 255], np.float32) * m[..., None]
+    cx, cy, R = int(w * sun), int(horizon - 300 * k), int(120 * k); m = np.zeros((h, w), np.float32); cv2.circle(m, (cx, cy), R, 1, -1, cv2.LINE_AA); gl = cv2.GaussianBlur(cv2.resize(m, (w // 8, h // 8), interpolation=cv2.INTER_AREA), (0, 0), 16 * k); gl = cv2.resize(gl, (w, h))[..., None]; f = f + gl * np.array([60, 120, 150], np.float32); f = f * (1 - m[..., None]) + np.array([150, 226, 255], np.float32) * m[..., None]
     m = np.zeros((h, w), np.float32)
     for i in range(9): x0, y0, L = r.random() * w * 1.3 - .15 * w + t * 5 * k, horizon * r.uniform(.25, .9), r.uniform(120, 330) * k; [cv2.ellipse(m, (int(x0 + d * L * .5), int(y0 + d * 9 * k)), (int(L * (1 - .3 * abs(d))), int(r.uniform(7, 15) * k)), 0, 0, 360, 1, -1, cv2.LINE_AA) for d in (-1, 0, 1)]
     m = cv2.GaussianBlur(m, (0, 0), max(.5, 1.2 * k))[..., None] * .60; return f * (1 - m) + np.array([168, 170, 255], np.float32) * m

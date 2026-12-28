@@ -65,7 +65,7 @@ def frames(story, share, size=(W, H), only=None):
         p = B / "f" / f"{i:05d}.jpg"
         if p.exists() and not only: continue
         t0 = time.time(); hz = m.pose(i / FPS); s.render.filepath = str(B.resolve() / f"tmp{a}.exr"); bpy.ops.render.render(write_still=True)
-        x = look.ink(look.read(s.render.filepath), world.sky(*size, int(np.clip(hz, .02, 2) * size[1]), i / FPS)); x = cap.name(cap.lay(np.clip(x + g, 0, 255), i / FPS)); cv2.imwrite(str(p), x.astype(np.uint8), [1, 95]); print("frame", i, round(time.time() - t0, 1), "s", flush=True)
+        x = look.ink(look.read(s.render.filepath), world.sky(*size, int(np.clip(hz, .02, 2) * size[1]), i / FPS, getattr(m, "day", 0), getattr(m, "SUN", .70)), day=getattr(m, "day", 0)); x = cap.name(cap.lay(np.clip(x + g, 0, 255), i / FPS)); cv2.imwrite(str(p), x.astype(np.uint8), [1, 95]); print("frame", i, round(time.time() - t0, 1), "s", flush=True)
 
 
 class Font:
