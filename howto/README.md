@@ -3,3 +3,14 @@ Same way of making as the ENT how-it-works films (`story_KEY.py` lines and sound
 The channel's name GetYr_ECE stands big at the TOP LEFT of every reel (owner, 28 December 2026).
 Owner, 28 December 2026: the electricity film is approved. All topics must be about complete electronics, the subject of the ECE channel.
 Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, te, kn); only electronics topics (digital, analog, parts, circuits). The first film in 4 languages goes to the owner for approval before others are made. Check translations: `check_words.py KEY`, `tools/caps.py`, `tools/full.py`.
+
+## Films
+| key | topic | state |
+|---|---|---|
+| power | where electricity comes from | approved by the owner on 28 December 2026 |
+| why | why we need electronics: a lamp that switches itself on in the dark | rendered 28 December 2026, look at it before it goes into films.json |
+| add | how a computer adds with 0 and 1 (half adder, staircase circuit) | rendered 28 December 2026, look at it before it goes into films.json |
+
+Next: diode as a one-way road, phone charger, capacitor stores charge, how an LED makes light, memory remembers one bit, then topics of the Digital and Analog playlists.
+A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
+`self.day` in a film: 1 noon, 0 sunset, -1 night.
