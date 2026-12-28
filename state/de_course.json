@@ -359,5 +359,47 @@
    "publish": "2026-12-30T16:00:00+05:30",
    "uploaded": "2026-12-28T13:32:59.304734+05:30"
   }
+ },
+ "films": {
+  "power_te": {
+   "id": "XMv3rW07qZ8",
+   "ep": "power",
+   "lang": "te",
+   "title": "కరెంట్ ఎక్కడి నుంచి వస్తుంది?",
+   "desc": "ఒక అయస్కాంతం, ఒక రాగి తీగ. కరెంట్ మొదటి నుంచి ఎలా తయారై మీ ఇంటికి చేరుతుందో చూడండి.",
+   "tags": "#electricity #telugu #electronics #transformer #engineering",
+   "publish": "2026-12-29T08:30:00+05:30",
+   "uploaded": "2026-12-28T23:20:31.659357+05:30"
+  },
+  "power_kn": {
+   "id": "_TRjpBXLZVI",
+   "ep": "power",
+   "lang": "kn",
+   "title": "ಕರೆಂಟ್ ಎಲ್ಲಿಂದ ಬರುತ್ತದೆ?",
+   "desc": "ಒಂದು ಅಯಸ್ಕಾಂತ, ಒಂದು ತಾಮ್ರದ ತಂತಿ. ಕರೆಂಟ್ ಮೊದಲಿನಿಂದ ಹೇಗೆ ತಯಾರಾಗಿ ನಿಮ್ಮ ಮನೆಗೆ ಬರುತ್ತದೆ ನೋಡಿ.",
+   "tags": "#electricity #kannada #electronics #transformer #engineering",
+   "publish": "2026-12-29T10:30:00+05:30",
+   "uploaded": "2026-12-28T23:20:55.451595+05:30"
+  },
+  "power_hi": {
+   "id": "Q0Apxqtqo60",
+   "ep": "power",
+   "lang": "hi",
+   "title": "बिजली कहाँ से आती है?",
+   "desc": "एक चुंबक और ताँबे का एक तार। देखिए, बिजली शुरू से कैसे बनती है और घर तक कैसे पहुँचती है।",
+   "tags": "#electricity #hindi #electronics #transformer #engineering",
+   "publish": "2026-12-29T12:30:00+05:30",
+   "uploaded": "2026-12-28T23:21:17.169991+05:30"
+  },
+  "power_en": {
+   "id": "dzIynGMq9cc",
+   "ep": "power",
+   "lang": "en",
+   "title": "Where does electricity come from?",
+   "desc": "A magnet, a copper wire and a small robot. Watch electricity get made from nothing, and travel to your home.",
+   "tags": "#electricity #electronics #transformer #engineering #shorts",
+   "publish": "2026-12-29T14:30:00+05:30",
+   "uploaded": "2026-12-28T23:21:40.769674+05:30"
+  }
  }
 }
