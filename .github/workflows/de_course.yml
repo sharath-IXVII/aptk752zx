@@ -18,6 +18,8 @@ jobs:
       LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST)
       GATE_TIMES: "20:00"   # one solved GATE question a day (IST)
       GATE_SHORT_TIMES: "16:00"   # one Short of a GATE question a day (IST)
+      SHORTS_PER_RUN_DAY: "0"        # the owner wants the cartoon films instead (27 December 2026): one film a day in 4 languages
+      GATE_SHORTS_PER_RUN_DAY: "0"
       SHORT_TIMES: "08:30,13:30,20:30"   # 3 Shorts a day (IST), the same ones on Instagram
     steps:
       - uses: actions/checkout@v4
@@ -32,6 +34,9 @@ jobs:
       - name: GATE questions
         if: always()
         run: python -m pipeline.de_course gate | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+      - name: Cartoon films
+        if: always()
+        run: python -m pipeline.de_course films | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
       - name: Shorts
         if: always()
         run: python -m pipeline.de_course shorts | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
@@ -67,7 +72,7 @@ jobs:
           W=$(python - <<'E'
           import json, datetime as dt
           s = json.load(open("state/de_course.json")); n = dt.datetime.now(dt.timezone.utc)
-          w = [(dt.datetime.fromisoformat(v["publish"]) - n).total_seconds() for v in [*s["shorts"].values(), *s.get("gate_shorts", {}).values()] if not v.get("ig")]
+          w = [(dt.datetime.fromisoformat(v["publish"]) - n).total_seconds() for v in [*s["shorts"].values(), *s.get("gate_shorts", {}).values(), *s.get("films", {}).values()] if not v.get("ig")]
           w = [x for x in w if x > 0]; print(0 if s.get("hold") or not w or min(w) > 16200 else int(min(w)) + 90)
           E
           )

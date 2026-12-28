@@ -55,8 +55,8 @@ def upload(video: Path, thumbnail: Path | None, meta: dict,
             "description": meta["description"],
             "tags": meta.get("tags", []),
             "categoryId": os.getenv("YT_CATEGORY") or "27",  # 27 = Education, 28 = Science & Tech
-            "defaultLanguage": "en",
-            "defaultAudioLanguage": "en",
+            "defaultLanguage": meta.get("lang", "en"),
+            "defaultAudioLanguage": meta.get("lang", "en"),
         },
         "status": {
             # Scheduled videos must be uploaded as private; YouTube makes them public at publishAt.

@@ -89,11 +89,14 @@ class Captions:
     @staticmethod
     def share(p): n = -(-len(p) // 4); q = [round(i * len(p) / n) for i in range(n + 1)]; return [p[x:y] for x, y in zip(q, q[1:])]
     def name(self, x):
-        """The channel's name, upright along the left edge (the right side belongs to the app's buttons)."""
+        """The channel's name at the top left, big and bright (owner, 28 December 2026), above the captions."""
         from PIL import Image, ImageDraw, ImageFont
         if not hasattr(self, "nm"):
-            f = ImageFont.truetype(str(HERE / "fonts/poppins-700.ttf"), int(38 * self.k)); w = int(f.getlength("GetYr_ECE") + 44 * self.k); h = int(62 * self.k); im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(38, 32, 74, 165)); d.text((w / 2, h / 2), "GetYr_ECE", font=f, fill=(255, 255, 255, 240), anchor="mm"); a = np.asarray(im.rotate(90, expand=True)).astype(np.float32); self.nm = (a[..., 2::-1], a[..., 3:] / 255)
-        c, al = self.nm; y0, x0 = int(self.size[1] * .665) - c.shape[0] // 2, int(26 * self.k); q = x[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]; q[:] = q * (1 - al) + c * al; return x
+            q, k = 3, self.k * 3; f = ImageFont.truetype(str(HERE / "fonts/poppins-700.ttf"), int(50 * k)); w = int(f.getlength("GetYr_ECE") + 112 * k); h = int(84 * k); im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im)
+            d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(255, 122, 56, 255)); d.rounded_rectangle((5 * k, 5 * k, w - 1 - 5 * k, h - 1 - 5 * k), h // 2, fill=(30, 25, 62, 255))
+            d.polygon([(a * k, b * k) for a, b in ((50, 14), (28, 46), (42, 46), (36, 70), (60, 36), (46, 36))], fill=(255, 212, 60, 255)); d.text((74 * k, h / 2), "GetYr_ECE", font=f, fill=(255, 255, 255, 255), anchor="lm")
+            a = np.asarray(im.resize((w // q, h // q), Image.LANCZOS)).astype(np.float32); self.nm = a[..., 2::-1], a[..., 3:] / 255
+        c, al = self.nm; y0, x0 = int(100 * self.k), int(44 * self.k); q = x[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]; q[:] = q * (1 - al) + c * al; return x
     def lay(self, x, t):
         from PIL import Image, ImageDraw, ImageFont, ImageFilter
         for i, g in enumerate(self.g):

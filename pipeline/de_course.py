@@ -27,7 +27,7 @@ def fresh():
     """the newest list from GitHub must be the one we work with, else videos are uploaded twice (25 December 2026)"""
     r = subprocess.run("git fetch -q origin main && git show origin/main:state/de_course.json", shell=True, capture_output=True, text=True)
     if r.returncode: print("::error::cannot read the newest list, so nothing is uploaded"); sys.exit(1)
-    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate", "gate_shorts") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old.get(g, {}).get(k, {}).get("ig")) or (v.get("fb") and not old.get(g, {}).get(k, {}).get("fb"))]
+    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate", "gate_shorts", "films") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old.get(g, {}).get(k, {}).get("ig")) or (v.get("fb") and not old.get(g, {}).get(k, {}).get("fb"))]
     if miss: print(f"::error::this run has an old list (without {miss}), so nothing is uploaded"); sys.exit(1)
 
 
@@ -83,7 +83,7 @@ def lessons(kind="lessons", plan_file="publish.json", word="Lesson", per_day="LE
 def gate(): lessons("gate", "publish_gate.json", "GATE question", "GATE_PER_RUN_DAY", 1, "GATE_TIMES", "20:00")  # one solved GATE question a day (approved by the owner on 25 December 2026)
 
 
-def all_shorts(st): return {**st["shorts"], **st.get("gate_shorts", {})}  # the Shorts of the lessons and of the GATE questions (the same objects as in st)
+def all_shorts(st): return {**st["shorts"], **st.get("gate_shorts", {}), **st.get("films", {})}  # the Shorts of the lessons and of the GATE questions (the same objects as in st)
 
 
 def next_short(st, times, lib, mine="shorts", of="lessons"):
@@ -117,6 +117,36 @@ def shorts(mine="shorts", of="lessons", per_day="SHORTS_PER_RUN_DAY", n_day=3, t
 def gate_shorts(): shorts("gate_shorts", "gate", "GATE_SHORTS_PER_RUN_DAY", 1, "GATE_SHORT_TIMES", "16:00", "The question solved step by step")  # one Short of a GATE question a day (asked for by the owner on 25 December 2026)
 
 
+FILM_TIMES = {"te": "08:30", "kn": "10:30", "hi": "12:30", "en": "14:30"}   # one cartoon film a day, every language at its own time (IST)
+
+
+def films():
+    """The cartoon films (howto/): one film a day in four languages, approved by the owner on 28 December 2026. howto/films.json = the checked films in their order."""
+    import importlib; from pipeline import youtube_upload as yt
+    st = load(); mine = st.setdefault("films", {}); sys.path.insert(0, "howto"); room = int(os.getenv("FILMS_PER_RUN_DAY") or 8) - today(mine)
+    for key in json.loads(Path("howto/films.json").read_text()):
+        meta = importlib.import_module(f"words_{key}").META
+        for lang in FILM_TIMES:
+            k = f"{key}_{lang}"
+            if k in mine: continue
+            if room <= 0: print("enough films uploaded today"); return
+            video = fetch(f"film-{key}", f"{lang}.mp4")
+            if not video or not 20 < seconds(video) <= 178: print(f"::error::film {k} is missing or has a wrong length"); sys.exit(1)
+            title, desc, tags = meta[lang]; own = slot(FILM_TIMES[lang], max((v["publish"] for v in mine.values() if v["lang"] == lang), default=None))
+            day = max((v["publish"][:10] for v in mine.values() if v["ep"] == key), default=""); own = max(own, dt.datetime.fromisoformat(f"{day}T{FILM_TIMES[lang]}:00+05:30")) if day else own   # all languages on one day, if it can still be done
+            os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, None, {"title": title[:100], "description": f"{desc}\n\n{tags}", "tags": [q.strip("#") for q in tags.split()], "lang": lang}, publish_at=own); room -= 1
+            mine[k] = {"id": vid, "ep": key, "lang": lang, "title": title, "desc": desc, "tags": tags, "publish": own.isoformat(), "uploaded": dt.datetime.now(IST).isoformat()}; save(st)
+            print(f"Film {k} https://youtu.be/{vid} public at {own:%d %b %H:%M} IST: {title}"); video.unlink()
+
+
+def place(key, s): return (f"film-{s['ep']}", f"{s['lang']}.mp4") if "lang" in s else (f"shorts-{s['ep']}", key + ".mp4")   # where the finished video is
+
+
+def caption(s):
+    if "lang" in s: return f"{s['title']}\n\n{s['desc']}\n\n{s['tags']} #getyr_ece #reels"
+    return f"{s['title'].replace('#shorts', '').strip()}\n\n{s['desc']}\n\nThe full lesson is on our YouTube channel: GetYr ECE\n\n#digitalelectronics #electronics #ece #engineering #reels"
+
+
 def reels():
     from pipeline import social
     if not social._enabled(): print("::error::no Instagram secrets"); sys.exit(1)
@@ -126,8 +156,8 @@ def reels():
         if s.get("ig") or dt.datetime.fromisoformat(s["publish"]) > now or s.get("ig_tries", 0) >= 5 or left <= 0: continue
         left -= 1
         try:
-            f = fetch(f"shorts-{s['ep']}", key + ".mp4"); f = social._ig_ready(f)
-            with social._PublicLink(f) as url: s["ig"] = social._instagram(url, f"{s['title'].replace('#shorts', '').strip()}\n\n{s['desc']}\n\nThe full lesson is on our YouTube channel: GetYr ECE\n\n#digitalelectronics #electronics #ece #engineering #reels")
+            f = fetch(*place(key, s)); f = social._ig_ready(f)
+            with social._PublicLink(f) as url: s["ig"] = social._instagram(url, caption(s))
             print("Instagram Reel posted:", key)
         except Exception as exc:  # noqa: BLE001 - tried again on the next run
             s["ig_tries"] = s.get("ig_tries", 0) + 1; print(f"::warning::Reel {key} failed (try {s['ig_tries']}): {exc}")
@@ -157,11 +187,11 @@ def facebook():
         try:
             if s.get("fb_vid") and fb_state(s["fb_vid"], key)[0] != "error": s["fb"] = s["fb_vid"]; save(st); continue  # the last run ended too early, but the Reel is there: never post twice
             from pipeline import social
-            f = social._ig_ready(fetch(f"shorts-{s['ep']}", name + ".mp4")); data = f.read_bytes()
+            f = social._ig_ready(fetch(*place(name, s))); data = f.read_bytes()
             a = ok(httpx.post(G, timeout=60, data={"upload_phase": "start", "access_token": key}), "start")
             ok(httpx.post(a["upload_url"], timeout=600, content=data, headers={"Authorization": f"OAuth {key}", "offset": "0", "file_size": str(len(data))}), "upload")
             s["fb_vid"] = a["video_id"]; save(st)
-            text = f"{s['title'].replace('#shorts', '').strip()}\n\n{s['desc']}\n\nThe full lesson is on our YouTube channel: GetYr ECE\n\n#digitalelectronics #electronics #ece #engineering #reels"
+            text = caption(s)
             ok(httpx.post(G, timeout=60, data={"upload_phase": "finish", "video_id": a["video_id"], "video_state": "PUBLISHED", "title": s["title"].replace("#shorts", "").strip(), "description": text, "access_token": key}), "publish")
             for _ in range(40):
                 w, note = fb_state(a["video_id"], key)
@@ -176,11 +206,11 @@ def facebook():
 
 def report():
     st = load()
-    for k in ("lessons", "shorts", "gate", "gate_shorts"):
+    for k in ("lessons", "shorts", "gate", "gate_shorts", "films"):
         for v in sorted(st.get(k, {}).values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
 
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
     if sys.argv[1] != "report": fresh()
-    {"lessons": lessons, "gate": gate, "shorts": shorts, "gate_shorts": gate_shorts, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
+    {"lessons": lessons, "gate": gate, "shorts": shorts, "gate_shorts": gate_shorts, "films": films, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()

@@ -1,4 +1,5 @@
 # ECE Reels (cartoon films)
 Same way of making as the ENT how-it-works films (`story_KEY.py` lines and sounds, `KEY.py` the moving model, `words_KEY.py` translations), but with a look of its own: the little robot, a river town at sunset, print dots in the shade, glowing lamps, caption cards. Sample first; the rest only after the owner approves. Render: workflow `ece_reel.yml` in sharath11yr/gptk755blend (story, lang) -> branch `reel-preview-KEY` there.
-The channel's name GetYr_ECE stands at the left side of every reel (owner, 27 December 2026).
-Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, te, kn); only electronics topics (digital, analog, parts, circuits). GetYr_ECE at the left side. The first film in 4 languages goes to the owner for approval before others are made. Check translations: `check_words.py KEY`, `tools/caps.py`, `tools/full.py`.
+The channel's name GetYr_ECE stands big at the TOP LEFT of every reel (owner, 28 December 2026).
+Owner, 28 December 2026: the electricity film is approved. All topics must be about complete electronics, the subject of the ECE channel.
+Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, te, kn); only electronics topics (digital, analog, parts, circuits). The first film in 4 languages goes to the owner for approval before others are made. Check translations: `check_words.py KEY`, `tools/caps.py`, `tools/full.py`.
