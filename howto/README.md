@@ -7,10 +7,11 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 ## Films
 | key | topic | state |
 |---|---|---|
-| power | where electricity comes from | approved by the owner on 28 December 2026 |
-| why | why we need electronics: a lamp that switches itself on in the dark | rendered 28 December 2026, look at it before it goes into films.json |
-| add | how a computer adds with 0 and 1 (half adder, staircase circuit) | rendered 28 December 2026, look at it before it goes into films.json |
+| power | where electricity comes from | approved by the owner, public 29 December 2026 |
+| why | why we need electronics: a lamp that switches itself on in the dark | checked, in films.json since 30 December 2026 |
+| add | how a computer adds with 0 and 1 (half adder, staircase circuit) | checked, in films.json since 30 December 2026 |
+| diode | the diode as a one-way road: silicon, electrons, holes, the wall, a charger bridge | rendering since 30 December 2026, look at it before it goes into films.json |
 
-Next: diode as a one-way road, phone charger, capacitor stores charge, how an LED makes light, memory remembers one bit, then topics of the Digital and Analog playlists.
+Next: phone charger, capacitor stores charge, how an LED makes light, memory remembers one bit, then topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
 `self.day` in a film: 1 noon, 0 sunset, -1 night.
