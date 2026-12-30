@@ -10,7 +10,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | power | where electricity comes from | approved by the owner, public 29 December 2026 |
 | why | why we need electronics: a lamp that switches itself on in the dark | checked, in films.json since 30 December 2026 |
 | add | how a computer adds with 0 and 1 (half adder, staircase circuit) | checked, in films.json since 30 December 2026 |
-| diode | the diode as a one-way road: silicon, electrons, holes, the wall, a charger bridge | rendering since 30 December 2026, look at it before it goes into films.json |
+| diode | the diode as a one-way road: silicon, electrons, holes, the wall, a charger bridge | checked, in films.json since 30 December 2026 |
 | charger | the phone charger: two coils, a fast switch, a chip that watches | rendering since 30 December 2026, look at it before it goes into films.json |
 | capacitor | a bucket for electricity: two plates that never touch, waiting electrons, foils rolled into a can, camera flash | rendering since 30 December 2026, look at it before it goes into films.json |
 
