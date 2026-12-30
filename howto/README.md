@@ -2,7 +2,7 @@
 Same way of making as the ENT how-it-works films (`story_KEY.py` lines and sounds, `KEY.py` the moving model, `words_KEY.py` translations), but with a look of its own: the little robot, a river town at sunset, print dots in the shade, glowing lamps, caption cards. Sample first; the rest only after the owner approves. Render: workflow `ece_reel.yml` in sharath11yr/gptk755blend (story, lang) -> branch `reel-preview-KEY` there.
 The channel's name GetYr_ECE stands big at the TOP LEFT of every reel (owner, 28 December 2026).
 Owner, 28 December 2026: the electricity film is approved. All topics must be about complete electronics, the subject of the ECE channel.
-Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, te, kn); only electronics topics (digital, analog, parts, circuits). The first film in 4 languages goes to the owner for approval before others are made. Check translations: `check_words.py KEY`, `tools/caps.py`, `tools/full.py`.
+Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, te, kn); only electronics topics (digital, analog, parts, circuits). The first film in 4 languages goes to the owner for approval before others are made. Check translations: `check_words.py KEY`, `tools/glyphs.py` (every letter exists in the fonts), `tools/caps.py`, `tools/full.py`.
 
 ## Films
 | key | topic | state |
@@ -12,7 +12,8 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | add | how a computer adds with 0 and 1 (half adder, staircase circuit) | checked, in films.json since 30 December 2026 |
 | diode | the diode as a one-way road: silicon, electrons, holes, the wall, a charger bridge | rendering since 30 December 2026, look at it before it goes into films.json |
 | charger | the phone charger: two coils, a fast switch, a chip that watches | rendering since 30 December 2026, look at it before it goes into films.json |
+| capacitor | a bucket for electricity: two plates that never touch, waiting electrons, foils rolled into a can, camera flash | rendering since 30 December 2026, look at it before it goes into films.json |
 
-Next: capacitor stores charge, how an LED makes light, memory remembers one bit, then topics of the Digital and Analog playlists.
+Next: how an LED makes light, memory remembers one bit, then topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
 `self.day` in a film: 1 noon, 0 sunset, -1 night.
