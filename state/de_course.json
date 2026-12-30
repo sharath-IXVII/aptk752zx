@@ -112,6 +112,22 @@
    "publish": "2026-12-30T18:00:00+05:30",
    "uploaded": "2026-12-29T13:32:34.473739+05:30",
    "key": "c972518691bea6c6"
+  },
+  "de15_octal_arithmetic": {
+   "id": "0bkWMhjwLFE",
+   "n": 15,
+   "title": "Octal Arithmetic Made Easy: Add, Subtract, Multiply, Divide | Digital Electronics 15",
+   "publish": "2026-12-31T11:00:00+05:30",
+   "uploaded": "2026-12-30T17:47:15.945682+05:30",
+   "key": "3832a7b447642c79"
+  },
+  "de16_hexadecimal_arithmetic": {
+   "id": "uqnzztl_omM",
+   "n": 16,
+   "title": "Hexadecimal Arithmetic Made Easy: Add, Subtract, Multiply, Divide | Digital Electronics 16",
+   "publish": "2026-12-31T18:00:00+05:30",
+   "uploaded": "2026-12-30T17:47:28.143768+05:30",
+   "key": "e02e1ae93a3b71ff"
   }
  },
  "shorts": {
@@ -354,6 +370,14 @@
    "publish": "2026-12-30T20:00:00+05:30",
    "uploaded": "2026-12-29T13:32:50.209242+05:30",
    "key": "56e8ea81dbdab6df"
+  },
+  "gq006_unknown_base": {
+   "id": "GrgtJBMivWY",
+   "n": 6,
+   "title": "GATE 2014 Solved: Find the Base, 312 / 20 = 13.1 | GATE Digital Q6",
+   "publish": "2026-12-31T20:00:00+05:30",
+   "uploaded": "2026-12-30T17:47:37.729912+05:30",
+   "key": "0280bcf17ad70f12"
   }
  },
  "gate_shorts": {
@@ -396,7 +420,10 @@
    "title": "One Number with Four Faces #shorts",
    "desc": "Change everything into decimal, then compare.",
    "publish": "2026-12-30T16:00:00+05:30",
-   "uploaded": "2026-12-28T13:32:59.304734+05:30"
+   "uploaded": "2026-12-28T13:32:59.304734+05:30",
+   "ig": "18109775294534449",
+   "fb_vid": "1496903278504289",
+   "fb": "1496903278504289"
   }
  },
  "films": {
