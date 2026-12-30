@@ -69,11 +69,19 @@ def frames(story, share, size=(W, H), only=None):
 
 
 class Font:
-    """The script's own letters, with punctuation from the Latin font (the Indian fonts have none)."""
+    """The script's own letters, with punctuation from the Latin font (the Indian fonts have none, not even a hyphen inside a word)."""
     def __init__(self, own, latin): self.f, self.p = own, latin
-    def split(self, w): c = w.rstrip(".,?!:;-"); return c, w[len(c):]
-    def getlength(self, s): return sum(self.f.getlength(c) + self.p.getlength(p) for c, p in map(self.split, s.split(" "))) + self.f.getlength(" ") * s.count(" ")
-    def text(self, d, xy, w, **k): c, p = self.split(w); d.text(xy, c, font=self.f, **k); p and d.text((xy[0] + self.f.getlength(c), xy[1]), p, font=self.p, **k)
+    def runs(self, w):
+        """(text, font, start) of each piece of a word"""
+        x, out = 0, []
+        for q in re.findall(r"[.,?!:;-]+|[^.,?!:;-]+", w):
+            p = q[0] in ".,?!:;-"; f = self.p if p else self.f
+            if p and out and LANG == "kn" and q[0] in ",;": x += self.p.size * .1   # letters hang below the line there
+            out.append((q, f, x)); x += f.getlength(q)
+        return out, x
+    def getlength(self, s): return sum(self.runs(w)[1] for w in s.split(" ")) + self.f.getlength(" ") * s.count(" ")
+    def text(self, d, xy, w, **k):
+        for q, f, x in self.runs(w)[0]: d.text((xy[0] + x, xy[1]), q, font=f, **k)
 
 
 class Captions:
