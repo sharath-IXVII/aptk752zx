@@ -1,13 +1,17 @@
-name: STM32 course - make public
-# The owner said yes: makes only the video in state/stm32_course_v3.json public, after checking it is fully processed.
+name: Full courses - make public
+# Only after the owner's yes: makes the one video of the chosen state file public, after checking it is fully processed.
+run-name: make public ${{ inputs.course }}
 on:
   workflow_dispatch:
+    inputs:
+      course: {type: choice, required: true, options: [stm32_course_v3, kicad_course, esp32_course_v2]}
 permissions: {contents: read}
 jobs:
   public:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
+      COURSE: "${{ inputs.course }}"
       YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
       YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
       YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
@@ -18,10 +22,10 @@ jobs:
       - run: |
           pip install -q python-dotenv google-api-python-client google-auth httpx
           python - <<'P'
-          import json
+          import json, os
           from pathlib import Path
           from pipeline import youtube_upload as yt
-          s = json.loads(Path("state/stm32_course_v3.json").read_text()); y = yt._client()
+          s = json.loads(Path(f"state/{os.environ['COURSE']}.json").read_text()); y = yt._client()
           def get():
               return y.videos().list(part="snippet,status,contentDetails,processingDetails", id=s["id"]).execute()["items"][0]
           def show(v):
