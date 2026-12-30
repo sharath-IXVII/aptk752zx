@@ -478,6 +478,86 @@
    "ig": "18159597061535021",
    "fb_vid": "1304550279117845",
    "fb": "1304550279117845"
+  },
+  "why_te": {
+   "id": "yhD9KD9zCZo",
+   "ep": "why",
+   "lang": "te",
+   "title": "ఎలక్ట్రానిక్స్ ఎందుకు కావాలి?",
+   "desc": "ఒక బ్యాటరీ, ఒక ల్యాంప్, వెలుతురు సెన్సార్, ఒక ట్రాన్సిస్టర్: చీకటి పడగానే ల్యాంప్ తనంతట తానే వెలుగుతుంది.",
+   "tags": "#electronics #telugu #transistor #sensor #engineering",
+   "publish": "2026-12-31T08:30:00+05:30",
+   "uploaded": "2026-12-30T20:56:32.770277+05:30"
+  },
+  "why_kn": {
+   "id": "FWgvTroT5eM",
+   "ep": "why",
+   "lang": "kn",
+   "title": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಯಾಕೆ ಬೇಕು?",
+   "desc": "ಒಂದು ಬ್ಯಾಟರಿ, ಒಂದು ಲ್ಯಾಂಪ್, ಬೆಳಕಿನ ಸೆನ್ಸಾರ್, ಒಂದು ಟ್ರಾನ್ಸಿಸ್ಟರ್: ಕತ್ತಲಾದ ತಕ್ಷಣ ಲ್ಯಾಂಪ್ ತನ್ನಷ್ಟಕ್ಕೆ ತಾನೇ ಹೊತ್ತಿಕೊಳ್ಳುತ್ತೆ.",
+   "tags": "#electronics #kannada #transistor #sensor #engineering",
+   "publish": "2026-12-31T10:30:00+05:30",
+   "uploaded": "2026-12-30T20:56:40.277315+05:30"
+  },
+  "why_hi": {
+   "id": "o5de7kR-ua0",
+   "ep": "why",
+   "lang": "hi",
+   "title": "इलेक्ट्रॉनिक्स की ज़रूरत क्यों है?",
+   "desc": "एक बैटरी, एक लैंप, रोशनी का सेंसर और एक ट्रांज़िस्टर: अँधेरा होते ही लैंप अपने आप जल उठता है।",
+   "tags": "#electronics #hindi #transistor #sensor #engineering",
+   "publish": "2026-12-31T12:30:00+05:30",
+   "uploaded": "2026-12-30T20:56:47.232745+05:30"
+  },
+  "why_en": {
+   "id": "bJDlxvT696Y",
+   "ep": "why",
+   "lang": "en",
+   "title": "Why do we need electronics?",
+   "desc": "A battery, a lamp, a light sensor and one transistor: a lamp that switches itself on when it gets dark. Electricity does the work, electronics decides when.",
+   "tags": "#electronics #transistor #sensor #engineering #shorts",
+   "publish": "2026-12-31T14:30:00+05:30",
+   "uploaded": "2026-12-30T20:56:52.488526+05:30"
+  },
+  "add_te": {
+   "id": "Srs-aEveIGI",
+   "ep": "add",
+   "lang": "te",
+   "title": "కంప్యూటర్ ఎలా కూడుతుంది?",
+   "desc": "రెండు ల్యాంపులు, రెండు స్విచ్‌లు, మెట్ల దగ్గరి లైట్ ట్రిక్: ఇదే హాఫ్ యాడర్. ఇలాంటి నాలుగు బాక్సులు 5 + 3 కూడతాయి.",
+   "tags": "#digitalelectronics #telugu #binary #halfadder #computer",
+   "publish": "2027-01-01T08:30:00+05:30",
+   "uploaded": "2026-12-30T20:56:58.135762+05:30"
+  },
+  "add_kn": {
+   "id": "n9s7drR9mFU",
+   "ep": "add",
+   "lang": "kn",
+   "title": "ಕಂಪ್ಯೂಟರ್ ಹೇಗೆ ಕೂಡಿಸುತ್ತೆ?",
+   "desc": "ಎರಡು ಲ್ಯಾಂಪ್, ಎರಡು ಸ್ವಿಚ್, ಮೆಟ್ಟಿಲಿನ ಲೈಟ್ ಟ್ರಿಕ್: ಇದೇ ಹಾಫ್ ಆ್ಯಡರ್. ಇಂಥ ನಾಲ್ಕು ಬಾಕ್ಸ್‌ಗಳು 5 + 3 ಕೂಡಿಸುತ್ತವೆ.",
+   "tags": "#digitalelectronics #kannada #binary #halfadder #computer",
+   "publish": "2027-01-01T10:30:00+05:30",
+   "uploaded": "2026-12-30T20:57:04.650251+05:30"
+  },
+  "add_hi": {
+   "id": "RuMXK4P5IXU",
+   "ep": "add",
+   "lang": "hi",
+   "title": "कंप्यूटर जोड़ता कैसे है?",
+   "desc": "दो लैंप, दो स्विच और सीढ़ी वाली लाइट की ट्रिक: यही है हाफ़ ऐडर। ऐसे चार डिब्बे मिलकर 5 + 3 जोड़ते हैं।",
+   "tags": "#digitalelectronics #hindi #binary #halfadder #computer",
+   "publish": "2027-01-01T12:30:00+05:30",
+   "uploaded": "2026-12-30T20:57:09.980566+05:30"
+  },
+  "add_en": {
+   "id": "aie7u3KPuA0",
+   "ep": "add",
+   "lang": "en",
+   "title": "How does a computer add?",
+   "desc": "Two lamps, two switches and the trick of the staircase light: that is a half adder. Four boxes side by side add 5 + 3.",
+   "tags": "#digitalelectronics #binary #halfadder #computer #shorts",
+   "publish": "2027-01-01T14:30:00+05:30",
+   "uploaded": "2026-12-30T20:57:14.717444+05:30"
   }
  }
 }
