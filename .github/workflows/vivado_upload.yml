@@ -22,7 +22,8 @@ jobs:
       - run: |
           test ! -f state/vivado_course.json || { echo "already uploaded"; cat state/vivado_course.json; exit 1; }
           pip install -q python-dotenv google-api-python-client google-auth httpx
-          gh release download vivado-course -R sharath11yr/gptk753c -p vivado_full.mp4 -p chapters.txt
+          gh release download vivado-course -R sharath11yr/gptk753c -p 'vivado_full.mp4.part*' -p vivado_full.sha256 -p chapters.txt
+          cat vivado_full.mp4.part* > vivado_full.mp4; rm vivado_full.mp4.part*; sha256sum -c vivado_full.sha256
           for f in info.json thumb.jpg; do gh api "repos/sharath11yr/gptk755blend/contents/studio/explainer/episodes/vivado/$f?ref=stm32-course" -H "Accept: application/vnd.github.raw" > $f; done
           python - <<'P' | tee -a $GITHUB_STEP_SUMMARY
           import json
