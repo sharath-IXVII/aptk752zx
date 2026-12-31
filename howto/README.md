@@ -19,6 +19,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | touch | how a touch screen feels a finger: two strips with glass between them, electrons, the finger pulls some away, a chip counts, a grid of strips, swipe, glove, phone | checked, in films.json since 31 December 2026 |
 | radio | how a radio finds its station: electrons swing between a capacitor and a coil, a real swing with pushes at the right moment, an antenna with three stations, the same rhythm wins, the knob, diode, amplifier, speaker | checked, in films.json since 1 January 2027 |
 | quiet | headphones that make silence: a speaker shakes the air, a second one does the opposite, a noisy bus, a microphone outside, an amplifier turns the wave upside down, noise + mirror = nothing, a clap gets through, music stays | built 1 January 2027, being rendered |
+| fan | the fan regulator: a fan and two wires, a resistor wastes the rest as heat, a capacitor gives everything back, small and bigger capacitor, plain wire, the knob picks one, the wall at home | built 1 January 2027, being rendered |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
