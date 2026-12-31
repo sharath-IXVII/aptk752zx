@@ -378,6 +378,14 @@
    "publish": "2026-12-31T20:00:00+05:30",
    "uploaded": "2026-12-30T17:47:37.729912+05:30",
    "key": "0280bcf17ad70f12"
+  },
+  "gq007_two_unknowns": {
+   "id": "uW2lFD1Kv9g",
+   "n": 7,
+   "title": "GATE 2014 Solved: 123 in Base 5 = x8 in Base y | GATE Digital Q7",
+   "publish": "2027-01-01T20:00:00+05:30",
+   "uploaded": "2026-12-31T14:33:06.517978+05:30",
+   "key": "8113ad5b32a56b07"
   }
  },
  "gate_shorts": {
@@ -526,7 +534,10 @@
    "desc": "A battery, a lamp, a light sensor and one transistor: a lamp that switches itself on when it gets dark. Electricity does the work, electronics decides when.",
    "tags": "#electronics #transistor #sensor #engineering #shorts",
    "publish": "2026-12-31T14:30:00+05:30",
-   "uploaded": "2026-12-30T20:56:52.488526+05:30"
+   "uploaded": "2026-12-30T20:56:52.488526+05:30",
+   "ig": "18049563194654358",
+   "fb_vid": "1579165994034370",
+   "fb": "1579165994034370"
   },
   "add_te": {
    "id": "Srs-aEveIGI",
@@ -567,6 +578,104 @@
    "tags": "#digitalelectronics #binary #halfadder #computer #shorts",
    "publish": "2027-01-01T14:30:00+05:30",
    "uploaded": "2026-12-30T20:57:14.717444+05:30"
+  },
+  "diode_te": {
+   "id": "VWmfPFzTlV8",
+   "ep": "diode",
+   "lang": "te",
+   "title": "డయోడ్ ఎలా పనిచేస్తుంది?",
+   "desc": "రెండు సిలికాన్ ముక్కలు, మధ్యలో ఒక ఖాళీ గోడ: కరెంట్ కోసం వన్-వే రోడ్డు. ఛార్జర్‌లో ఇలాంటివి నాలుగు ఉంటాయి.",
+   "tags": "#electronics #telugu #diode #semiconductor #engineering",
+   "publish": "2027-01-02T08:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:14.403687+05:30"
+  },
+  "diode_kn": {
+   "id": "jsmGK9XRJ4A",
+   "ep": "diode",
+   "lang": "kn",
+   "title": "ಡಯೋಡ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ?",
+   "desc": "ಎರಡು ಸಿಲಿಕಾನ್ ತುಂಡು, ಮಧ್ಯದಲ್ಲಿ ಒಂದು ಖಾಲಿ ಗೋಡೆ: ಕರೆಂಟ್‌ಗೆ ವನ್-ವೇ ರಸ್ತೆ. ಚಾರ್ಜರ್‌ನಲ್ಲಿ ಇಂಥವು ನಾಲ್ಕು ಇರುತ್ತವೆ.",
+   "tags": "#electronics #kannada #diode #semiconductor #engineering",
+   "publish": "2027-01-02T10:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:21.405319+05:30"
+  },
+  "diode_hi": {
+   "id": "iUiz_5meVG8",
+   "ep": "diode",
+   "lang": "hi",
+   "title": "डायोड कैसे काम करता है?",
+   "desc": "सिलिकॉन के दो टुकड़े और बीच में एक खाली दीवार: बिजली के लिए वन-वे सड़क। चार्जर में ऐसे चार डायोड होते हैं।",
+   "tags": "#electronics #hindi #diode #semiconductor #engineering",
+   "publish": "2027-01-02T12:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:27.322430+05:30"
+  },
+  "diode_en": {
+   "id": "Z54rV9oUCXw",
+   "ep": "diode",
+   "lang": "en",
+   "title": "How does a diode work?",
+   "desc": "Two pieces of silicon and an empty wall between them: a one-way road for electricity. It saves your radio, and four of them sit in a charger.",
+   "tags": "#electronics #diode #semiconductor #engineering #shorts",
+   "publish": "2027-01-02T14:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:33.267115+05:30"
+  },
+  "charger_te": {
+   "id": "1CY7lP6fq-g",
+   "ep": "charger",
+   "lang": "te",
+   "title": "ఫోన్ ఛార్జర్ ఎలా పనిచేస్తుంది?",
+   "desc": "సాకెట్‌లో 230 వోల్టులు, ఫోన్‌కి కావలసింది 5. రెండు కాయిల్స్, సెకనుకి లక్ష సార్లు పనిచేసే స్విచ్, గమనించే ఒక చిప్.",
+   "tags": "#electronics #telugu #charger #transformer #engineering",
+   "publish": "2027-01-03T08:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:39.232745+05:30"
+  },
+  "charger_kn": {
+   "id": "47cVdjCW62Q",
+   "ep": "charger",
+   "lang": "kn",
+   "title": "ಫೋನ್ ಚಾರ್ಜರ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ?",
+   "desc": "ಸಾಕೆಟ್‌ನಲ್ಲಿ 230 ವೋಲ್ಟ್, ಫೋನ್‌ಗೆ ಬೇಕಾಗಿರೋದು 5. ಎರಡು ಕಾಯಿಲ್, ಸೆಕೆಂಡಿಗೆ ಲಕ್ಷ ಸಲ ಕತ್ತರಿಸೋ ಸ್ವಿಚ್, ಗಮನಿಸೋ ಒಂದು ಚಿಪ್.",
+   "tags": "#electronics #kannada #charger #transformer #engineering",
+   "publish": "2027-01-03T10:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:45.065139+05:30"
+  },
+  "charger_hi": {
+   "id": "moDT6TJlBhI",
+   "ep": "charger",
+   "lang": "hi",
+   "title": "फ़ोन का चार्जर कैसे काम करता है?",
+   "desc": "सॉकेट में 230 वोल्ट, फ़ोन को चाहिए 5। दो कॉइल, एक सेकंड में एक लाख बार काटने वाला स्विच, और नज़र रखने वाली एक चिप।",
+   "tags": "#electronics #hindi #charger #transformer #engineering",
+   "publish": "2027-01-03T12:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:51.714260+05:30"
+  },
+  "charger_en": {
+   "id": "agurreN-a7Q",
+   "ep": "charger",
+   "lang": "en",
+   "title": "How does a phone charger work?",
+   "desc": "The socket pushes with 230 volts, your phone wants 5. Two coils, a tiny switch that chops 100,000 times a second, and a chip that watches.",
+   "tags": "#electronics #charger #transformer #engineering #shorts",
+   "publish": "2027-01-03T14:30:00+05:30",
+   "uploaded": "2026-12-31T14:33:57.338262+05:30"
+  }
+ },
+ "analog": {
+  "an01_voltage_and_current": {
+   "id": "GeTQJTFPpVA",
+   "n": 1,
+   "title": "Voltage and Current Explained in 3D: What Really Happens in a Circuit | Analog Electronics 1",
+   "publish": "2027-01-01T11:00:00+05:30",
+   "uploaded": "2026-12-31T14:32:26.374094+05:30",
+   "key": "c65a4b1dbe4eb76f"
+  },
+  "an02_inside_the_resistor": {
+   "id": "Oc8x8_Pxc6I",
+   "n": 2,
+   "title": "Inside a Resistor in 3D: What Resistance Really Is | Analog Electronics 2",
+   "publish": "2027-01-01T18:00:00+05:30",
+   "uploaded": "2026-12-31T14:32:56.859740+05:30",
+   "key": "5f463f91376e6bd5"
   }
  }
 }
