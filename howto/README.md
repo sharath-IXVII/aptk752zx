@@ -17,7 +17,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | memory | how a circuit remembers one bit: a push button forgets, a coil pulls a switch that feeds the coil itself, a second button cuts the wire; two parts in a chip hold each other, eight bits = the letter A | checked, in films.json since 31 December 2026 |
 | amp | how a whisper gets loud: microphone (skin, coil, magnet), a current too weak for the speaker, a tap in a river, the transistor, the same wave a hundred times bigger | checked, in films.json since 31 December 2026 |
 | touch | how a touch screen feels a finger: two strips with glass between them, electrons, the finger pulls some away, a chip counts, a grid of strips, swipe, glove, phone | checked, in films.json since 31 December 2026 |
-| radio | how a radio finds its station: electrons swing between a capacitor and a coil, a real swing with pushes at the right moment, an antenna with three stations, the same rhythm wins, the knob, diode, amplifier, speaker | built 31 December 2026, being rendered |
+| radio | how a radio finds its station: electrons swing between a capacitor and a coil, a real swing with pushes at the right moment, an antenna with three stations, the same rhythm wins, the knob, diode, amplifier, speaker | en, hi, te checked 31 December 2026; kn still rendering, check it (run 52991443222), then into films.json |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
