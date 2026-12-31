@@ -13,7 +13,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | diode | the diode as a one-way road: silicon, electrons, holes, the wall, a charger bridge | checked, in films.json since 30 December 2026 |
 | charger | the phone charger: two coils, a fast switch, a chip that watches | checked, in films.json since 30 December 2026 |
 | capacitor | a bucket for electricity: two plates that never touch, waiting electrons, foils rolled into a can, camera flash | checked, in films.json since 30 December 2026 |
-| led | how an LED makes light: a bulb wastes nine parts of ten, an electron falls into a hole and flashes, the height of the fall gives the colour, blue with yellow powder = white | rendering since 30 December 2026 |
+| led | how an LED makes light: a bulb wastes nine parts of ten, an electron falls into a hole and flashes, the height of the fall gives the colour, blue with yellow powder = white | checked, in films.json since 31 December 2026 |
 
 Next: memory remembers one bit, then topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
