@@ -22,7 +22,7 @@ def sounds(tl):
     def tick(): t = e.T(.06); return .55 * e.bp(e.noise(.06), 1200, 5000) * np.exp(-t * 80)
     def note(f): t = e.T(.5); return .22 * (np.sin(2 * np.pi * f * t) + .4 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
     return [(w("come", "remember") - .5, tick(), 1.2), (w("come", "remember") - .4, e.ding(), .8), (w("start") - .1, e.whoosh(.5), .8), (w("start", "lamp") - .2, e.pop(), 1), (w("start", "button") - .2, e.clank(), .8), (w("start", "press") - .05, tick(), 1.3), (w("start", "press"), note(880), .9), (w("start", "go") - .05, tick(), 1.1), (w("start", "forgets") - .1, e.sweep(400, 160, .5, 4) * .35, .9),
-            (w("mag") - .1, e.whoosh(.4), .7), (w("mag", "coil") - .2, e.pop(), 1), (w("mag", "flows") - .3, tick(), 1.2), (w("mag", "magnet") - .1, e.hum(.8) if hasattr(e, "hum") else note(110), .8), (w("mag", "pulls"), e.clank(), 1),
+            (w("mag") - .1, e.whoosh(.4), .7), (w("mag", "coil") - .2, e.pop(), 1), (w("mag", "flows") - .3, tick(), 1.2), (w("mag", "magnet") - .1, e.hum(.8, 90, 130), .8), (w("mag", "pulls"), e.clank(), 1),
             (w("hold", "feeds") - .2, e.pop(), 1), (w("hold", "press") - .05, tick(), 1.3), (w("hold", "press") + .08, e.clank(), .9), (w("hold", "press"), note(880), .9), (w("hold", "go") - .05, tick(), 1.1), (w("hold", "stays") - .1, note(1175), 1), (w("hold", "remembers") - .1, e.ding(), 1.1),
             (w("off", "second") - .25, e.pop(), 1), (w("off", "cuts") - .05, tick(), 1.3), (w("off", "lets"), e.clank(), 1), (w("off", "stays") - .1, note(440), .9),
             (w("bit", "one") - .3, tick(), 1.2), (w("bit", "one") - .1, note(1046), 1), (w("bit", "zero") - .3, tick(), 1.2), (w("bit", "zero") - .1, note(523), 1), (w("bit", "bit") - .1, e.ding(), .9),

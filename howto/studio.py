@@ -30,7 +30,7 @@ def voice(story, fake):
         out.append(dict(id=i, t0=t, text=text, words=[(w, round(t + s, 3), round(t + e, 3), *k) for (w, s, e), k in zip(ws, keys)])); bits.append((t, a)); t += len(a) / sound.SR + gap
     v = np.zeros(int((t + .1) * sound.SR))
     for s, a in bits: k = int(s * sound.SR); v[k:k + len(a)] += a[:len(v) - k]
-    B.mkdir(parents=True, exist_ok=True); sf.write(B / "voice.wav", v, sound.SR); (B / "timeline.json").write_text(json.dumps(dict(lines=out, dur=round(t + .1, 3)), ensure_ascii=False)); print("voice", LANG, round(t, 1), "s")
+    B.mkdir(parents=True, exist_ok=True); sf.write(B / "voice.wav", v, sound.SR); (B / "timeline.json").write_text(json.dumps(dict(lines=out, dur=round(t + .1, 3)), ensure_ascii=False)); print("voice", LANG, round(t, 1), "s"); story.sounds(tl())  # a mistake in the sound list stops the run here, before the frames are drawn
 
 
 TEMPO = {"hi": 1.08, "te": 1.08, "kn": 1.10}   # feeling makes the voice slower; this brings back a lively talking speed
