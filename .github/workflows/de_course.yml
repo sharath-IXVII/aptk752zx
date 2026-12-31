@@ -1,4 +1,4 @@
-name: Digital Electronics - publish
+name: Analog and Digital Electronics - publish
 # Takes finished lessons and Shorts from gptk755blend, schedules them on YouTube, and posts the Shorts to Instagram once they are public.
 # To pause everything: set "hold": true in state/de_course.json.
 on:
@@ -15,7 +15,7 @@ jobs:
       YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
       YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
       YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
-      LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST)
+      LESSON_TIMES: "11:00,18:00"   # 2 lessons a day (IST): first all of Analog, then the rest of Digital
       GATE_TIMES: "20:00"   # one solved GATE question a day (IST)
       GATE_SHORT_TIMES: "16:00"   # one Short of a GATE question a day (IST)
       SHORTS_PER_RUN_DAY: "0"        # the owner wants the cartoon films instead (27 December 2026): one film a day in 4 languages
@@ -30,7 +30,7 @@ jobs:
           pip install -q python-dotenv google-api-python-client google-auth httpx pynacl
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Lessons
-        run: python -m pipeline.de_course lessons | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
+        run: python -m pipeline.de_course course | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}
       - name: GATE questions
         if: always()
         run: python -m pipeline.de_course gate | tee -a $GITHUB_STEP_SUMMARY; exit ${PIPESTATUS[0]}

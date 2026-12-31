@@ -1,6 +1,7 @@
 """Digital Electronics playlist: finished lessons and Shorts of sharath11yr/gptk755blend -> YouTube and Instagram.
 
-  python -m pipeline.de_course lessons    upload the next finished lessons, in playlist order, scheduled at LESSON_TIMES (IST)
+  python -m pipeline.de_course course     upload the next finished lessons at LESSON_TIMES (IST): first the whole Analog playlist, then the rest of Digital
+                                          (the owner swapped them on 31 December 2026: Digital waits after lesson 16 until every Analog lesson is uploaded)
   python -m pipeline.de_course gate       the same for the playlist of solved GATE questions, one a day at GATE_TIMES (IST)
   python -m pipeline.de_course shorts     upload the next finished Shorts of lessons that are already scheduled, at SHORT_TIMES (IST)
   python -m pipeline.de_course reels      post every Short whose YouTube time has passed to Instagram (Instagram cannot schedule)
@@ -27,7 +28,7 @@ def fresh():
     """the newest list from GitHub must be the one we work with, else videos are uploaded twice (25 December 2026)"""
     r = subprocess.run("git fetch -q origin main && git show origin/main:state/de_course.json", shell=True, capture_output=True, text=True)
     if r.returncode: print("::error::cannot read the newest list, so nothing is uploaded"); sys.exit(1)
-    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "shorts", "gate", "gate_shorts", "films") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old.get(g, {}).get(k, {}).get("ig")) or (v.get("fb") and not old.get(g, {}).get(k, {}).get("fb"))]
+    new, old = json.loads(r.stdout), load(); miss = [k for g in ("lessons", "analog", "shorts", "gate", "gate_shorts", "films") for k, v in new.get(g, {}).items() if old.get(g, {}).get(k, {}).get("id") != v["id"] or (v.get("ig") and not old.get(g, {}).get(k, {}).get("ig")) or (v.get("fb") and not old.get(g, {}).get(k, {}).get("fb"))]
     if miss: print(f"::error::this run has an old list (without {miss}), so nothing is uploaded"); sys.exit(1)
 
 
@@ -62,22 +63,31 @@ def today(items) -> int:  # uploads of the current YouTube day (its daily limit 
 def seconds(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout or 0)
 
 
-def lessons(kind="lessons", plan_file="publish.json", word="Lesson", per_day="LESSONS_PER_RUN_DAY", n_day=2, times="LESSON_TIMES", default="11:00,18:00"):
+def lessons(kind="lessons", plan_file="publish.json", word="Lesson", per_day="LESSONS_PER_RUN_DAY", n_day=2, times="LESSON_TIMES", default="11:00,18:00", also=()):
     from pipeline import youtube_upload as yt
     st = load(); mine = st.setdefault(kind, {}); plan = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/{plan_file}", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
+    both = lambda: {**mine, **{k: v for g in also for k, v in st.get(g, {}).items()}}  # playlists that share the same places in the day
     for L in plan:
         ep = L["ep"]
         if ep in mine: continue
         if not L.get("ready"): print(f"{word} {L['n']} is not approved yet: {ep}"); return
-        if today(mine) >= int(os.getenv(per_day) or n_day): print(f"enough {kind} uploaded today"); return
+        if today(both()) >= int(os.getenv(per_day) or n_day): print(f"enough {kind} uploaded today"); return
         f, key = fetch(f"course-{ep}", "info.json"), fetch(f"course-{ep}", "video.key")
         if not f or not key or not json.loads(f.read_text())["key"] == key.read_text().strip() == wanted(ep): print(f"{word} {L['n']} is not finished yet: {ep}"); return  # keep the order
         info = json.loads(f.read_text()); video, thumb = fetch(f"course-{ep}", f"{ep}.mp4"), fetch(f"course-{ep}", "thumb.jpg")
         if abs(seconds(video) - info["seconds"]) > 2: print(f"::error::{ep}: wrong length"); sys.exit(1)
-        when = slot(os.getenv(times) or default, max((v["publish"] for v in mine.values()), default=None))
+        when = slot(os.getenv(times) or default, max((v["publish"] for v in both().values()), default=None))
         os.environ["YT_PRIVACY"] = "public"; vid = yt.upload(video, thumb, info, publish_at=when)
         mine[ep] = {"id": vid, "n": L["n"], "title": info["title"], "publish": when.isoformat(), "uploaded": dt.datetime.now(IST).isoformat(), "key": info["key"]}; save(st)  # first remember it, then the playlist
         yt.add_to_playlist(vid, info["playlist"]); print(f"{word} {L['n']} https://youtu.be/{vid} public at {when:%d %b %H:%M} IST: {info['title']}"); video.unlink()
+
+
+def course():
+    lessons("analog", "publish_analog.json", "Analog lesson", also=("lessons",))
+    plan = json.loads(subprocess.run(["gh", "api", f"repos/{SRC}/contents/studio/explainer/episodes/course/publish_analog.json", "-H", "Accept: application/vnd.github.raw"], check=True, capture_output=True, text=True).stdout)
+    left = [L["ep"] for L in plan if L["ep"] not in load().get("analog", {})]
+    if left or not plan: print(f"Digital waits: {len(left)} Analog lessons are still to come"); return
+    lessons(also=("analog",))
 
 
 def gate(): lessons("gate", "publish_gate.json", "GATE question", "GATE_PER_RUN_DAY", 1, "GATE_TIMES", "20:00")  # one solved GATE question a day (approved by the owner on 25 December 2026)
@@ -206,11 +216,11 @@ def facebook():
 
 def report():
     st = load()
-    for k in ("lessons", "shorts", "gate", "gate_shorts", "films"):
+    for k in ("lessons", "analog", "shorts", "gate", "gate_shorts", "films"):
         for v in sorted(st.get(k, {}).values(), key=lambda v: v["publish"])[-12:]: print(k, v["publish"][:16], "https://youtu.be/" + v["id"], v["title"], "| on Instagram" if v.get("ig") else "", "| on Facebook" if v.get("fb") else "")
 
 
 if __name__ == "__main__":
     if (load().get("hold") or os.getenv("HOLD") == "1") and sys.argv[1] != "report": print("on hold"); sys.exit(0)
     if sys.argv[1] != "report": fresh()
-    {"lessons": lessons, "gate": gate, "shorts": shorts, "gate_shorts": gate_shorts, "films": films, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
+    {"course": course, "gate": gate, "shorts": shorts, "gate_shorts": gate_shorts, "films": films, "reels": reels, "facebook": facebook, "report": report}[sys.argv[1]]()
