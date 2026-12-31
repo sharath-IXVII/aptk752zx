@@ -14,7 +14,8 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | charger | the phone charger: two coils, a fast switch, a chip that watches | checked, in films.json since 30 December 2026 |
 | capacitor | a bucket for electricity: two plates that never touch, waiting electrons, foils rolled into a can, camera flash | checked, in films.json since 30 December 2026 |
 | led | how an LED makes light: a bulb wastes nine parts of ten, an electron falls into a hole and flashes, the height of the fall gives the colour, blue with yellow powder = white | checked, in films.json since 31 December 2026 |
+| memory | how a circuit remembers one bit: a push button forgets, a coil pulls a switch that feeds the coil itself, a second button cuts the wire; two parts in a chip hold each other, eight bits = the letter A | rendering since 31 December 2026 |
 
-Next: memory remembers one bit, then topics of the Digital and Analog playlists.
+Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
 `self.day` in a film: 1 noon, 0 sunset, -1 night.
