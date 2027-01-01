@@ -22,7 +22,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | fan | the fan regulator: a fan and two wires, a resistor wastes the rest as heat, a capacitor gives everything back, small and bigger capacitor, plain wire, the knob picks one, the wall at home | checked, in films.json since 1 January 2027 |
 | pad | charging without a wire: a coil becomes a magnet, a second coil stays dark while it stands still, flips push the electrons, four diodes for the battery, lifted and slid away, a hot key, the message of the phone | checked, in films.json since 1 January 2027 |
 | solar | the solar panel: a slice of silicon in the dark, light kicks electrons loose, guest atoms make a push, home through the wire, thin lines, blue coat, sixty cells, a leaf and its shadow | checked, in films.json since 1 January 2027 |
-| remote | the TV remote: a lamp, a button, a sensor, light that eyes do not see, the sun disturbs, 38 000 blinks a second, pauses as zero and one, three buttons, the bounce from the ceiling | built 1 January 2027, being rendered |
+| remote | the TV remote: a lamp, a button, a sensor, light that eyes do not see, the sun disturbs, 38 000 blinks a second, pauses as zero and one, three buttons, the bounce from the ceiling | checked, in films.json since 1 January 2027 |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
