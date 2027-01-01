@@ -20,7 +20,8 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | radio | how a radio finds its station: electrons swing between a capacitor and a coil, a real swing with pushes at the right moment, an antenna with three stations, the same rhythm wins, the knob, diode, amplifier, speaker | checked, in films.json since 1 January 2027 |
 | quiet | headphones that make silence: a speaker shakes the air, a second one does the opposite, a noisy bus, a microphone outside, an amplifier turns the wave upside down, noise + mirror = nothing, a clap gets through, music stays | checked, in films.json since 1 January 2027 |
 | fan | the fan regulator: a fan and two wires, a resistor wastes the rest as heat, a capacitor gives everything back, small and bigger capacitor, plain wire, the knob picks one, the wall at home | checked, in films.json since 1 January 2027 |
-| pad | charging without a wire: a coil becomes a magnet, a second coil stays dark while it stands still, flips push the electrons, four diodes for the battery, lifted and slid away, a hot key, the message of the phone | built 1 January 2027, being rendered |
+| pad | charging without a wire: a coil becomes a magnet, a second coil stays dark while it stands still, flips push the electrons, four diodes for the battery, lifted and slid away, a hot key, the message of the phone | checked, in films.json since 1 January 2027 |
+| solar | the solar panel: a slice of silicon in the dark, light kicks electrons loose, guest atoms make a push, home through the wire, thin lines, blue coat, sixty cells, a leaf and its shadow | built 1 January 2027, being rendered |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
