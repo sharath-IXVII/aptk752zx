@@ -386,6 +386,14 @@
    "publish": "2027-01-01T20:00:00+05:30",
    "uploaded": "2026-12-31T14:33:06.517978+05:30",
    "key": "8113ad5b32a56b07"
+  },
+  "gq008_fff5": {
+   "id": "3bG79oA-CEI",
+   "n": 8,
+   "title": "GATE 2016 Solved: 1111 1111 1111 0101 in Decimal | GATE Digital Q8",
+   "publish": "2027-01-02T20:00:00+05:30",
+   "uploaded": "2027-01-01T14:32:52.883840+05:30",
+   "key": "458e1b6e747941dc"
   }
  },
  "gate_shorts": {
@@ -586,7 +594,10 @@
    "desc": "Two lamps, two switches and the trick of the staircase light: that is a half adder. Four boxes side by side add 5 + 3.",
    "tags": "#digitalelectronics #binary #halfadder #computer #shorts",
    "publish": "2027-01-01T14:30:00+05:30",
-   "uploaded": "2026-12-30T20:57:14.717444+05:30"
+   "uploaded": "2026-12-30T20:57:14.717444+05:30",
+   "ig": "18668365630013964",
+   "fb_vid": "1750688786632734",
+   "fb": "1750688786632734"
   },
   "diode_te": {
    "id": "VWmfPFzTlV8",
@@ -667,6 +678,86 @@
    "tags": "#electronics #charger #transformer #engineering #shorts",
    "publish": "2027-01-03T14:30:00+05:30",
    "uploaded": "2026-12-31T14:33:57.338262+05:30"
+  },
+  "capacitor_te": {
+   "id": "wiT9wMGd84M",
+   "ep": "capacitor",
+   "lang": "te",
+   "title": "కెపాసిటర్ ఎలా పనిచేస్తుంది?",
+   "desc": "ఎప్పుడూ తాకని రెండు లోహపు ప్లేట్లు: ఎలక్ట్రాన్‌లు ఒకదాని మీద పోగై ఆగుతాయి, తర్వాత అన్నీ ఒకేసారి పరిగెడతాయి. ఇదే కెమెరా ఫ్లాష్.",
+   "tags": "#electronics #telugu #capacitor #physics #engineering",
+   "publish": "2027-01-04T08:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:02.963737+05:30"
+  },
+  "capacitor_kn": {
+   "id": "vH81I8uYopQ",
+   "ep": "capacitor",
+   "lang": "kn",
+   "title": "ಕೆಪಾಸಿಟರ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ?",
+   "desc": "ಎಂದೂ ತಾಗದ ಎರಡು ಲೋಹದ ಪ್ಲೇಟ್: ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳು ಒಂದರ ಮೇಲೆ ಸೇರಿ ಕಾಯುತ್ತವೆ, ಆಮೇಲೆ ಎಲ್ಲವೂ ಒಟ್ಟಿಗೆ ಓಡುತ್ತವೆ. ಇದೇ ಕ್ಯಾಮೆರಾ ಫ್ಲ್ಯಾಶ್.",
+   "tags": "#electronics #kannada #capacitor #physics #engineering",
+   "publish": "2027-01-04T10:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:11.010221+05:30"
+  },
+  "capacitor_hi": {
+   "id": "adlxXXJvipc",
+   "ep": "capacitor",
+   "lang": "hi",
+   "title": "कैपेसिटर कैसे काम करता है?",
+   "desc": "धातु की दो प्लेट जो कभी छूती नहीं: इलेक्ट्रॉन एक पर जमा होकर रुके रहते हैं, फिर सब एक साथ दौड़ पड़ते हैं। यही है कैमरे का फ़्लैश।",
+   "tags": "#electronics #hindi #capacitor #physics #engineering",
+   "publish": "2027-01-04T12:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:18.657201+05:30"
+  },
+  "capacitor_en": {
+   "id": "bqUrVZAXuGU",
+   "ep": "capacitor",
+   "lang": "en",
+   "title": "How does a capacitor work?",
+   "desc": "Two metal plates that never touch: electrons pile up on one of them and wait. Then they all rush out at once. That is the flash in a camera.",
+   "tags": "#electronics #capacitor #physics #engineering #shorts",
+   "publish": "2027-01-04T14:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:26.232177+05:30"
+  },
+  "led_te": {
+   "id": "cJo-WpuMv60",
+   "ep": "led",
+   "lang": "te",
+   "title": "ఎల్ఈడీ వెలుతురు ఎలా ఇస్తుంది?",
+   "desc": "వేడి తీగ లేదు: ఎలక్ట్రాన్ ఒక హోల్‌లో పడి వెలుగు మెరుపు ఇస్తుంది. ఎంత ఎత్తు నుంచి పడుతుందో దాన్ని బట్టి రంగు.",
+   "tags": "#electronics #telugu #led #semiconductor #physics",
+   "publish": "2027-01-05T08:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:35.420941+05:30"
+  },
+  "led_kn": {
+   "id": "zjV8Y8ZbgBE",
+   "ep": "led",
+   "lang": "kn",
+   "title": "ಎಲ್ಇಡಿ ಬೆಳಕು ಹೇಗೆ ಕೊಡುತ್ತೆ?",
+   "desc": "ಬಿಸಿ ತಂತಿ ಇಲ್ಲ: ಎಲೆಕ್ಟ್ರಾನ್ ಒಂದು ಹೋಲ್‌ಗೆ ಬಿದ್ದು ಬೆಳಕಿನ ಮಿಂಚು ಕೊಡುತ್ತೆ. ಎಷ್ಟು ಎತ್ತರದಿಂದ ಬೀಳುತ್ತೆ ಅನ್ನೋದರಿಂದ ಬಣ್ಣ.",
+   "tags": "#electronics #kannada #led #semiconductor #physics",
+   "publish": "2027-01-05T10:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:45.231974+05:30"
+  },
+  "led_hi": {
+   "id": "ejIc9qNWG5k",
+   "ep": "led",
+   "lang": "hi",
+   "title": "एलईडी रोशनी कैसे बनाती है?",
+   "desc": "कोई गरम तार नहीं: इलेक्ट्रॉन एक होल में गिरता है और रोशनी फेंकता है। कितना गिरता है, उसी से रंग बनता है।",
+   "tags": "#electronics #hindi #led #semiconductor #physics",
+   "publish": "2027-01-05T12:30:00+05:30",
+   "uploaded": "2027-01-01T14:33:53.183856+05:30"
+  },
+  "led_en": {
+   "id": "NFTnveWdSP8",
+   "ep": "led",
+   "lang": "en",
+   "title": "How does an LED make light?",
+   "desc": "No hot wire: an electron falls into a hole and throws out a flash of light. How far it falls decides the colour.",
+   "tags": "#electronics #led #semiconductor #physics #shorts",
+   "publish": "2027-01-05T14:30:00+05:30",
+   "uploaded": "2027-01-01T14:34:00.012794+05:30"
   }
  },
  "analog": {
@@ -685,6 +776,22 @@
    "publish": "2027-01-01T18:00:00+05:30",
    "uploaded": "2026-12-31T14:32:56.859740+05:30",
    "key": "5f463f91376e6bd5"
+  },
+  "an03_ohms_law": {
+   "id": "KQYxdfQSHEE",
+   "n": 3,
+   "title": "Ohm's Law Explained in 3D, Without Learning It by Heart | Analog Electronics 3",
+   "publish": "2027-01-02T11:00:00+05:30",
+   "uploaded": "2027-01-01T14:32:31.263203+05:30",
+   "key": "3a2bd74dcf26a8da"
+  },
+  "an04_power_and_heat": {
+   "id": "-XACPbTwb8g",
+   "n": 4,
+   "title": "Electric Power Explained in 3D: Why Resistors Burn | Analog Electronics 4",
+   "publish": "2027-01-02T18:00:00+05:30",
+   "uploaded": "2027-01-01T14:32:41.347725+05:30",
+   "key": "8020856c75a28689"
   }
  }
 }
