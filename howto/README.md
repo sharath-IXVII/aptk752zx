@@ -24,6 +24,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | solar | the solar panel: a slice of silicon in the dark, light kicks electrons loose, guest atoms make a push, home through the wire, thin lines, blue coat, sixty cells, a leaf and its shadow | checked, in films.json since 1 January 2027 |
 | remote | the TV remote: a lamp, a button, a sensor, light that eyes do not see, the sun disturbs, 38 000 blinks a second, pauses as zero and one, three buttons, the bounce from the ceiling | checked, in films.json since 1 January 2027 |
 | stove | the induction stove: a magnet under an iron pan, the magnet spins, electrons run in circles and bump into atoms, a coil instead of the magnet, a clay pot, a copper pan, the glass plate, the chip that misses the pan | drawing, not yet in films.json |
+| backup | the internet in a power cut: an adapter and a router, the battery changed by hand, both at once (hot), two diodes, the higher voltage wins, the charger chip, the laptop | drawing, not yet in films.json |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
