@@ -4,7 +4,7 @@ run-name: make public ${{ inputs.course }}
 on:
   workflow_dispatch:
     inputs:
-      course: {type: choice, required: true, options: [stm32_course_v3, kicad_course, esp32_course_v2]}
+      course: {type: choice, required: true, options: [stm32_course_v3, kicad_course, esp32_course_v2, power_course]}
 permissions: {contents: read}
 jobs:
   public:
