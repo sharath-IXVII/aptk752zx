@@ -27,3 +27,8 @@ while True:
     for p in r["items"]: print("|".join(["P", p["id"], p["status"]["privacyStatus"], str(p["contentDetails"]["itemCount"]), p["snippet"]["title"] if p["status"]["privacyStatus"] == "public" else "[not public]"]))
     page = r.get("nextPageToken")
     if not page: break
+# the newest public comments: only the text, without names
+try:
+    for c in yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=yt.channels().list(part="id", mine=True).execute()["items"][0]["id"], order="time", maxResults=40, textFormat="plainText").execute()["items"]:
+        s = c["snippet"]["topLevelComment"]["snippet"]; print("|".join(["C", s.get("videoId", "-"), s["publishedAt"][:10], str(s["likeCount"]), str(c["snippet"]["totalReplyCount"]), s["textDisplay"].replace("\n", " ")[:300]]))
+except Exception as e: print("C|cannot read comments:", type(e).__name__, str(getattr(e, "reason", ""))[:120])
