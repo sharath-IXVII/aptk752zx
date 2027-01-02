@@ -394,6 +394,14 @@
    "publish": "2027-01-02T20:00:00+05:30",
    "uploaded": "2027-01-01T14:32:52.883840+05:30",
    "key": "458e1b6e747941dc"
+  },
+  "gq009_minus_28": {
+   "id": "W-iG9yHqOGY",
+   "n": 9,
+   "title": "GATE 2019 Solved: Write -28 in 16-bit 2's Complement | GATE Digital Q9",
+   "publish": "2027-01-03T20:00:00+05:30",
+   "uploaded": "2027-01-02T14:33:13.131320+05:30",
+   "key": "999baf91dc8b8488"
   }
  },
  "gate_shorts": {
@@ -646,7 +654,10 @@
    "desc": "Two pieces of silicon and an empty wall between them: a one-way road for electricity. It saves your radio, and four of them sit in a charger.",
    "tags": "#electronics #diode #semiconductor #engineering #shorts",
    "publish": "2027-01-02T14:30:00+05:30",
-   "uploaded": "2026-12-31T14:33:33.267115+05:30"
+   "uploaded": "2026-12-31T14:33:33.267115+05:30",
+   "ig": "18119886803131854",
+   "fb_vid": "1083551701464202",
+   "fb": "1083551701464202"
   },
   "charger_te": {
    "id": "1CY7lP6fq-g",
@@ -767,6 +778,86 @@
    "tags": "#electronics #led #semiconductor #physics #shorts",
    "publish": "2027-01-05T14:30:00+05:30",
    "uploaded": "2027-01-01T14:34:00.012794+05:30"
+  },
+  "memory_te": {
+   "id": "mzmRyOUzgng",
+   "ep": "memory",
+   "lang": "te",
+   "title": "సర్క్యూట్ ఎలా గుర్తుపెట్టుకుంటుంది?",
+   "desc": "ఒకసారి నొక్కి వదిలేస్తే ల్యాంప్ వెలుగుతూనే ఉంటుంది: స్విచ్ తన కాయిల్‌కే కరెంట్ ఇస్తుంది. ఇదే మెమరీలో ఒక బిట్.",
+   "tags": "#electronics #memory #telugu #digitalelectronics #shorts",
+   "publish": "2027-01-06T08:30:00+05:30",
+   "uploaded": "2027-01-02T14:33:24.437176+05:30"
+  },
+  "memory_kn": {
+   "id": "zrl1keaRe0s",
+   "ep": "memory",
+   "lang": "kn",
+   "title": "ಸರ್ಕ್ಯೂಟ್ ಹೇಗೆ ನೆನಪಿಡುತ್ತೆ?",
+   "desc": "ಒಂದು ಸಲ ಒತ್ತಿ ಬಿಟ್ಟರೂ ಲ್ಯಾಂಪ್ ಹೊಳೆಯುತ್ತಲೇ ಇರುತ್ತೆ: ಸ್ವಿಚ್ ತನ್ನ ಕಾಯಿಲ್‌ಗೇ ಕರೆಂಟ್ ಕೊಡುತ್ತೆ. ಇದೇ ಮೆಮೊರಿಯ ಒಂದು ಬಿಟ್.",
+   "tags": "#electronics #memory #kannada #digitalelectronics #shorts",
+   "publish": "2027-01-06T10:30:00+05:30",
+   "uploaded": "2027-01-02T14:33:34.743322+05:30"
+  },
+  "memory_hi": {
+   "id": "HAwtsP2-ZX8",
+   "ep": "memory",
+   "lang": "hi",
+   "title": "सर्किट याद कैसे रखता है?",
+   "desc": "एक बार दबाओ, छोड़ दो, लैंप जलता रहता है: स्विच अपनी ही कॉइल को करंट देता है। यही मेमोरी की एक बिट है।",
+   "tags": "#electronics #memory #hindi #digitalelectronics #shorts",
+   "publish": "2027-01-06T12:30:00+05:30",
+   "uploaded": "2027-01-02T14:33:44.358405+05:30"
+  },
+  "memory_en": {
+   "id": "XSzQPq-P4yw",
+   "ep": "memory",
+   "lang": "en",
+   "title": "How does a circuit remember?",
+   "desc": "Press once, let go, and the lamp stays on: a switch that feeds its own coil. That is one bit of memory.",
+   "tags": "#electronics #memory #relay #digitalelectronics #shorts",
+   "publish": "2027-01-06T14:30:00+05:30",
+   "uploaded": "2027-01-02T14:33:52.532860+05:30"
+  },
+  "amp_te": {
+   "id": "1KmjmTOVcmY",
+   "ep": "amp",
+   "lang": "te",
+   "title": "గుసగుస ఎలా గట్టిగా వినిపిస్తుంది?",
+   "desc": "మైక్ ఒక చిన్న కరెంట్ ఇస్తుంది, ట్రాన్సిస్టర్ దానితో పెద్ద కరెంట్‌ని నడిపిస్తుంది, నది కుళాయి మీద చిన్న చెయ్యిలా.",
+   "tags": "#electronics #telugu #transistor #amplifier #engineering",
+   "publish": "2027-01-07T08:30:00+05:30",
+   "uploaded": "2027-01-02T14:34:05.031693+05:30"
+  },
+  "amp_kn": {
+   "id": "3i2ZNgpyuH0",
+   "ep": "amp",
+   "lang": "kn",
+   "title": "ಪಿಸುಮಾತು ಹೇಗೆ ಜೋರಾಗಿ ಕೇಳಿಸುತ್ತೆ?",
+   "desc": "ಮೈಕ್ ಒಂದು ಚಿಕ್ಕ ಕರೆಂಟ್ ಕೊಡುತ್ತೆ, ಟ್ರಾನ್ಸಿಸ್ಟರ್ ಅದರಿಂದ ದೊಡ್ಡ ಕರೆಂಟ್ ನಡೆಸುತ್ತೆ, ನದಿಯ ನಲ್ಲಿ ಮೇಲೆ ಚಿಕ್ಕ ಕೈ ಇದ್ದ ಹಾಗೆ.",
+   "tags": "#electronics #kannada #transistor #amplifier #engineering",
+   "publish": "2027-01-07T10:30:00+05:30",
+   "uploaded": "2027-01-02T14:34:19.739197+05:30"
+  },
+  "amp_hi": {
+   "id": "jfcGJydBiek",
+   "ep": "amp",
+   "lang": "hi",
+   "title": "फुसफुसाहट इतनी ज़ोर से कैसे सुनाई देती है?",
+   "desc": "माइक एक छोटा सा करंट बनाता है, और ट्रांज़िस्टर उससे बड़े करंट को चलाता है, जैसे नदी के नल पर एक छोटा हाथ।",
+   "tags": "#electronics #hindi #transistor #amplifier #engineering",
+   "publish": "2027-01-07T12:30:00+05:30",
+   "uploaded": "2027-01-02T14:34:32.612821+05:30"
+  },
+  "amp_en": {
+   "id": "UW7PBuMpuBs",
+   "ep": "amp",
+   "lang": "en",
+   "title": "How does a whisper get loud?",
+   "desc": "A microphone makes a tiny current, and a transistor lets it steer a big one, like a small hand on the tap of a river.",
+   "tags": "#electronics #transistor #amplifier #engineering #shorts",
+   "publish": "2027-01-07T14:30:00+05:30",
+   "uploaded": "2027-01-02T14:34:44.622389+05:30"
   }
  },
  "analog": {
@@ -801,6 +892,22 @@
    "publish": "2027-01-02T18:00:00+05:30",
    "uploaded": "2027-01-01T14:32:41.347725+05:30",
    "key": "8020856c75a28689"
+  },
+  "an05_series_and_divider": {
+   "id": "dHPCfUKgctk",
+   "n": 5,
+   "title": "Voltage Divider Explained in 3D: Resistors in Series | Analog Electronics 5",
+   "publish": "2027-01-03T11:00:00+05:30",
+   "uploaded": "2027-01-02T14:32:48.374893+05:30",
+   "key": "233214df7eda690d"
+  },
+  "an06_parallel": {
+   "id": "I_hyB_qOlxU",
+   "n": 6,
+   "title": "Resistors in Parallel and the Current Divider in 3D | Analog Electronics 6",
+   "publish": "2027-01-03T18:00:00+05:30",
+   "uploaded": "2027-01-02T14:33:01.702717+05:30",
+   "key": "81eb88103abced72"
   }
  }
 }
