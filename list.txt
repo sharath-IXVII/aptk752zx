@@ -1,0 +1,336 @@
+CHANNEL {'viewCount': '135527', 'subscriberCount': '1960', 'hiddenSubscriberCount': False, 'videoCount': '293'}
+V|3bG79oA-CEI|public|-|2027-01-02|PT4M23S|2|0|0|-|GATE 2016 Solved: 1111 1111 1111 0101 in Decimal | GATE Digital Q8
+V|-XACPbTwb8g|public|-|2027-01-02|PT6M42S|3|1|0|-|Electric Power Explained in 3D: Why Resistors Burn | Analog Electronics 4
+V|S86y4WgGZVw|public|-|2027-01-02|PT2H7M43S|26|2|0|-|Raspberry Pi 5 Full Course from Zero | Inside Every Chip, Linux, GPIO + 3 Projects | Pi 4B
+V|UW7PBuMpuBs|private|2027-01-07T09:00:00Z|2027-01-02|PT56S|0|0|0|-|[not public]
+V|jfcGJydBiek|private|2027-01-07T07:00:00Z|2027-01-02|PT1M|0|0|0|-|[not public]
+V|3i2ZNgpyuH0|private|2027-01-07T05:00:00Z|2027-01-02|PT1M10S|0|0|0|-|[not public]
+V|1KmjmTOVcmY|private|2027-01-07T03:00:00Z|2027-01-02|PT1M9S|0|0|0|-|[not public]
+V|XSzQPq-P4yw|private|2027-01-06T09:00:00Z|2027-01-02|PT43S|0|0|0|-|[not public]
+V|HAwtsP2-ZX8|private|2027-01-06T07:00:00Z|2027-01-02|PT49S|0|0|0|-|[not public]
+V|zrl1keaRe0s|private|2027-01-06T05:00:00Z|2027-01-02|PT54S|0|0|0|-|[not public]
+V|mzmRyOUzgng|private|2027-01-06T03:00:00Z|2027-01-02|PT56S|0|0|0|-|[not public]
+V|W-iG9yHqOGY|private|2027-01-03T14:30:00Z|2027-01-02|PT3M57S|0|0|0|-|[not public]
+V|I_hyB_qOlxU|private|2027-01-03T12:30:00Z|2027-01-02|PT6M50S|0|0|0|-|[not public] analog
+V|dHPCfUKgctk|private|2027-01-03T05:30:00Z|2027-01-02|PT7M19S|0|0|0|-|[not public] analog
+V|Z54rV9oUCXw|public|-|2027-01-02|PT1M|5|0|0|-|How does a diode work?
+V|iUiz_5meVG8|public|-|2027-01-02|PT1M3S|2|0|0|-|डायोड कैसे काम करता है?
+V|KQYxdfQSHEE|public|-|2027-01-02|PT6M36S|21|0|0|-|Ohm's Law Explained in 3D, Without Learning It by Heart | Analog Electronics 3
+V|jsmGK9XRJ4A|public|-|2027-01-02|PT1M21S|1|0|0|-|ಡಯೋಡ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ?
+V|VWmfPFzTlV8|public|-|2027-01-02|PT1M15S|0|0|0|-|డయోడ్ ఎలా పనిచేస్తుంది?
+V|-XB0LcxBRLo|public|-|2027-01-01|PT1H35M11S|216|16|0|-|RTOS Full Course from Zero | FreeRTOS | Tasks, Scheduler, Queue, Mutex + Project | Easy
+V|uW2lFD1Kv9g|public|-|2027-01-01|PT4M12S|15|1|0|-|GATE 2014 Solved: 123 in Base 5 = x8 in Base y | GATE Digital Q7
+V|Oc8x8_Pxc6I|public|-|2027-01-01|PT8M6S|29|1|0|-|Inside a Resistor : What Resistance Really Is | Analog Electronics 2
+V|eHPrGVE8oL8|public|-|2027-01-01|PT1H52M12S|136|5|0|-|Vivado Full Course from Zero | Every Tool: Simulation, Timing, IP, ILA, Vitis, Tcl | Arty A7 | Easy
+V|NFTnveWdSP8|private|2027-01-05T09:00:00Z|2027-01-01|PT43S|0|0|0|-|[not public]
+V|ejIc9qNWG5k|private|2027-01-05T07:00:00Z|2027-01-01|PT49S|0|0|0|-|[not public]
+V|zjV8Y8ZbgBE|private|2027-01-05T05:00:00Z|2027-01-01|PT59S|0|0|0|-|[not public]
+V|cJo-WpuMv60|private|2027-01-05T03:00:00Z|2027-01-01|PT56S|0|0|0|-|[not public]
+V|bqUrVZAXuGU|private|2027-01-04T09:00:00Z|2027-01-01|PT51S|0|0|0|-|[not public]
+V|adlxXXJvipc|private|2027-01-04T07:00:00Z|2027-01-01|PT53S|0|0|0|-|[not public]
+V|vH81I8uYopQ|private|2027-01-04T05:00:00Z|2027-01-01|PT1M4S|0|0|0|-|[not public]
+V|wiT9wMGd84M|private|2027-01-04T03:00:00Z|2027-01-01|PT1M4S|0|0|0|-|[not public]
+V|aie7u3KPuA0|public|-|2027-01-01|PT56S|11|0|0|-|How does a computer add?
+V|RuMXK4P5IXU|public|-|2027-01-01|PT56S|10|0|0|-|कंप्यूटर जोड़ता कैसे है?
+V|GeTQJTFPpVA|public|-|2027-01-01|PT9M56S|60|1|0|-|Voltage and Current Explained in 3D: What Really Happens in a Circuit | Analog Electronics 1
+V|n9s7drR9mFU|public|-|2027-01-01|PT1M11S|7|1|0|-|ಕಂಪ್ಯೂಟರ್ ಹೇಗೆ ಕೂಡಿಸುತ್ತೆ?
+V|Srs-aEveIGI|public|-|2027-01-01|PT1M7S|12|0|0|-|కంప్యూటర్ ఎలా కూడుతుంది?
+V|96G-9UVbSmw|public|-|2026-12-31|PT2H23M9S|6694|178|6|-|FPGA Full Course from Zero | Arty A7: Every Part, then Inside the Artix-7 Chip | Verilog | Easy 3D
+V|GrgtJBMivWY|public|-|2026-12-31|PT4M27S|16|0|0|-|GATE 2014 Solved: Find the Base, 312 / 20 = 13.1 | GATE Digital Q6
+V|uqnzztl_omM|public|-|2026-12-31|PT9M34S|12|0|0|-|Hexadecimal Arithmetic: Add, Subtract, Multiply, Divide | Digital Electronics 16
+V|agurreN-a7Q|private|2027-01-03T09:00:00Z|2026-12-31|PT56S|0|0|0|-|[not public]
+V|moDT6TJlBhI|private|2027-01-03T07:00:00Z|2026-12-31|PT1M2S|0|0|0|-|[not public]
+V|47cVdjCW62Q|private|2027-01-03T05:00:00Z|2026-12-31|PT1M12S|0|0|0|-|[not public]
+V|1CY7lP6fq-g|private|2027-01-03T03:00:00Z|2026-12-31|PT1M9S|0|0|0|-|[not public]
+V|bJDlxvT696Y|public|-|2026-12-31|PT1M5S|10|0|0|-|Why do we need electronics?
+V|o5de7kR-ua0|public|-|2026-12-31|PT1M9S|1|0|0|-|इलेक्ट्रॉनिक्स की ज़रूरत क्यों है?
+V|0bkWMhjwLFE|public|-|2026-12-31|PT9M15S|25|0|0|-|Octal Arithmetic: Add, Subtract, Multiply, Divide | Digital Electronics 15
+V|FWgvTroT5eM|public|-|2026-12-31|PT1M25S|3|0|0|-|ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಯಾಕೆ ಬೇಕು?
+V|yhD9KD9zCZo|public|-|2026-12-31|PT1M20S|4|0|0|-|ఎలక్ట్రానిక్స్ ఎందుకు కావాలి?
+V|jqauTNxao1s|public|-|2026-12-30|PT1H39M24S|701|11|0|-|ESP32 Full Course | Architecture, Memory, Wi-Fi, FreeRTOS, 4 Projects | Easy 3D
+V|j7X49tfZ3WU|public|-|2026-12-30|PT57M55S|4408|77|0|-|KiCad Full Course from Zero | Design a Real STM32 PCB: Schematic to Factory | Easy 3D
+V|jqauTNxao1s|public|-|2026-12-30|PT1H39M24S|701|11|0|-|ESP32 Full Course | Architecture, Memory, Wi-Fi, FreeRTOS, 4 Projects | Easy 3D
+V|j7X49tfZ3WU|public|-|2026-12-30|PT57M55S|4408|77|0|-|KiCad Full Course from Zero | Design a Real STM32 PCB: Schematic to Factory | Easy 3D
+V|eOZom087_lc|public|-|2026-12-30|PT35S|18|0|0|-|One Number with Four Faces #shorts
+V|Sea1Ch6tytM|public|-|2026-12-30|PT11M15S|14|0|0|-|Binary Addition and Subtraction: Carry, Borrow and a Broken Game | Digital Electronics 13
+V|_olMxtCQPJc|public|-|2026-12-30|PT38S|45|1|0|-|Read Any Byte: Binary to Decimal With Weights #shorts
+V|Gs3R5-YYiIk|public|-|2026-12-29|PT37S|53|0|0|-|Crack This Secret Message #shorts
+V|CNS7H0Aczmk|public|-|2026-12-29|PT4M|14|0|0|-|GATE 2024 Solved: Which Numbers Equal 224 in Base 5? | GATE Digital Q4
+V|8Mh8xN5bKVM|public|-|2026-12-29|PT9M10S|33|2|0|-|Advantages and Limitations of Digital Systems: How Voyager 1 Was Repaired With Bits | Digital Electr
+V|RCw1Xjbf3vE|public|-|2026-12-29|PT29S|96|2|1|-|From Base 4 to Base 5: 2 Small Steps #shorts
+V|dzIynGMq9cc|public|-|2026-12-29|PT1M7S|65|3|0|-|Where does electricity come from?
+V|SSa4AFjSVSw|public|-|2026-12-29|PT40S|17|0|0|-|Your Bank Card Is a Computer Without a Battery #shorts
+V|Q0Apxqtqo60|public|-|2026-12-29|PT1M11S|14|0|0|-|बिजली कहाँ से आती है?
+V|eio0r2BvEsY|public|-|2026-12-29|PT10M45S|17|0|0|-|Parts of a Digital System and Their 9 Operations: What Is Inside a Lift | Digital Electronics 11
+V|_TRjpBXLZVI|public|-|2026-12-29|PT1M27S|13|0|0|-|ಕರೆಂಟ್ ಎಲ್ಲಿಂದ ಬರುತ್ತದೆ?
+V|t3py1vD1A8A|public|-|2026-12-29|PT38S|88|1|0|-|How One Pulse Moves a Servo Motor #shorts
+V|lIWy7bUSu8c|public|-|2026-12-28|PT36S|56|2|0|-|5.7 Volts in 3 Bits #shorts
+V|RdxLaX6ubIA|public|-|2026-12-28|PT4M15S|15|1|0|-|GATE 2023 Solved: 132 in Radix 4 to Radix 5 | GATE Digital Q3
+V|E7X5H4JPl5s|public|-|2026-12-28|PT10M5S|36|4|0|-|Logic Levels and Pulse Waveforms: How One Wire Moves a Robot Arm | Digital Electronics 10
+V|S8ReWCh-vUg|public|-|2026-12-28|PT35S|47|1|0|-|Base 3 to Hexadecimal in 30 Seconds #shorts
+V|mKVTr1N7r-U|public|-|2026-12-28|PT32S|1066|5|0|-|Octal to Hex: Only the Groups Change #shorts
+V|UTRogeO2pVs|public|-|2026-12-28|PT9M51S|48|1|0|-|Analog vs Digital: One Picture Explains Everything | Digital Electronics 9
+V|HoQd68r8mRs|public|-|2026-12-28|PT39S|65|2|0|-|Hex to Decimal in 5 Seconds #shorts
+V|xSsdtORuW-s|public|-|2026-12-27|PT34S|48|1|0|-|Binary to Hex in Your Head #shorts
+V|ZJv57PIYF6Q|public|-|2026-12-27|PT4M26S|16|0|0|-|GATE 2021 Solved: 210 in Base 3 to Hexadecimal | GATE Digital Q2
+V|eRDEy9pxUVM|public|-|2026-12-27|PT2H24M40S|489|11|0|-|STM32 Full Course in 3D: Memory, Clock, Timers, Protocols, PCB and 4 Projects
+V|rELMBQoH3ho|public|-|2026-12-27|PT8M7S|20|0|0|-|Octal to Hexadecimal: Same Bits, New Groups | Digital Electronics 8
+V|niaLmGRESNo|public|-|2026-12-27|PT48S|39|0|0|-|Two Flip-Flops in a Circle: What Comes Next? #shorts
+V|mtxr4qf0lm0|public|-|2026-12-27|PT34S|75|1|0|-|Octal to Decimal Without Any Table #shorts
+V|UbU5woEXjso|public|-|2026-12-27|PT8M22S|20|1|0|-|Hex to Decimal and Decimal to Hex: The Easy Way | Digital Electronics 7
+V|DSR4IYoQYJw|public|-|2026-12-27|PT31S|30|0|0|-|Binary to Octal in 5 Seconds #shorts
+V|fsN5ksIdFJ0|public|-|2026-12-26|PT32S|100|2|0|-|Decimal to Binary: Why We Divide by 2 #shorts
+V|LZO95bVh88k|public|-|2026-12-26|PT5M55S|61|0|0|-|GATE 2017 Solved in 3D: T and D Flip-Flop in a Circle | Cycle by Cycle | GATE Digital Q1
+V|MWfiqKFKrSY|public|-|2026-12-26|PT8M1S|125|2|0|-|Binary to Hexadecimal: Why Every Engineer Uses Hex | Digital Electronics 6
+V|2wJtp7Xv2VA|public|-|2026-12-26|PT41S|58|0|0|-|Binary to Decimal in Your Head #shorts
+V|npGtldtuVmM|public|-|2026-12-26|PT9M13S|31|1|0|-|Octal to Decimal and Decimal to Octal: No Weights to Memorize | Digital Electronics 5
+V|4Sjbs7I6WAM|public|-|2026-12-26|PT35S|37|1|0|-|Why Is There No Digit for Ten? #shorts
+V|2jFoInOsRPk|public|-|2026-12-25|PT37S|27|0|0|-|Which Is Bigger: 1111 or F? #shorts
+V|lrmOly9iAl4|public|-|2026-12-25|PT8M51S|15|0|0|-|Binary to Octal and Octal to Binary: Just Groups of Three | Digital Electronics 4
+V|voCLWdLr_h8|public|-|2026-12-25|PT34S|41|0|0|-|Can 129 Be an Octal Number? #shorts
+V|zXsfwA7-3BU|public|-|2026-12-25|PT9M38S|25|0|0|-|Decimal to Binary: Why We Read the Remainders Upwards | Digital Electronics 3
+V|qozDuY95iwI|public|-|2026-12-25|PT34S|47|0|0|-|Read Any Colour Code Yourself #shorts
+V|d5CYh76ZcX4|public|-|2026-12-24|PT38S|48|0|0|-|10 Is Not Always Ten #shorts
+V|GvOQA3DsKZU|public|-|2026-12-24|PT9M8S|34|0|0|-|Binary to Decimal in 5 Seconds: Double and Add | Digital Electronics 2
+V|M7whGUCzZrU|public|-|2026-12-24|PT40S|54|2|0|-|Why Computers Use Only 0 and 1 #shorts
+V|uY2C9Tsx-AA|public|-|2026-12-24|PT13M46S|116|1|0|-|Number Systems: Decimal, Binary, Octal, Hexadecimal | Digital Electronics 1
+V|SbI-3cNS1QQ|public|-|2026-12-23|PT29S|99|1|0|ece_feed:x_ddr_2400_64|DDR at 2400 MT/s on a 64-bit bus. Peak bandwidth? #shorts
+V|Z7kL8fp8Ipk|public|-|2026-12-22|PT31S|175|3|0|ece_feed:x_imp_8_15|R = 8 Ω in series with X L = 15 Ω. Impedance and phase angle? #shorts
+V|-Hj8Cw89s_Y|public|-|2026-12-22|PT31S|161|4|0|ece_feed:dig_ff_8|SR flip-flop, Q = 0, inputs S=1, R=0. Q after the clock edge? #shorts
+V|SAH0qsY2ESY|public|-|2026-12-21|PT25S|178|5|0|ece_feed:ctl_cl_10_1|Forward gain G = 10, feedback H = 1. Closed-loop gain? #shorts
+V|t4jmzKD7wVE|public|-|2026-12-21|PT34S|108|2|0|ece_feed:com_fm_50000_10000|FM: deviation 50 kHz, audio up to 10 kHz. Bandwidth? #shorts
+V|P2KTKulR6NY|public|-|2026-12-20|PT33S|161|2|0|ece_feed:x_dipole_433000000|Length of a half-wave dipole for 433 MHz? Its input impedance? #shorts
+V|yiujQNuP-hE|public|-|2026-12-20|PT25S|72|2|0|ece_feed:c_gcd_17_5|Euclid's loop with a = 17, b = 5. What prints? #shorts
+V|Ir7y5AmY7Sw|public|-|2026-12-19|PT29S|118|1|0|ece_feed:x_amdahl_0.75_1000|75% of a program runs in parallel on 1000 cores. Speed-up? #shorts
+V|yPtFxvLzLJg|public|-|2026-12-19|PT26S|103|1|0|ece_feed:pow_kwh_1.5_1500|A 1500 W 1.5 ton AC runs 8 h a day for 30 days. How many units? #shorts
+V|RVLU661S7OU|public|-|2026-12-18|PT25S|78|3|0|ece_feed:x_sift_2_4|∫ t² · δ(t − 2) dt =? #shorts
+V|ln7hXzCO9gI|public|-|2026-12-18|PT31S|747|11|0|ece_feed:x_555m_47000_2e-05|555 monostable, R = 47 kΩ, C = 22 µF. Pulse width? #shorts
+V|nS1UCLu0oaU|public|-|2026-12-17|PT44S|232|2|0|-|Voltage-Divider Bias Explained #shorts
+V|mgv64lurH_E|public|-|2026-12-17|PT28S|169|3|0|ece_feed:vlsi_count_NAND4|How many transistors in a static CMOS 4-input NAND gate? #shorts
+V|GRTXVp3TCHs|public|-|2026-12-17|PT29S|133|3|0|ece_feed:ctl_poles_m1pmj2|Closed-loop poles at s = −1 ± j2. Stable? #shorts
+V|hKaELHVxsyI|public|-|2026-12-16|PT31S|11|0|0|ece_feed:vlsi_scale_2|Shrink every dimension and voltage by 2×. What happens to power density? #shorts
+V|L7rICVrQ-4c|public|-|2026-12-16|PT32S|243|3|0|ece_feed:mic_pipe_5_100|5-stage pipeline, 100 instructions, no stalls. Clock cycles? Speed-up? #shorts
+V|WEeyQhSIPec|public|-|2026-12-15|PT29S|106|3|0|ece_feed:pow_pf_500|A motor draws 3 A at 230 V and uses 500 W. Power factor? #shorts
+V|gfNOkYFzC1Y|public|-|2026-12-15|PT33S|65|0|0|ece_feed:mem_chips_1048576_8_262144_4|How many 262144×4 chips make a 1048576×8 memory? #shorts
+V|mM1teAgq79M|public|-|2026-12-14|PT24S|46|1|0|ece_feed:c_char_math|printf("%c", 'A' + 2); Output? #shorts
+V|8DDyamh9sn0|public|-|2026-12-14|PT22S|91|2|0|ece_feed:net_rw_parallel|Why are lights in your house wired in parallel? #shorts
+V|dKBdQzlW2Mc|public|-|2026-12-13|PT34S|182|4|0|ece_feed:dig_net_13|XOR, XOR, then AND. A=1, B=0, C=0. Find Y! #shorts
+V|bicOMAYbrF4|public|-|2026-12-13|PT41S|270|5|0|-|Fixed Bias (Base Bias) Explained #shorts
+V|FldMjRYa6yg|public|-|2026-12-13|PT30S|49|1|0|ece_feed:x_fspl_36000_4000|Free-space path loss at 4 GHz over 36000 km? #shorts
+V|9MrXU5FyqmQ|public|-|2026-12-12|PT26S|71|1|0|ece_feed:em_lambda_3e+08|What is the wavelength of a 300 MHz wave in air? #shorts
+V|tNAEZWC2RZA|public|-|2026-12-12|PT26S|90|2|0|ece_feed:x_zstab_0.99|H(z) = 1 / (1 − 0.99 z⁻¹), causal. Stable? #shorts
+V|hN6ddCc8uOY|public|-|2026-12-11|PT40S|91|1|0|ece_feed:x_555a_4700_4700_1e-06|555 astable: R1 = 4.7 kΩ, R2 = 4.7 kΩ, C = 1 µF. Frequency? #shorts
+V|eE2YBUsN67M|public|-|2026-12-08|PT40S|232|4|0|-|NPN Transistor Explained #shorts
+V|1Dnumy8eM88|private|-|2026-12-06|PT39M|0|0|0|-|[not public] analog
+V|gnrurJK-Vyo|private|-|2026-12-06|PT50M7S|0|0|0|-|[not public] analog
+V|p-6ft9PmVqU|private|-|2026-12-06|PT45M29S|1|0|0|-|[not public] analog
+V|xAEGAwuPPYk|private|-|2026-12-06|PT54M32S|0|0|0|-|[not public] analog
+V|-zb3n2uOXGU|private|-|2026-12-06|PT45M4S|0|0|0|-|[not public] analog
+V|npJ8wkZUyRU|private|-|2026-12-06|PT30M44S|1|0|0|-|[not public] analog
+V|V5n-F_hdBBA|private|-|2026-12-06|PT1H8M32S|0|0|0|-|[not public] analog
+V|DCb7UcSP1pk|private|-|2026-12-06|PT46M53S|0|0|0|-|[not public] analog
+V|04OcwW5m5KE|public|-|2026-12-06|PT42S|231|3|0|-|Schottky Diode Explained #shorts
+V|NUNvlX_u5K4|public|-|2026-12-06|PT1M16S|426|10|0|-|Build a flying drone for $30 in 60 minutes. #shorts
+V|xxYSwFMNRa0|private|-|2026-12-06|PT5H9M19S|0|0|0|-|[not public] analog
+V|KaqmogTfDs4|private|-|2026-12-06|PT19M17S|1|0|0|-|[not public] analog
+V|xIFsgVkycCY|private|-|2026-12-06|PT14M35S|0|0|0|-|[not public] analog
+V|CBINUJ8JHUE|private|-|2026-12-06|PT13M15S|0|0|0|-|[not public] analog
+V|UhZ6EMM7dUk|private|-|2026-12-06|PT20M42S|1|0|0|-|[not public] analog
+V|o4aO9eGQbLM|private|-|2026-12-06|PT14M54S|0|0|0|-|[not public] analog
+V|j27XXpNvxrE|private|-|2026-12-06|PT24M43S|0|0|0|-|[not public] analog
+V|qnyGNS8aLBU|public|-|2026-12-05|PT1M7S|715|12|1|-|Stop wasting time on breadboards—start designing right #shorts
+V|MeW8GESl6bY|public|-|2026-12-05|PT8M24S|101|2|0|notebooklm|The System Design Formula Every ECE Student Needs
+V|ZKFG1KfQfWI|public|-|2026-12-04|PT1M6S|52|1|0|-|Why your AC bill is higher than it should be. #shorts
+V|vFrO0Wc2BKw|public|-|2026-12-04|PT10M44S|70|0|0|notebooklm|Inverter AC vs Normal AC: The 50% Energy Savings Secret
+V|1M7T1hmSa7w|public|-|2026-12-03|PT1M12S|299|7|1|-|Your circuits fail, not your components. #shorts
+V|2_W_CKueP2E|public|-|2026-12-03|PT5M21S|299|3|0|notebooklm|60% of Projects Fail: The One Wiring Mistake Beginners Make
+V|z9MAJhhAbkY|public|-|2026-12-02|PT1M12S|267|7|0|-|Stop guessing - master the invisible gatekeeper #shorts
+V|xUA9S2nCxsQ|public|-|2026-12-02|PT5M51S|216|5|0|notebooklm|Transistor Game: How NPN & PNP Actually Work (The Invisible Gatekeeper)
+V|qq1kTd0a0H0|public|-|2026-12-01|PT1M14S|56|1|0|-|How 1s and 0s build your phone #shorts
+V|q2_XnMb-A8I|public|-|2026-12-01|PT5M59S|76|2|0|notebooklm|How 1 and 0 Build Your Phone: The Digital Electronics Wall
+V|_9YfWOsBkYA|public|-|2026-12-01|PT1M18S|823|18|1|-|How 4 diodes turn AC into DC #shorts
+V|ntZ72PtE7Ig|public|-|2026-12-01|PT5M56S|196|1|0|notebooklm|How AC to DC Conversion Destroys Electronics If You Get This Wrong
+V|K5XTL7ooFLQ|public|-|2026-11-30|PT1M18S|456|14|0|-|Why 60% of beginners fail on their first build #shorts
+V|VNU-m430qPY|public|-|2026-11-30|PT6M19S|233|3|0|notebooklm|How Amplifier Circuits Really Work: The Hidden Signal Detail
+V|ER8YwW0q9L4|public|-|2026-11-29|PT1M8S|985|17|0|-|Turn $15 into a working computer today #shorts
+V|4cXpPl0ebNA|public|-|2026-11-29|PT7M|243|0|0|notebooklm|Raspberry Pi Zero 2 W: Boot, Connect & 3 Projects
+V|Ah8j_xVZlzs|public|-|2026-11-28|PT1M8S|218|5|0|-|Stop buying parts you can't use. #shorts
+V|EIcDAL6mi24|public|-|2026-11-28|PT6M21S|84|1|0|notebooklm|Why 70% of Beginners Fail at VLSI Projects (And How to Avoid It)
+V|JLDBHjljGS0|public|-|2026-11-27|PT58S|262|4|0|-|Stop buying 500-piece boxes that never work. #shorts
+V|hlqonWyFpok|public|-|2026-11-27|PT6M37S|83|0|0|notebooklm|Arduino Uno Kit: Why Most $50 Boxes Fail
+V|Eah8OkLu0RE|public|-|2026-11-27|PT44S|41|2|0|-|SMPS Explained #shorts
+V|P1HpG_iAjfA|public|-|2026-11-27|PT4M55S|47|1|0|-|SMPS Explained | How a Phone Charger Turns 230 V AC into 5 V | Analog Electronics
+V|SjeWR6_8eVE|public|-|2026-11-27|PT44S|292|4|0|-|SMPS Explained #shorts
+V|MlbtqVjs3UY|public|-|2026-11-26|PT1M16S|194|4|0|-|Why your electronics need DC power to survive #shorts
+V|7tsVZ_y6FKM|public|-|2026-11-26|PT6M3S|91|0|0|notebooklm|How a Bridge Rectifier Actually Works: The Invisible Danger
+V|D-J5jf3HMLk|public|-|2026-11-26|PT43S|251|3|0|-|Boost Converter Explained #shorts
+V|A6HXLyw-s0E|public|-|2026-11-26|PT4M16S|51|2|0|-|Boost Converter Explained | How 12 V Becomes 24 V, Step by Step | Analog Electronics
+V|EPJCbk2o7KA|public|-|2026-11-26|PT43S|221|3|0|-|Boost Converter Explained #shorts
+V|bwDZF4Tp99Y|public|-|2026-11-25|PT1M9S|274|2|3|-|How a circuit remembers your data forever #shorts
+V|fxQEv6ke93o|public|-|2026-11-25|PT5M21S|38|0|0|notebooklm|How Does It Feel To Be The Last One Standing? The Flip-Flop Circuit
+V|60KCUabJ4Ys|public|-|2026-11-25|PT41S|150|1|0|-|Switching Regulator Explained #shorts
+V|j43BUpC5_1A|public|-|2026-11-25|PT1M10S|584|11|0|-|Unlock the math behind every piece of tech you use. #shorts
+V|PyK2xH-IXIQ|public|-|2026-11-24|PT6M57S|69|1|0|notebooklm|How Any Signal Becomes Sine Waves: The Fourier Series
+V|o6JCBVaH2qo|public|-|2026-11-24|PT53S|204|4|0|-|Series Voltage Regulator Explained #shorts
+V|0IDJXLLRoKg|public|-|2026-11-24|PT1M13S|592|12|2|-|Master the 2 circuits that power analog electronics today. #shorts
+V|A95b3sJkGho|public|-|2026-11-24|PT5M38S|175|1|0|notebooklm|Op Amps Explained: Why Output Clips and Stays at Zero
+V|FDG5oDWIdV0|public|-|2026-11-23|PT52S|263|2|0|-|Band-Stop (Notch) Filter Explained #shorts
+V|7PPSS4YDV4I|public|-|2026-11-23|PT1M3S|539|14|0|-|Why your power supply output is bumpy and how to fix it. #shorts
+V|m0-L2TYDOeM|public|-|2026-11-23|PT7M10S|121|0|0|notebooklm|Why Your Power Supply Output is Jagged: The Low Pass Filter Every Engineer Must Master
+V|uzhDrnLMkbA|public|-|2026-11-22|PT54S|529|4|0|-|Why engineers love the Butterworth filter #shorts
+V|6SMhx5BvzOU|public|-|2026-11-22|PT1M13S|345|7|0|-|Why your ESP32 smokes on power-up #shorts
+V|pQDw624Hrrk|public|-|2026-11-22|PT5M55S|225|0|0|notebooklm|The Hidden Danger of ESP32 Power Supplies & Bridge Rectifiers
+V|ncZxlgwkbDY|public|-|2026-11-21|PT1M6S|152|1|0|-|From rough sand to your phone's brain. #shorts
+V|UW-boet9QgM|public|-|2026-11-21|PT5M1S|108|3|1|notebooklm|How Sand Becomes a Smartphone Brain | Semiconductors Explained
+V|ibZJKHkSUIA|public|-|2026-11-20|PT47S|317|8|0|-|Why a capacitor blocks low frequencies #shorts
+V|C8IGNKufvJs|public|-|2026-11-20|PT1M4S|1038|35|1|-|Why 60% of DIY audio projects fail and how to fix it. #shorts
+V|z9GppA_u6hE|public|-|2026-11-20|PT4M39S|148|4|1|notebooklm|Amplifier Builds: The Complete Step-by-Step Guide | How Technology Works
+V|NNasWE-q6tQ|public|-|2026-11-19|PT1M21S|282|2|0|-|Why your phone stays cool and how silicon controls massive current. #shorts
+V|WYOSZRHWgV8|public|-|2026-11-19|PT6M2S|227|6|1|notebooklm|MOSFET Explained: How This Voltage-Controlled Switch Actually Works
+V|MmrQ3rIA63s|public|-|2026-11-18|PT1M6S|1562|43|0|-|How one pin handles eight signals at once. #shorts
+V|WkgPjBJOM08|public|-|2026-11-18|PT5M46S|118|3|0|notebooklm|Multiplexer Explained: How One Switch Routes Signals to Thousands
+V|ngJDS3ZY0Jw|public|-|2026-11-17|PT1M14S|150|5|0|-|Stop guessing, start solving transistor circuits. #shorts
+V|xQaUFkKLzHg|public|-|2026-11-17|PT6M21S|328|5|0|notebooklm|BJT Transistor Problems? 3 Steps to Fix Biasing & Solve Any Circuit | Electronics Basics
+V|N2nRHxVzTc8|public|-|2026-11-17|PT1M24S|541|9|0|-|See how a microvolt signal powers a room-filling speaker. #shorts
+V|-wiA4cA5uvY|public|-|2026-11-17|PT7M21S|192|1|0|notebooklm|How a Tiny Voltage Moves a Massive Speaker: MOSFET Amplifier Working Principle
+V|vRm_hQOYeps|public|-|2026-11-17|PT6M25S|153|0|0|notebooklm|How Clipper Circuits Actually Work: Series, Shunt & Biased Explained
+V|3OEared6Djw|public|-|2026-11-16|PT1M7S|69|3|0|-|Don't let invisible charges ruin your repair. #shorts
+V|9vvpM3a8_wI|public|-|2026-11-16|PT7M40S|118|2|0|notebooklm|How to Safely Fix Dead Electronics: The Invisible Killer Inside
+V|GuW3mHqDweI|public|-|2026-11-16|PT1M9S|56|1|0|-|The hidden physics behind every scan. #shorts
+V|D924_ZW1dL4|public|-|2026-11-16|PT7M7S|83|3|0|notebooklm|How Does a QR Code Scanner Work? (Explained Simply)
+V|VMOVAUQ_mMU|public|-|2026-11-16|PT1M11S|162|2|0|-|Why electric car fires burn longer than gas cars. #shorts
+V|GuW3mHqDweI|public|-|2026-11-16|PT1M9S|56|1|0|-|The hidden physics behind every scan. #shorts
+V|D924_ZW1dL4|public|-|2026-11-16|PT7M7S|83|3|0|notebooklm|How Does a QR Code Scanner Work? (Explained Simply)
+V|KUUN2Lm8fgU|public|-|2026-11-16|PT5M49S|193|0|0|notebooklm|How a Water Heater (Geyser) Works - The Complete Guide
+V|Sx6HgfJ0AsY|public|-|2026-11-16|PT6M25S|73|0|0|notebooklm|How Unlimited 5G Works in Jio | The Engineering Truth
+V|evkrbXjR1aQ|public|-|2026-11-15|PT1M18S|257|6|1|-|Why your charger hums and gets hot revealed #shorts
+V|8zSeGDJnsHg|public|-|2026-11-15|PT6M|240|4|0|notebooklm|From 230V to 5V: The Hidden Cost of Phone Chargers
+V|9zmLHwfYfFs|public|-|2026-11-15|PT6M4S|104|1|0|notebooklm|How House Wiring Works: From Grid to Outlet Explained
+V|ADKMPjkoD9U|public|-|2026-11-15|PT1M|145|4|0|-|Your charger shrinks 230 volts into 5 - here's how. #shorts
+V|CvxuxpHTmTQ|public|-|2026-11-15|PT1M19S|18|0|0|-|From light to waves: see your face travel instantly. #shorts
+V|Gv_Ha7Kmpc4|public|-|2026-11-15|PT6M22S|72|2|0|notebooklm|How a Video Call Works: The Tech Inside Your Phone
+V|yHvgeeDzCn0|public|-|2026-11-15|PT1M7S|487|3|0|-|Why your phone died: the diode inside. #shorts
+V|D8jvrz7Bhis|public|-|2026-11-15|PT5M39S|122|2|0|notebooklm|Diodes Explained: How This One-Way Valve Powers Your Phone
+V|ghrC5c4cKnY|public|-|2026-11-14|PT4M36S|81|1|0|notebooklm|How Binary Numbers Work in Computers (Explained Simply)
+V|yIK7PoG05g4|public|-|2026-11-14|PT5M33S|266|1|0|notebooklm|How a PCB (Printed Circuit Board) Works - Explained Simply
+V|p3Ka21j8_k4|public|-|2026-11-14|PT5M43S|129|3|0|notebooklm|Network Theory : Thevenin's Theorem Simplify Any Circuit in 10 Minutes
+V|bM_SmH7aVRA|public|-|2026-11-13|PT7M19S|239|2|0|notebooklm|How Batteries Work: The Engineering Trade-Off That Kills Your Phone
+V|16foopNsIKs|public|-|2026-11-13|PT4M55S|79|1|0|notebooklm|How an E-Reader Works: The Physics of Reflective Screens
+V|u9n_Nk13um0|public|-|2026-11-13|PT1M12S|54|1|0|-|Tiny particles move to form text, no backlight needed. #shorts
+V|stGB8kU4HCk|public|-|2026-11-13|PT7M38S|46|1|0|notebooklm|How It Works: The Physics Behind Disney Rides
+V|wXDZaW0QTsg|public|-|2026-11-13|PT4M12S|38|1|0|notebooklm|How AirPods and Wireless Earbuds Work (Explained Simply)
+V|PgLpOsa2PvQ|public|-|2026-11-13|PT1M21S|98|2|0|-|Tiny antennas turn radio waves into your favorite songs. #shorts
+V|O719rGeKKgM|public|-|2026-11-13|PT5M3S|49|1|0|notebooklm|Arduino Projects for Kids: 3 Real Circuits That Teach Electronics
+V|l2gYqkHiJI8|public|-|2026-11-12|PT1M26S|117|3|0|-|Why your phone filter works instantly #shorts
+V|KMYhDzhV2nc|public|-|2026-11-12|PT5M21S|57|3|0|notebooklm|Signals and Systems: How the Convolution Integral Shapes Any Output
+V|mUGGZOgLGd8|public|-|2026-11-12|PT1M12S|1248|42|3|-|Why your circuits fail and how to fix them. #shorts
+V|OOwQ0CUYLEk|public|-|2026-11-12|PT6M10S|393|5|1|notebooklm|BJT Transistor Circuit Analysis: The Switch-To-Amplifier Secret
+V|lHlSzmotGZc|public|-|2026-11-12|PT5M45S|34|1|0|notebooklm|How Does a Wi-Fi Router Work? (Explained Simply)
+V|fCxNiiRQhOU|public|-|2026-11-12|PT6M15S|92|0|0|notebooklm|How Electric Locomotive Works | Physics for Students
+V|mdfLfYsMXAU|public|-|2026-11-12|PT5M49S|68|1|0|notebooklm|How Batteries Work Chemistry: The Invisible Reactions Powering Your Phone
+V|P_EKjJGGpVY|public|-|2026-11-11|PT1M15S|88|1|0|-|Why your electronics need clean power to survive. #shorts
+V|SrIeL6505T0|public|-|2026-11-11|PT9M36S|371|5|0|notebooklm|How Inverter Generators Actually Work: The Hidden Engineering
+V|CsBV9-L1Or4|public|-|2026-11-11|PT1M19S|219|8|0|-|The tiny component powering your smartphone. #shorts
+V|DPhDaAYaW3s|public|-|2026-11-11|PT7M27S|210|1|0|notebooklm|How a Diode Actually Works: The One-Way Valve Inside Your Phone
+V|3L-BkppEtok|public|-|2026-11-11|PT1M16S|151|2|0|-|Your home's energy guardian shrinks 240 volts into readable numbers. #shorts
+V|fDnTjzzexdY|public|-|2026-11-11|PT5M35S|247|4|1|notebooklm|How an Electric Meter Works: Inside the Energy Guardian
+V|X2fHi1I3r8k|public|-|2026-11-11|PT1M5S|770|13|3|-|One diode chops AC waves in half! #shorts
+V|Dlv-8kzIhhE|public|-|2026-11-11|PT5M36S|278|3|0|notebooklm|How a Half Wave Rectifier Actually Works
+V|GL-3wfjry5s|public|-|2026-11-11|PT6M36S|65|0|0|-|How Electric Charge Works: The Invisible Force Explained
+V|DcA50l4ArfE|public|-|2026-11-11|PT1M8S|53|0|0|-|From atoms to circuits, discover how charge moves. #shorts
+V|5yR-4y4GjL4|public|-|2026-11-10|PT4M45S|71|2|0|-|How Face Unlock Works: Inside Your Phone's Security
+V|z5NADC2pMxs|public|-|2026-11-10|PT5M58S|131|0|0|notebooklm|How Phone Chargers Work: The Hidden Circuit That Keeps You Safe
+V|Hsy2Dk-c0Wg|public|-|2026-11-10|PT1M16S|990|23|4|-|How 4 diodes turn AC into DC #shorts
+V|5nND3XDOqbA|public|-|2026-11-10|PT8M28S|271|4|0|notebooklm|How AC Becomes DC: The Full Wave Bridge Rectifier Working Principle
+V|nTJo-blT5YQ|public|-|2026-11-10|PT8M32S|242|1|0|-|How a Microcontroller Works: The Tiny Chip Inside Everything
+V|NR6Y78Vs9Fs|public|-|2026-11-10|PT7M7S|102|1|0|notebooklm|How WiFi Works Animation: The Invisible Radio Dance in Your Home
+V|Z-f5WqAiwJw|public|-|2026-11-09|PT1M13S|86|2|0|-|Why your charger could kill you if you open it. #shorts
+V|2vhTaGTeIs0|public|-|2026-11-09|PT5M51S|389|4|0|notebooklm|How Phone Charger Works: The 120V to 5V Dangerous Transformation
+V|bad-zZCv5Ss|public|-|2026-11-09|PT6M33S|103|2|0|-|How Soldering Works: The Science of Electronic Connections
+V|xsstJ137yag|public|-|2026-11-09|PT1M12S|141|2|0|-|Why does solder melt at 183°C while the iron stays cool enough to hold? #shorts
+V|uIBINsR5IFY|public|-|2026-11-09|PT1M1S|84|2|0|-|Why cheap chargers can fry your phone in minutes #shorts
+V|bad-zZCv5Ss|public|-|2026-11-09|PT6M33S|103|2|0|-|How Soldering Works: The Science of Electronic Connections
+V|xsstJ137yag|public|-|2026-11-09|PT1M12S|141|2|0|-|Why does solder melt at 183°C while the iron stays cool enough to hold? #shorts
+V|otO7UZvzdoE|public|-|2026-11-09|PT5M57S|45|0|0|-|How a Lift (Elevator) Works | Physics & Engineering Explained
+V|HdJLuMgKM70|public|-|2026-11-09|PT1M2S|39|0|0|-|From button press to smooth stop: inside the elevator physics. #shorts
+V|jjQdLWQrwQk|public|-|2026-11-08|PT5M25S|139|1|0|-|How Car Keyless Entry Works (Explained Simply)
+V|tQeHSV5Nsd8|public|-|2026-11-08|PT5M43S|168|4|0|-|How Sensors Work: From Light to Electricity (Explained Simply)
+V|bY3fCaJ6q1k|public|-|2026-11-07|PT1M10S|959|6|0|-|Watch water turn into electricity to power your home. #shorts
+V|ojTZqUt6n7E|public|-|2026-11-07|PT4M49S|43|0|0|-|How Hydroelectric Power Works: From River to Light Bulb
+V|ZIqmrNHsXuk|public|-|2026-11-07|PT5M52S|103|1|0|-|How a Lead-Acid Car Battery Works (Explained Simply)
+V|YrAxIERNBaQ|public|-|2026-11-07|PT1M5S|146|3|0|-|A battery that weighs as much as a child can start a massive engine. #shorts
+V|2MBpkcEeJMk|public|-|2026-11-06|PT6M27S|89|1|0|-|How a Phone Charger (SMPS) Works: The Tiny Giant Inside
+V|Sl7OUyk5faU|public|-|2026-11-05|PT5M59S|83|2|0|-|How a Phone Camera Works - The Physics Inside
+V|yzw_sLruPyk|public|-|2026-11-05|PT1M15S|39|1|0|-|From light to pixels: see how your phone captures images. #shorts
+V|P_M0D3-9LLw|public|-|2026-11-05|PT6M16S|150|0|0|-|How LED TV Works: Inside the Screen for Students
+V|2JDP-HNvhbY|public|-|2026-11-05|PT1M3S|83|0|0|-|Inside your TV: electricity becomes a picture. #shorts
+V|7m1HbuujhmI|public|-|2026-11-04|PT4M58S|62|0|0|-|How a Refrigerator Works: The Heat Pump Physics
+V|xF5kmJeyRZY|public|-|2026-11-04|PT7M50S|186|2|2|-|How an Oscilloscope Works: The Ultimate Guide for Students
+V|y9TStmbQ4bc|public|-|2026-11-03|PT4M48S|85|1|0|-|How Logic Gates Work: The Building Blocks of Your Phone
+V|9hRYcnP8bA4|public|-|2026-11-03|PT5M25S|141|2|0|-|How an Electric Kettle Works: Physics & Engineering Explained
+V|F8eQRSKTkoc|public|-|2026-11-03|PT1M4S|53|1|0|-|From 220 volts to boiling water in 3 minutes flat. #shorts
+V|PbdHIVvh5sc|public|-|2026-11-02|PT4M37S|114|2|0|-|How OTP and SMS Work: The Invisible Physics of Security
+V|iGE8sWFR_2A|public|-|2026-11-02|PT1M5S|14|0|0|-|Your bank code travels at light speed through the air #shorts
+V|Pcx3V3xZI0A|public|-|2026-11-02|PT5M39S|137|2|0|-|How a Thermistor Works: Temperature Sensor Explained
+V|ol_fZhcn_jQ|public|-|2026-11-01|PT5M16S|145|2|0|-|How Does a Home Inverter Work During a Power Cut? ⚡ | Battery to AC Explained
+V|V4-gtdLx1pI|public|-|2026-11-01|PT5M25S|166|2|0|-|How Op-Amps Work: The Differential Amplifier Explained Simply
+V|oIjbCsUhl-M|public|-|2026-11-01|PT1M3S|59|2|0|-|From heartbeat signals to math equations, discover the electronic Lego block. #shorts
+V|oozPgaEdfNM|public|-|2026-11-01|PT5M29S|76|3|0|-|How Flash Memory, CPU, SRAM & DRAM Work When You Run a Program | Part 2
+V|Qj7ajE9RMhE|public|-|2026-11-01|PT6M17S|133|3|0|-|How Wi-Fi Works: Radio Waves & Modulation Explained
+V|_7Oxg_MYxg8|public|-|2026-11-01|PT1M15S|128|1|0|-|From router to radio: The physics of wireless internet. #shorts
+V|ipKz2_Mm1ss|public|-|2026-10-31|PT4M47S|152|2|0|-|RC High Pass Filter Explained | Capacitive Reactance, Working & Frequency Response
+V|hM74UMBD6dE|public|-|2026-10-27|PT5M14S|365|7|0|-| How to Measure Resistance Without Being Fooled
+V|_NX_iuGHVxM|public|-|2026-10-25|PT7M33S|193|4|0|-|How Flash Memory, CPU, SRAM & DRAM Work When You Run a Program | Part 2
+V|JvKCm0CY2fA|public|-|2026-10-24|PT6M6S|214|1|0|-|How Does Your Phone Know It Has Rotated? 🤯 | Accelerometer & Gyroscope
+V|SIXkGTh8dMc|public|-|2026-10-23|PT7M11S|216|4|0|-|Resistor Colour Code | 4-Band & 5-Band Calculations, Tolerance & Examples
+V|1h7gi7GaR-I|public|-|2026-10-23|PT6M58S|269|4|0|-|How SRAM & DRAM Work When You Run a Program
+V|vWpluv9ca_Y|public|-|2026-10-22|PT10M35S|280|7|0|-|Types of Resistors | Working, Applications & Identification
+V|Ae7jT6tZj2k|public|-|2026-10-21|PT4M47S|412|8|0|-|RL Low-Pass Filter | Working, Circuit & Frequency Response
+V|0qdIMhN4Anc|public|-|2026-10-21|PT5M37S|204|4|0|-|How Does Your Phone Detect Your Finger? 🤯 | Touchscreen Technology
+V|QNgaLHbRd-E|public|-|2026-10-19|PT4M54S|660|6|0|-|RC Low-Pass Filter | How It Removes High-Frequency Signals
+V|s07dJIGFBXk|public|-|2026-10-19|PT9M24S|371|2|0|-|How Does a Speedometer Actually Work? The Science Behind Speed Measurement |HB100 RADAR SENSOR
+V|O0O-EuSLrEk|public|-|2026-10-19|PT8M4S|350|2|0|-|Types of DRAM | DDR, LPDDR, GDDR, HBM & Applications
+V|6gvT1u33IkY|public|-|2026-10-17|PT4M43S|381|6|2|-|What Is a Resistor? How It Works, Voltage Drop & Heat | Basic Electronics
+V|tkBDVCltbn4|public|-|2026-10-17|PT7M42S|620|2|0|-|DRAM Read and Write Operations| 1T1C Memory Cell |
+V|VeJQKIv8kz4|public|-|2026-10-13|PT6M15S|146|4|0|-|Binary Number Representation in Digital Electronics | Explained with Examples
+V|xKWvFn70y0Q|public|-|2026-10-13|PT5M6S|689|4|0|-|4T SRAM Read & Write Operation Explained | 4T vs 6T SRAM | Applications
+V|irEPoyvsG0A|public|-|2026-10-12|PT6M40S|123|3|0|-|Current Divider Rule Numericals | Complex Circuit Problems with Solutions
+V|423YBEQwoj8|public|-|2026-10-11|PT8M8S|225|4|0|-|Number Systems in Digital Electronics | Binary, Decimal, Octal & Hexadecimal
+V|enlk-qcvczI|public|-|2026-10-10|PT5M43S|389|9|0|-|Voltage Divider Rule Numericals | Complex Circuit Problems with Solutions
+V|mR8s3eA4rU0|public|-|2026-10-10|PT7M27S|1100|15|0|-|Linear Voltage Regulator | How It Works, 7805, LM317 & Numericals
+V|1Sa7HYAjM3k|public|-|2026-10-09|PT5M4S|439|15|2|-|Current Divider Rule | Why Does Current Divide in Parallel Circuits?
+V|Fe_-0HRH2ag|public|-|2026-10-09|PT6M5S|206|8|1|-|Advantages of Digital Systems | Why Digital is Preferred Over Analog | Digital Electronics
+V|BT8TLb37Oxg|public|-|2026-10-08|PT7M23S|1071|21|1|-|Low Pass Filter & Numericals | RC Low Pass Filter Problems & Solved Examples
+V|2C2sv33LTmY|public|-|2026-10-08|PT5M45S|216|7|2|-|Logic Gates  | AND, OR, NOT, NAND, NOR, XOR & XNOR | Digital Electronics
+V|5ZsEYDT4jeU|public|-|2026-10-07|PT5M49S|1085|11|2|-|230V vs 400V vs 440V — What Do These Actually Mean?
+V|kjXY_KVADVc|public|-|2026-10-07|PT7M18S|404|4|4|-|6T SRAM Read & Write Operation | How SRAM Stores 0 and 1 | Part 2
+V|VOK1fYz1MJQ|public|-|2026-10-05|PT5M4S|323|8|2|-|Components of Digital Systems | Digital Electronics 
+V|8PTg0GgOnjQ|public|-|2026-10-03|PT6M53S|4221|77|3|-|Types of Filters in Electronics | Low Pass, High Pass, Band Pass & Band Stop
+V|BTKPtBTLffs|public|-|2026-10-03|PT5M13S|619|19|2|-|Why Does Voltage Divide in Series but Not in Parallel? | Voltage Divider Rule
+V|opYzm3JGf6Q|public|-|2026-10-01|PT6M58S|377|7|1|-|Logic Levels & Pulse Waveforms | HIGH, LOW, Noise Margin, Rise Time & Duty Cycle
+V|Tq1Hp0KkEhk|public|-|2026-10-01|PT5M28S|945|11|3|-|SRAM Explained: How a 6T SRAM Cell Stores Data | Cross-Coupled Inverters & Write Operation
+V|_yyYeGXsZz0|public|-|2026-09-30|PT6M19S|1022|29|2|-|Types of Voltage Regulators Explained | Linear, Series, Shunt & Switching Regulators
+V|L-MbT8W-MKQ|public|-|2026-09-30|PT5M14S|256|14|0|-|Why Does Voltage Act Like a Force for Current? | Voltage vs Current
+V|oDXF936j254|public|-|2026-09-29|PT5M13S|354|15|0|-|Types of Signals in Digital Electronics | Analog & Digital Signals Explained
+V|qq7gWPBMSPg|public|-|2026-09-28|PT4M57S|669|13|0|-|Introduction to Digital Electronics ⚡ | Combinational vs Sequential Circuits
+V|S5e2vOdQBb0|public|-|2026-09-28|PT8M44S|207|3|3|-|💻 Where Does C Code Go When You Run a Program? 🤔 | Stack, Heap, Data, BSS & Code
+V|AwOQ3koXhqc|public|-|2026-09-27|PT6M52S|789|19|0|-|Voltage vs Current — What's the Difference?
+V|4_CH7Zi12oo|public|-|2026-09-27|PT7M50S|942|15|2|-|How RAM Actually Works | SRAM vs DRAM, Memory Cells & Read/Write Explained
+V|Te6LnBZ_bBo|public|-|2026-09-26|PT5M14S|1154|25|2|-|Biased Clamper Circuit | Positive & Negative Bias | Analog Electronics
+V|nMRaPwZgKu8|public|-|2026-09-26|PT5M5S|273|8|0|-|The Working of Clampers | Negative Clamper | How Does It Shift the Waveform? ⚡
+V|NFxCYXq9qYg|public|-|2026-09-25|PT5M1S|757|27|0|-|The Working of Clampers | Positive Clamper | How Does It Shift the Waveform? ⚡
+V|6pcX9_aMJk4|public|-|2026-09-20|PT6M47S|3748|81|6|-|What Is a Clipper? | How Does a Clipper Actually Work? | Series, Shunt & Biased Clippers
+V|20gMH_cH13c|public|-|2026-09-18|PT3M49S|767|24|0|-|What are voltage regulators | Analog electronics | PART 2
+V|v_bTF2Ewsk8|public|-|2026-09-18|PT4M25S|2780|90|2|-|What are Voltage Regulators? 🔌 | Analog Electronics | PART 1
+V|9CWHn-lvRU0|public|-|2026-09-15|PT7M2S|46368|850|27|-|The Working of Filters | From Pulsating DC to Smooth DC ⚡ 
+V|qi42nbSzO7Q|public|-|2026-09-13|PT5M54S|1111|41|1|-|What Is a Rectifier? | AC to DC Explained for Beginners ⚡
+V|lkDIW98alTw|public|-|2026-09-13|PT4M57S|470|16|0|-|How an Avalanche Diode Works | Understanding Avalanche Breakdown
+V|YHjKTzLBI-A|public|-|2026-09-12|PT6M4S|896|31|0|-|How Do LEDs and Photodiodes Actually Work? | Electricity ↔ Light
+V|FTvFw9uRfuw|public|-|2026-09-12|PT5M30S|2045|69|0|-|How Does a Zener Diode Actually Work? | Controlled Breakdown & Voltage Regulation
+V|kl-2rlc2zLs|public|-|2026-09-10|PT5M46S|2949|53|0|-|What Is a Diode? | How does a diode actually works⚡ | Electronics Basics
+V|xlH3iNTggCE|public|-|2026-09-03|PT59S|95|2|0|-|How Does a Resistor Work? ⚡ Explained in 60 Seconds! #Electronics #ECE
+V|-X808Ll6Sig|public|-|2026-08-07|PT1M1S|136|7|0|-|How Communication Works | Communication Systems | Episode 1 | GetYr_knowledge
+P|PLAwnJjKy0lWQ|public|6|Analog Electronics: Complete Course
+P|PLbVQqVn6JFHQ|public|9|GATE Digital Electronics: Questions Solved Step by Step
+P|PLCIJitlRofdg|public|16|Digital Electronics: Complete Course
+C|cannot read comments: HttpError Request had insufficient authentication scopes.
