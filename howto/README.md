@@ -27,6 +27,7 @@ Owner, 27 December 2026: ONE Short a day, the same film in 4 languages (en, hi, 
 | backup | the internet in a power cut: an adapter and a router, the battery changed by hand, both at once (hot), two diodes, the higher voltage wins, the charger chip, the laptop | drawing, not yet in films.json |
 | smoke | the smoke detector: a lamp and a sensor face to face, then around the corner, grains that scatter the light, transistor and siren, an insect, a chip that looks again, short flashes, the test button | drawing, not yet in films.json |
 | pulse | the heartbeat in a watch: a green lamp and a sensor on the skin, blood swallows green light, a tiny dip with every beat, the amplifier removes the steady part, the sun leaks in and the lamp blinks, from dip to dip, the loose strap | drawing, not yet in films.json |
+| road | the traffic light that feels a car: a coil under the road, a capacitor, the steady swing, the field, the metal floor pushes back, the swing gets faster, the chip counts, a person, a bicycle on the cut line | drawing, not yet in films.json |
 
 Next: topics of the Digital and Analog playlists.
 A film is posted only when its key stands in `films.json` and `film-KEY` in sharath11yr/gptk755blend holds en, hi, te and kn.
